@@ -1,12 +1,12 @@
 context("Example: doe_realDataExample3")
 
 # This test file was auto-generated from a JASP example file.
-# The JASP file is stored in the module's examples/ folder.
+# The JASP file is stored in the module's inst/examples/ folder.
 
 test_that("RegressionLinear results match", {
 
   # Load from JASP example file
-  jaspFile <- testthat::test_path("..", "..", "examples", "doe_realDataExample3.jasp")
+  jaspFile <- testthat::test_path("..", "..", "inst", "examples", "doe_realDataExample3.jasp")
   opts <- jaspTools::analysisOptions(jaspFile)
   dataset <- jaspTools::extractDatasetFromJASPFile(jaspFile)
 

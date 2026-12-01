@@ -1,12 +1,12 @@
 context("Example: Stepwise")
 
 # This test file was auto-generated from a JASP example file.
-# The JASP file is stored in the module's examples/ folder.
+# The JASP file is stored in the module's inst/examples/ folder.
 
 test_that("RegressionLinear (analysis 1) results match", {
 
   # Load from JASP example file
-  jaspFile <- testthat::test_path("..", "..", "examples", "Stepwise.jasp")
+  jaspFile <- testthat::test_path("..", "..", "inst", "examples", "Stepwise.jasp")
   opts <- jaspTools::analysisOptions(jaspFile)[[1]]
   dataset <- jaspTools::extractDatasetFromJASPFile(jaspFile)
 
@@ -70,7 +70,7 @@ test_that("RegressionLinear (analysis 1) results match", {
 test_that("RegressionLinear (analysis 2) results match", {
 
   # Load from JASP example file
-  jaspFile <- testthat::test_path("..", "..", "examples", "Stepwise.jasp")
+  jaspFile <- testthat::test_path("..", "..", "inst", "examples", "Stepwise.jasp")
   opts <- jaspTools::analysisOptions(jaspFile)[[2]]
   dataset <- jaspTools::extractDatasetFromJASPFile(jaspFile)
 
@@ -117,7 +117,7 @@ test_that("RegressionLinear (analysis 2) results match", {
 test_that("RegressionLinear (analysis 3) results match", {
 
   # Load from JASP example file
-  jaspFile <- testthat::test_path("..", "..", "examples", "Stepwise.jasp")
+  jaspFile <- testthat::test_path("..", "..", "inst", "examples", "Stepwise.jasp")
   opts <- jaspTools::analysisOptions(jaspFile)[[3]]
   dataset <- jaspTools::extractDatasetFromJASPFile(jaspFile)
 
@@ -164,7 +164,7 @@ test_that("RegressionLinear (analysis 3) results match", {
 test_that("RegressionLinear (analysis 4) results match", {
 
   # Load from JASP example file
-  jaspFile <- testthat::test_path("..", "..", "examples", "Stepwise.jasp")
+  jaspFile <- testthat::test_path("..", "..", "inst", "examples", "Stepwise.jasp")
   opts <- jaspTools::analysisOptions(jaspFile)[[4]]
   dataset <- jaspTools::extractDatasetFromJASPFile(jaspFile)
 

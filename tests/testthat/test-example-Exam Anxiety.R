@@ -1,12 +1,12 @@
 context("Example: Exam Anxiety")
 
 # This test file was auto-generated from a JASP example file.
-# The JASP file is stored in the module's examples/ folder.
+# The JASP file is stored in the module's inst/examples/ folder.
 
 test_that("Correlation (analysis 1) results match", {
 
   # Load from JASP example file
-  jaspFile <- testthat::test_path("..", "..", "examples", "Exam Anxiety.jasp")
+  jaspFile <- testthat::test_path("..", "..", "inst", "examples", "Exam Anxiety.jasp")
   opts <- jaspTools::analysisOptions(jaspFile)[[1]]
   dataset <- jaspTools::extractDatasetFromJASPFile(jaspFile)
 
@@ -40,7 +40,7 @@ test_that("Correlation (analysis 1) results match", {
 test_that("RegressionLinear (analysis 2) results match", {
 
   # Load from JASP example file
-  jaspFile <- testthat::test_path("..", "..", "examples", "Exam Anxiety.jasp")
+  jaspFile <- testthat::test_path("..", "..", "inst", "examples", "Exam Anxiety.jasp")
   opts <- jaspTools::analysisOptions(jaspFile)[[2]]
   dataset <- jaspTools::extractDatasetFromJASPFile(jaspFile)
 
