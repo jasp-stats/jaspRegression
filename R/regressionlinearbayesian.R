@@ -712,7 +712,7 @@ for sparse regression when there are more covariates than observations (Castillo
   dfLine <- data.frame(
     x = rep(1:(basregModel$n.vars-1), each = 2) + c(-width/2, width/2),
     y = rep(priorProb, each = 2),
-    g = rep(factor(variables), each = 2),
+    g = rep(factor(variables, levels = variables), each = 2), # the order of the bars, not the (locale dependent) alphabetical one
     g0 = factor(1)
   )
   base <- .1
