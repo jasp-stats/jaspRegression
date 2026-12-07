@@ -79,20 +79,11 @@ test_that("Bayesian Correlation Matrix Plot matches", {
 test_that("Analysis handles errors", {
   options <- jaspTools::analysisOptions("CorrelationBayesian")
 
-  options$variables <- c("contNormal", "debInf")
-  results <- jaspTools::runAnalysis("CorrelationBayesian", "test.csv", options)
-  notes <- unlist(results[["results"]][["corBayesTable"]][["footnotes"]])
-  expect_true(any(grepl("infinity", notes, ignore.case=TRUE)), label = "Inf check")
-
-  options$variables <- c("contNormal", "debSame")
-  results <- jaspTools::runAnalysis("CorrelationBayesian", "test.csv", options)
-  notes <- unlist(results[["results"]][["corBayesTable"]][["footnotes"]])
-  expect_true(any(grepl("variance", notes, ignore.case=TRUE)), label = "No variance check")
-
-  options$variables <- c("contNormal", "debMiss99")
-  results <- jaspTools::runAnalysis("CorrelationBayesian", "test.csv", options)
-  notes <- unlist(results[["results"]][["corBayesTable"]][["footnotes"]])
-  expect_true(any(grepl("observations", notes, ignore.case=TRUE)), label = "Too few obs check")
+  # the form does not accept a variable with fewer than 2 numeric values
+  for (variable in c("debInf", "debSame", "debMiss99")) {
+    options$variables <- c("contNormal", variable)
+    expectRejectedByForm(jaspTools::runAnalysis("CorrelationBayesian", "test.csv", options), variable)
+  }
 })
 
 

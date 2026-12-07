@@ -6,7 +6,7 @@ context("Example: Anscombe's Quartet")
 test_that("CorrelationBayesian (analysis 2) results match", {
 
   # Run the R syntax of analysis 2 of the JASP example file on the data of the file
-  jaspFile <- testthat::test_path("..", "..", "inst", "examples", "Anscombe's Quartet.jasp")
+  jaspFile <- exampleJaspFile("Anscombe's Quartet.jasp")
   set.seed(1)
   results <- jaspTools::runAnalysisSyntax(jaspFile = jaspFile, jaspRegression::CorrelationBayesian(
           data = NULL,

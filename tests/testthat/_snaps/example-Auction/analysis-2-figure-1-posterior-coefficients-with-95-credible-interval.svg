@@ -58,8 +58,8 @@
 <polyline points='68.06,507.09 720.00,507.09 ' style='stroke-width: 0.00; stroke: none; stroke-linecap: butt;' />
 <polyline points='245.86,515.60 245.86,507.09 ' style='stroke-width: 0.64; stroke-linecap: butt;' />
 <polyline points='542.20,515.60 542.20,507.09 ' style='stroke-width: 0.64; stroke-linecap: butt;' />
-<text x='245.86' y='534.27' text-anchor='middle' style='font-size: 17.00px; font-family: sans;' textLength='99.24px' lengthAdjust='spacingAndGlyphs'>jaspColumn1</text>
-<text x='542.20' y='534.27' text-anchor='middle' style='font-size: 17.00px; font-family: sans;' textLength='99.24px' lengthAdjust='spacingAndGlyphs'>jaspColumn2</text>
+<text x='245.86' y='534.27' text-anchor='middle' style='font-size: 17.00px; font-family: sans;' textLength='30.25px' lengthAdjust='spacingAndGlyphs'>Age</text>
+<text x='542.20' y='534.27' text-anchor='middle' style='font-size: 17.00px; font-family: sans;' textLength='57.65px' lengthAdjust='spacingAndGlyphs'>Bidders</text>
 <text x='4.98' y='269.04' style='font-size: 20.00px; font-family: sans;' textLength='9.28px' lengthAdjust='spacingAndGlyphs'>β</text>
 <text x='394.03' y='11.70' text-anchor='middle' style='font-size: 17.00px; font-family: sans;' textLength='496.10px' lengthAdjust='spacingAndGlyphs'>analysis-2_figure-1_posterior-coefficients-with-95-credible-interval</text>
 </g>

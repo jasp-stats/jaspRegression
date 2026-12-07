@@ -188,12 +188,12 @@ test_that("Correlation Table hypothesis correlated negatively match", {
 test_that("Analysis handles errors", {
   options <- jaspTools::analysisOptions("Correlation")
   options$pairwiseDisplay <- TRUE
-  options$variables <- c("contNormal", "debMiss99", "debSame")
-  set.seed(1)
-  results <- jaspTools::runAnalysis("Correlation", "debug.csv", options)
-  expect_identical(results[["results"]][["errorMessage"]],
-                   "The following problem(s) occurred while running the analysis:<ul><li>The variance in debSame is equal to 0</li><li>Number of observations is < 3 in debMiss99</li></ul>",
-                   label="Inf covariate check")
+  # the form does not accept a variable with fewer than 2 numeric values
+  options$variables <- c("contNormal", "debMiss99")
+  expectRejectedByForm(jaspTools::runAnalysis("Correlation", "debug.csv", options), "debMiss99")
+
+  options$variables <- c("contNormal", "debSame")
+  expectRejectedByForm(jaspTools::runAnalysis("Correlation", "debug.csv", options), "debSame")
 })
 
 

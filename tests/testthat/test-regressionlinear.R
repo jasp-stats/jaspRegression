@@ -349,8 +349,8 @@ test_that("Analysis handles errors", {
     list(components=list(options$covariates), name="model1", title = "Model 1")
   )
   options$modelTerms <- list(list(components="debInf", name="model0", title = "Model 0"))
-  results <- jaspTools::runAnalysis("RegressionLinear", "test.csv", options)
-  expect_identical(results[["status"]], "validationError", label="Inf covariate check")
+  # the form does not accept a covariate with fewer than 2 numeric values (debInf has 1 apart from Inf)
+  expectRejectedByForm(jaspTools::runAnalysis("RegressionLinear", "test.csv", options), "debInf")
 
   options$covariates <- "contGamma"
   options$weights <- "debInf"
@@ -377,8 +377,7 @@ test_that("Analysis handles errors", {
     list(components=NULL, name="model0", title = "Model 0"),
     list(components=list(options$covariates), name="model1", title = "Model 1")
   )
-  results <- jaspTools::runAnalysis("RegressionLinear", "test.csv", options)
-  expect_identical(results[["status"]], "validationError", label="No variance covariate check")
+  expectRejectedByForm(jaspTools::runAnalysis("RegressionLinear", "test.csv", options), "debSame")
 
   options$dependent <- "contGamma"
   options$covariates <- "contcor1"
@@ -397,8 +396,8 @@ test_that("Analysis handles errors", {
     list(components=NULL, name="model0", title = "Model 0"),
     list(components=list(options$covariates), name="model1", title = "Model 1")
   )
-  results <- jaspTools::runAnalysis("RegressionLinear", "test.csv", options)
-  expect_identical(results[["status"]], "validationError", label="Too few obs dependent check")
+  # debNaN has no numeric value at all: the form rejects it as dependent, covariate and weights
+  expectRejectedByForm(jaspTools::runAnalysis("RegressionLinear", "test.csv", options), "debNaN")
 
   options$dependent <- "contGamma"
   options$covariates <- "debNaN"
@@ -406,8 +405,7 @@ test_that("Analysis handles errors", {
     list(components=NULL, name="model0", title = "Model 0"),
     list(components=list(options$covariates), name="model1", title = "Model 1")
   )
-  results <- jaspTools::runAnalysis("RegressionLinear", "test.csv", options)
-  expect_identical(results[["status"]], "validationError", label="Too few obs covariate check")
+  expectRejectedByForm(jaspTools::runAnalysis("RegressionLinear", "test.csv", options), "debNaN")
 
   options$dependent <- "contGamma"
   options$covariates <- "contNormal"
@@ -416,8 +414,7 @@ test_that("Analysis handles errors", {
     list(components=NULL, name="model0", title = "Model 0"),
     list(components=list(options$covariates), name="model1", title = "Model 1")
   )
-  results <- jaspTools::runAnalysis("RegressionLinear", "test.csv", options)
-  expect_identical(results[["status"]], "validationError", label="Too few obs weights check")
+  expectRejectedByForm(jaspTools::runAnalysis("RegressionLinear", "test.csv", options), "debNaN")
 
   options <- jaspTools::analysisOptions("RegressionLinear")
   options$dependent <- "contNormal"

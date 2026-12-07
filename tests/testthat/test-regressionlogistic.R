@@ -319,29 +319,14 @@ test_that("Error Handling", {
   status <- results[["status"]]
   expect_identical(status, "validationError")
 
-  # infinity check
+  # infinity, <2 observations and variance checks: the form does not accept a covariate with fewer than 2
+  # numeric values
+  for (covariate in c("debInf", "debMiss99", "debSame")) {
     options <- initClassicalRegressionOptions("RegressionLogistic")
-  options$covariates <- list("debInf")
-  options$dependent <- "contBinom"
-  results <- jaspTools::runAnalysis("RegressionLogistic", "debug.csv", options)
-  status <- results[["status"]]
-  expect_identical(status, "validationError")
-
-  # <2 observations
-    options <- initClassicalRegressionOptions("RegressionLogistic")
-  options$covariates <- list("debMiss99")
-  options$dependent <- "contBinom"
-  results <- jaspTools::runAnalysis("RegressionLogistic", "debug.csv", options)
-  status <- results[["status"]]
-  expect_identical(status, "validationError")
-
-  # variance check
-    options <- initClassicalRegressionOptions("RegressionLogistic")
-  options$covariates <- list("debSame")
-  options$dependent <- "contBinom"
-  results <- jaspTools::runAnalysis("RegressionLogistic", "debug.csv", options)
-  status <- results[["status"]]
-  expect_identical(status, "validationError")
+    options$covariates <- list(covariate)
+    options$dependent <- "contBinom"
+    expectRejectedByForm(jaspTools::runAnalysis("RegressionLogistic", "debug.csv", options), covariate)
+  }
 })
 
 test_that("Pseudo R-squared are correct", {
