@@ -94,7 +94,8 @@ RegressionLinear(
   steppingMethodCriteriaPRemoval = 0.1,
   steppingMethodCriteriaType = "pValue",
   vovkSellke = FALSE,
-  weights = list(types = list(), value = "")
+  weights = list(types = list(), value = ""),
+  ...
 )
 }
 \arguments{
@@ -251,6 +252,9 @@ Defaults to \code{FALSE}.}
 Defaults to \code{FALSE}.}
 
 \item{weights, }{The weights used for weighted least squares regression.}
+
+\item{...}{options that are not an argument of this function: the options of an older version of the
+analysis, to be used together with `version`. They are upgraded to the options of this version.}
 }
 \description{
 Linear regression allows the user to model a linear relationship between one or more explanatory variable(s) (predictors) and a continuous dependent (response) variable.

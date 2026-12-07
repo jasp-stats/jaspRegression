@@ -55,7 +55,8 @@ RegressionLinearBayesian(
   setSeed = FALSE,
   summaryType = "averaged",
   weights = list(types = list(), value = ""),
-  wilsonParamLambda = 1
+  wilsonParamLambda = 1,
+  ...
 )
 }
 \arguments{
@@ -144,6 +145,9 @@ Defaults to \code{FALSE}.}
 }}
 
 \item{weights, }{The weights used for weighted least square regression.}
+
+\item{...}{options that are not an argument of this function: the options of an older version of the
+analysis, to be used together with `version`. They are upgraded to the options of this version.}
 }
 \description{
 The Bayesian Linear Regression allows you to model a linear relationship between one or more explanatory variable/s and a continuous dependent variable.

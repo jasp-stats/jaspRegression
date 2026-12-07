@@ -92,6 +92,9 @@
 #'   \item \code{"mcmc"}: Samples with replacement via an MCMC algorithm that combines the birth/death random walk with a random swap move to interchange a variable in the model. No. samples indicates the number of MCMC samples to draw. Setting the value to 0 implies the number of MCMC iterations is equal to 10 times the number of models. Sampling stops when min(number of models, MCMC iterations) is reached.
 #' }
 #' @param weights, The weights used for weighted least square regression.
+#' @param ... options that are not an argument of this function: the options of an older version of the
+#'   analysis, to be used together with `version`. They are upgraded to the options of this version.
+#' @export
 RegressionLinearBayesian <- function(
           data = NULL,
           version = "1",
@@ -143,9 +146,15 @@ RegressionLinearBayesian <- function(
           setSeed = FALSE,
           summaryType = "averaged",
           weights = list(types = list(), value = ""),
-          wilsonParamLambda = 1) {
+          wilsonParamLambda = 1,
+          ...) {
 
-   options <- mget(names(formals(sys.function())), envir = environment(), inherits = FALSE)
+   options <- mget(setdiff(names(formals(sys.function())), "..."), envir = environment(), inherits = FALSE)
+   options <- c(options, list(...))
+   if (!all(nzchar(names(options))) || anyDuplicated(names(options)))
+      stop("The extra options given to RegressionLinearBayesian must be named, each name once.")
+   if (...length() > 0L && missing(version))
+      stop("RegressionLinearBayesian has no option ", paste(names(list(...)), collapse = ", "), ". Options of an older version need the `version` they were written for.")
    options[["data"]] <- NULL
    options[["version"]] <- NULL
 

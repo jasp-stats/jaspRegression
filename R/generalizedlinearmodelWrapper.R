@@ -134,11 +134,15 @@
 #' @param weights, Prior weights of the model. Mandatory when the binomial family is selected. In this case, the name changes to total Number of Trials, and the dependent variable now refers to the proportion of success (between 0 and 1).
 #' @param workingResponseVsLinearPredictorPlot, Displays a scatter plot of the model's working responses z against the predicted linear predictor values.
 #'    Defaults to \code{FALSE}.
+#' @param ... options that are not an argument of this function: the options of an older version of the
+#'   analysis, to be used together with `version`. They are upgraded to the options of this version.
+#' @export
 GeneralizedLinearModel <- function(
           data = NULL,
           version = "1",
           formula = NULL,
           isNuisance = NULL,
+          brantTest = FALSE,
           coefficientCi = FALSE,
           coefficientCiLevel = 0.95,
           coefficientEstimate = TRUE,
@@ -201,9 +205,15 @@ GeneralizedLinearModel <- function(
           tolerance = FALSE,
           vif = FALSE,
           weights = list(types = list(), value = ""),
-          workingResponseVsLinearPredictorPlot = FALSE) {
+          workingResponseVsLinearPredictorPlot = FALSE,
+          ...) {
 
-   options <- mget(names(formals(sys.function())), envir = environment(), inherits = FALSE)
+   options <- mget(setdiff(names(formals(sys.function())), "..."), envir = environment(), inherits = FALSE)
+   options <- c(options, list(...))
+   if (!all(nzchar(names(options))) || anyDuplicated(names(options)))
+      stop("The extra options given to GeneralizedLinearModel must be named, each name once.")
+   if (...length() > 0L && missing(version))
+      stop("GeneralizedLinearModel has no option ", paste(names(list(...)), collapse = ", "), ". Options of an older version need the `version` they were written for.")
    options[["data"]] <- NULL
    options[["version"]] <- NULL
 

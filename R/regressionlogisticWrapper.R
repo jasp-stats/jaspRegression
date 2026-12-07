@@ -127,6 +127,9 @@
 #' @param vovkSellke, Shows the maximum ratio of the likelihood of the obtained p value under H1 vs the likelihood of the obtained p value under H0. For example, if the two-sided p-value equals .05, the Vovk-Sellke MPR equals 2.46, indicating that this p-value is at most 2.46 times more likely to occur under H1 than under H0.
 #'    Defaults to \code{FALSE}.
 #' @param weights, The weights used for weighted least squares regression.
+#' @param ... options that are not an argument of this function: the options of an older version of the
+#'   analysis, to be used together with `version`. They are upgraded to the options of this version.
+#' @export
 RegressionLogistic <- function(
           data = NULL,
           version = "1",
@@ -192,9 +195,15 @@ RegressionLogistic <- function(
           specificity = FALSE,
           squaredPearsonResidualVsFittedPlot = FALSE,
           vovkSellke = FALSE,
-          weights = list(types = list(), value = "")) {
+          weights = list(types = list(), value = ""),
+          ...) {
 
-   options <- mget(names(formals(sys.function())), envir = environment(), inherits = FALSE)
+   options <- mget(setdiff(names(formals(sys.function())), "..."), envir = environment(), inherits = FALSE)
+   options <- c(options, list(...))
+   if (!all(nzchar(names(options))) || anyDuplicated(names(options)))
+      stop("The extra options given to RegressionLogistic must be named, each name once.")
+   if (...length() > 0L && missing(version))
+      stop("RegressionLogistic has no option ", paste(names(list(...)), collapse = ", "), ". Options of an older version need the `version` they were written for.")
    options[["data"]] <- NULL
    options[["version"]] <- NULL
 

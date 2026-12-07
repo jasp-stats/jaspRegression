@@ -69,6 +69,9 @@
 #' @param supportCorrelationFlagged, Indicates which correlation coefficients yield Bayes factors greater than 10, 30, and 100.
 #'    Defaults to \code{FALSE}.
 #' @param variables, Variables for which to compute the correlation coefficient.
+#' @param ... options that are not an argument of this function: the options of an older version of the
+#'   analysis, to be used together with `version`. They are upgraded to the options of this version.
+#' @export
 CorrelationBayesian <- function(
           data = NULL,
           version = "1",
@@ -105,9 +108,15 @@ CorrelationBayesian <- function(
           spearman = FALSE,
           supportCorrelationFlagged = FALSE,
           variablePairs = list(),
-          variables = list(types = list(), value = list())) {
+          variables = list(types = list(), value = list()),
+          ...) {
 
-   options <- mget(names(formals(sys.function())), envir = environment(), inherits = FALSE)
+   options <- mget(setdiff(names(formals(sys.function())), "..."), envir = environment(), inherits = FALSE)
+   options <- c(options, list(...))
+   if (!all(nzchar(names(options))) || anyDuplicated(names(options)))
+      stop("The extra options given to CorrelationBayesian must be named, each name once.")
+   if (...length() > 0L && missing(version))
+      stop("CorrelationBayesian has no option ", paste(names(list(...)), collapse = ", "), ". Options of an older version need the `version` they were written for.")
    options[["data"]] <- NULL
    options[["version"]] <- NULL
 
