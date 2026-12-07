@@ -22,7 +22,7 @@
 
 ## Added
 * Added a "Descriptives Plots" section to Linear Regression for visualizing predictor–outcome relationships. Continuous predictors on the horizontal axis are shown as scatter plots with regression lines; categorical (or binned continuous) predictors are shown as group-means line plots, with optional "Separate Lines"/"Separate Plots" stratification, configurable scale-predictor grouping (SD or percentile), and confidence intervals.
-* Linear Regression descriptives plots: the labels of the groups that scale predictors are split into can now be edited ("Group labels"), and the data points in the scatter plot can be hidden ("Show data points", on by default).
+* Linear Regression descriptives plots: the labels of the groups that covariates are split into can now be edited ("Group labels"), and the data points in the scatter plot can be hidden ("Show data points", on by default).
 * Logistic Regression and Generalized Linear Model (except Firth logistic regression): the Model Summary table now reports the degrees of freedom of the model comparison (the change in model fit, `df`) next to the (Δ)Χ², analogous to df1 in Linear Regression. The existing column is relabelled "Residual df".
 
 ## Fixed

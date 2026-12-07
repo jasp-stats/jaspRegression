@@ -261,7 +261,7 @@ Form
 	{
 		title: qsTr("Descriptives Plots")
 		columns: 1
-		info: qsTr("Visualize the relationship between predictors and the dependent variable. A scale predictor on the horizontal axis gives a scatter plot with regression lines; a categorical predictor gives a plot of the group means. Use 'Separate Lines' or 'Separate Plots' to stratify by a second predictor; scale predictors there are split into groups.")
+		info: qsTr("Visualize the relationship between predictors and the dependent variable. A covariate on the horizontal axis gives a scatter plot with regression lines; a factor gives a plot of the group means. Use 'Separate Lines' or 'Separate Plots' to stratify by a second predictor; covariates there are split into groups.")
 
 		VariablesForm
 		{
@@ -276,30 +276,34 @@ Form
 			{
 				name:         "descriptivePlotHorizontalAxis"
 				title:        qsTr("Horizontal Axis")
-				info:         qsTr("Predictor to display on the horizontal axis. Scale predictors are shown as a scatter plot with regression lines; categorical predictors as group means.")
+				info:         qsTr("Predictor to display on the horizontal axis. Covariates are shown as a scatter plot with regression lines; factors as group means.")
 				singleVariable: true
 			}
 			AssignedVariablesList
 			{
+				id:           descriptivePlotSeparateLines
 				name:         "descriptivePlotSeparateLines"
 				title:        qsTr("Separate Lines")
-				info:         qsTr("Predictor whose levels are shown as separate lines. Scale predictors will be binned into groups.")
+				info:         qsTr("Predictor whose levels are shown as separate lines. Covariates will be binned into groups.")
 				singleVariable: true
 			}
 			AssignedVariablesList
 			{
+				id:           descriptivePlotSeparatePlot
 				name:         "descriptivePlotSeparatePlot"
 				title:        qsTr("Separate Plots")
-				info:         qsTr("Predictor whose levels are shown as separate plots. Scale predictors will be binned into groups.")
+				info:         qsTr("Predictor whose levels are shown as separate plots. Covariates will be binned into groups.")
 				singleVariable: true
 			}
 		}
 
 		Group
 		{
-			title:   qsTr("Scale Predictor Grouping")
+			title:   qsTr("Covariate Grouping")
 			columns: 2
-			info:    qsTr("Controls how continuous (scale) predictors assigned to Separate Lines or Separate Plots are divided into discrete groups for plotting.")
+			// Covariates only accept scale columns and factors only nominal ones, so "scale" here means a covariate (same test as .linregDescriptivePlots in R)
+			visible: descriptivePlotSeparateLines.columnsTypes.includes("scale") || descriptivePlotSeparatePlot.columnsTypes.includes("scale")
+			info:    qsTr("Controls how covariates assigned to Separate Lines or Separate Plots are divided into discrete groups for plotting. Only shown when a covariate is assigned to one of these.")
 
 			DropDown
 			{
@@ -318,7 +322,7 @@ Form
 				id:           descriptivePlotScaleGroups
 				name:         "descriptivePlotScaleGroups"
 				label:        qsTr("Number of groups")
-				info:         qsTr("Number of groups to create for each scale predictor. Minimum 2, maximum 10.")
+				info:         qsTr("Number of groups to create for each covariate. Minimum 2, maximum 10.")
 				defaultValue: 3
 				min:          2
 				max:          10
@@ -329,7 +333,7 @@ Form
 				id:                descriptivePlotScaleGroupLabels
 				name:              "descriptivePlotScaleGroupLabels"
 				title:             qsTr("Group labels")
-				info:              qsTr("Labels for the groups of binned scale predictors, from lowest to highest. Leave a field empty to use the default label shown in grey.")
+				info:              qsTr("Labels for the groups of binned covariates, from lowest to highest. Leave a field empty to use the default label shown in grey.")
 				Layout.columnSpan: 2
 				addItemManually:   false
 				values:            descriptivePlotScaleGroups.value
@@ -367,7 +371,7 @@ Form
 				name:    "descriptivePlotDataPoints"
 				label:   qsTr("Show data points")
 				checked: true
-				info:    qsTr("Show the individual observations in the scatter plot (scale predictor on the horizontal axis). Hiding them zooms in on the regression lines.")
+				info:    qsTr("Show the individual observations in the scatter plot (covariate on the horizontal axis). Hiding them zooms in on the regression lines.")
 			}
 			CheckBox
 			{

@@ -357,7 +357,7 @@ test_that("Descriptives plot with duplicate group labels gives an error", {
   results <- jaspTools::runAnalysis("RegressionLinear", "test.csv", options)
   plotContainer <- results[["results"]][["modelContainer"]][["collection"]][["modelContainer_descriptivePlotsContainer"]]
   errorPlot     <- plotContainer[["collection"]][["modelContainer_descriptivePlotsContainer_descriptivesPlot"]]
-  expect_identical(errorPlot[["error"]][["errorMessage"]], "The group labels for scale predictors must be unique.")
+  expect_identical(errorPlot[["error"]][["errorMessage"]], "The group labels for covariates must be unique.")
 })
 
 test_that("Analysis handles errors", {

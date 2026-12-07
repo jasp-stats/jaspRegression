@@ -2885,7 +2885,7 @@ RegressionLinearInternal <- function(jaspResults, dataset = NULL, options) {
   if ((linesIsScale || plotsIsScale) && anyDuplicated(groupLabels)) {
     # a container error only shows on its children, so put the error on a placeholder plot
     errorPlot <- createJaspPlot(title = "")
-    errorPlot$setError(gettext("The group labels for scale predictors must be unique."))
+    errorPlot$setError(gettext("The group labels for covariates must be unique."))
     plotContainer[["descriptivesPlot"]] <- errorPlot
     return()
   }
