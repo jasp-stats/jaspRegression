@@ -125,7 +125,8 @@ test_that("Part and Partial Correlations table results match", {
   options$covariates <- c("debCollin2", "contGamma")
   options$modelTerms <- list(
     list(components=list("debCollin2"), name="model0", title = "Model 0"),
-    list(components=list("contGamma", "debCollin2"), name="model1", title = "Model 1")
+    # the models are nested: a model starts with the terms of the previous one
+    list(components=list("debCollin2", "contGamma"), name="model1", title = "Model 1")
   )
   options$partAndPartialCorrelation <- TRUE
 
@@ -133,8 +134,8 @@ test_that("Part and Partial Correlations table results match", {
   table <- results[["results"]][["modelContainer"]][["collection"]][["modelContainer_partialCorTable"]][["data"]]
   jaspTools::expect_equal_tables(table,
                                  list("FALSE", "M<unicode>", "debCollin2", -0.0094541786161782, -0.0094541786161782,
-                                      "TRUE", "M<unicode>", "contGamma", -0.0617145529439822, -0.0617173111983367,
-                                      "FALSE", "M<unicode>", "debCollin2", -0.0198338559459935, -0.0198687032851424
+                                      "TRUE", "M<unicode>", "debCollin2", -0.0198338559459935, -0.0198687032851424,
+                                      "FALSE", "M<unicode>", "contGamma", -0.0617145529439822, -0.0617173111983367
                                  )
   )
 })
