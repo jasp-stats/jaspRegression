@@ -159,6 +159,9 @@ test_that("Fields Book - Chapter 10 results match", {
   options$residualCasewiseDiagnosticZThreshold <- 2
   options$coefficientBootstrap <- TRUE
   options$coefficientBootstrapSamples <- 1000
+  # jaspBase before jasp-stats/jaspBase#230 ran analyses with the legacy sample.kind "Rounding" unless this option
+  # is FALSE; newer jaspBase ignores it. This way the bootstrap samples are the same with both.
+  withr::local_options(jaspLegacyRngKind = FALSE)
   set.seed(1) # For Bootstrapping Unit Tests
   results <- jaspTools::runAnalysis("RegressionLogistic", dataset = santas_log, options)
   output9 <- results[["results"]][["influenceTable"]][["data"]]
@@ -180,11 +183,11 @@ test_that("Fields Book - Chapter 10 results match", {
   )
   output10 <- results[["results"]][["estimatesTableBootstrapping"]][["data"]]
   jaspTools::expect_equal_tables(output10,
-                      list("TRUE", 0.0499135607262049, 1.8487167467187, "(Intercept)", 0.408753000376651,
-                           "FALSE", -0.00676602090084683, 0.221423402843459, "treat (1)",
-                           0.545714072912926, "FALSE", -0.0107304860810226, -0.0951900669778652,
-                           "quantity", 0.176386961737937, "FALSE", -0.0115090562401219,
-                           -1.0338758817337, "treat (1) * quantity", 0.245734251200521
+                      list("TRUE", 0.0310117638620551, 1.83881002314576, "(Intercept)", 0.396741897351854,
+                           "FALSE", 0.00418848966174268, 0.194581493856941, "treat (1)",
+                           0.533883855670116, "FALSE", -0.00151721292373704, -0.0857110745515169,
+                           "quantity", 0.173332201784873, "FALSE", -0.0145170235669472,
+                           -1.0338758817337, "treat (1) * quantity", 0.23791734274721
                       )
   )
 })
