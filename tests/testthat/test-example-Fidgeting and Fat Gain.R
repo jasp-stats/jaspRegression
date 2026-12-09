@@ -1,19 +1,27 @@
 context("Example: Fidgeting and Fat Gain")
 
 # This test file was auto-generated from a JASP example file.
-# The JASP file is stored in the module's examples/ folder.
+# The JASP file is stored in the module's inst/examples/ folder.
 
 test_that("RegressionLinear (analysis 2) results match", {
 
-  # Load from JASP example file
-  jaspFile <- testthat::test_path("..", "..", "examples", "Fidgeting and Fat Gain.jasp")
-  opts <- jaspTools::analysisOptions(jaspFile)[[2]]
-  dataset <- jaspTools::extractDatasetFromJASPFile(jaspFile)
-
-  # Encode and run analysis
-  encoded <- jaspTools:::encodeOptionsAndDataset(opts, dataset)
+  # Run the R syntax of analysis 2 of the JASP example file on the data of the file
+  jaspFile <- exampleJaspFile("Fidgeting and Fat Gain.jasp")
   set.seed(1)
-  results <- jaspTools::runAnalysis("RegressionLinear", encoded$dataset, encoded$options, encodedDataset = TRUE)
+  results <- jaspTools::runAnalysisSyntax(jaspFile = jaspFile, jaspRegression::RegressionLinear(
+          data = NULL,
+          version = "0.96.5",
+          coefficientCi = TRUE,
+          covariates = ~ NEA,
+          dependent = ~ Fat,
+          modelFit = FALSE,
+          modelTerms = list(list(components = list(types = list(), value = list()), name = "model0", title = "Model 0"), list(components = list(types = "scale", value = list("NEA")), name = "model1", title = "Model 1")),
+          optimizationPlotCustomParameterValues = list(optionKey = "variable", types = "scale", value = list(list(variable = "NEA"))),
+          rSquaredChange = FALSE,
+          residualCasewiseDiagnostic = TRUE,
+          residualCasewiseDiagnosticCooksDistanceThreshold = 0,
+          residualCasewiseDiagnosticType = "allCases",
+          residualHistogramStandardizedPlot = FALSE))
 
   table <- results[["results"]][["modelContainer"]][["collection"]][["modelContainer_coeffTable"]][["data"]]
   jaspTools::expect_equal_tables(table,
@@ -22,7 +30,7 @@ test_that("RegressionLinear (analysis 2) results match", {
      "TRUE", 0.303616402863274, 2.85393049653643, "M<unicode>", "(Intercept)",
      1.5344471311573e-08, 11.5445769153965, 3.50512291563107, 4.15631533472571,
      "FALSE", 0.00074140961470921, -0.00503165251004752, "M<unicode>",
-     "jaspColumn1", 0.000380954307861458, -0.778555845705847, -4.64181603508707,
+     "NEA", 0.000380954307861458, -0.778555845705847, -4.64181603508707,
      -0.00344148703812493, -0.00185132156620235))
 
   table <- results[["results"]][["modelContainer"]][["collection"]][["modelContainer_influenceTable"]][["data"]]

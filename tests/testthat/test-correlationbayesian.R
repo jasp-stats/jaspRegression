@@ -79,20 +79,11 @@ test_that("Bayesian Correlation Matrix Plot matches", {
 test_that("Analysis handles errors", {
   options <- jaspTools::analysisOptions("CorrelationBayesian")
 
-  options$variables <- c("contNormal", "debInf")
-  results <- jaspTools::runAnalysis("CorrelationBayesian", "test.csv", options)
-  notes <- unlist(results[["results"]][["corBayesTable"]][["footnotes"]])
-  expect_true(any(grepl("infinity", notes, ignore.case=TRUE)), label = "Inf check")
-
-  options$variables <- c("contNormal", "debSame")
-  results <- jaspTools::runAnalysis("CorrelationBayesian", "test.csv", options)
-  notes <- unlist(results[["results"]][["corBayesTable"]][["footnotes"]])
-  expect_true(any(grepl("variance", notes, ignore.case=TRUE)), label = "No variance check")
-
-  options$variables <- c("contNormal", "debMiss99")
-  results <- jaspTools::runAnalysis("CorrelationBayesian", "test.csv", options)
-  notes <- unlist(results[["results"]][["corBayesTable"]][["footnotes"]])
-  expect_true(any(grepl("observations", notes, ignore.case=TRUE)), label = "Too few obs check")
+  # the form does not accept a variable with fewer than 2 numeric values
+  for (variable in c("debInf", "debSame", "debMiss99")) {
+    options$variables <- c("contNormal", variable)
+    expectRejectedByForm(jaspTools::runAnalysis("CorrelationBayesian", "test.csv", options), variable)
+  }
 })
 
 
@@ -197,6 +188,36 @@ test_that("Linearity table results match", {
   jaspTools::expect_equal_tables(table,
                                  list(0.296988892811004, "v2 - v1", 2.28851038278805, "v3 - v1", 0.354379252914457, "v3 - v2")
   )
+})
+
+test_that("Correlation matrix plot with ranks leaves out missing values", {
+  # x is missing in row 3 and y in row 6, so each variable has 7 values and there are 6 complete pairs.
+  # Ranked within the complete pairs, x (1, 2, 4, 5, 7, 8) becomes 1 to 6 and y (2, 1, 3, 6, 8, 7) becomes 2, 1, 3, 4, 6, 5
+  dataset <- data.frame(x = c(1, 2, NA, 4, 5, 6, 7, 8),
+                        y = c(2, 1, 4, 3, 6, NA, 8, 7))
+
+  options <- jaspTools::analysisOptions("CorrelationBayesian")
+  options$variables <- c("x", "y")
+  options$pearson <- FALSE
+  options$kendall <- TRUE
+  options$matrixPlot <- TRUE
+  options$priorWidth <- 1
+  set.seed(1)
+  results <- jaspTools::runAnalysis("CorrelationBayesian", dataset, options)
+  plotName <- results[["results"]][["matrixPlot"]][["data"]]
+  testPlot <- results[["state"]][["figures"]][[plotName]][["obj"]]
+  points <- ggplot2::layer_data(testPlot$subplots[[1]], 1)
+  expect_equal(points$x, c(1, 2, 3, 4, 5, 6))
+  expect_equal(points$y, c(2, 1, 3, 4, 6, 5))
+
+  # the histograms on the diagonal show the ranks of the 7 values of each variable
+  options$matrixPlotDensity <- TRUE
+  set.seed(1)
+  results <- jaspTools::runAnalysis("CorrelationBayesian", dataset, options)
+  plotName <- results[["results"]][["matrixPlot"]][["data"]]
+  testPlot <- results[["state"]][["figures"]][[plotName]][["obj"]]
+  expect_equal(sort(testPlot$subplots[[4]]$data$x), c(1, 2, 3, 4, 5, 6, 7))
+  expect_equal(sort(testPlot$subplots[[7]]$data$x), c(1, 2, 3, 4, 5, 6, 7))
 })
 
 

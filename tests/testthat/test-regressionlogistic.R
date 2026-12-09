@@ -159,6 +159,9 @@ test_that("Fields Book - Chapter 10 results match", {
   options$residualCasewiseDiagnosticZThreshold <- 2
   options$coefficientBootstrap <- TRUE
   options$coefficientBootstrapSamples <- 1000
+  # jaspBase before jasp-stats/jaspBase#230 ran analyses with the legacy sample.kind "Rounding" unless this option
+  # is FALSE; newer jaspBase ignores it. This way the bootstrap samples are the same with both.
+  withr::local_options(jaspLegacyRngKind = FALSE)
   set.seed(1) # For Bootstrapping Unit Tests
   results <- jaspTools::runAnalysis("RegressionLogistic", dataset = santas_log, options)
   output9 <- results[["results"]][["influenceTable"]][["data"]]
@@ -180,11 +183,11 @@ test_that("Fields Book - Chapter 10 results match", {
   )
   output10 <- results[["results"]][["estimatesTableBootstrapping"]][["data"]]
   jaspTools::expect_equal_tables(output10,
-                      list("TRUE", 0.0499135607262049, 1.8487167467187, "(Intercept)", 0.408753000376651,
-                           "FALSE", -0.00676602090084683, 0.221423402843459, "treat (1)",
-                           0.545714072912926, "FALSE", -0.0107304860810226, -0.0951900669778652,
-                           "quantity", 0.176386961737937, "FALSE", -0.0115090562401219,
-                           -1.0338758817337, "treat (1) * quantity", 0.245734251200521
+                      list("TRUE", 0.0310117638620551, 1.83881002314576, "(Intercept)", 0.396741897351854,
+                           "FALSE", 0.00418848966174268, 0.194581493856941, "treat (1)",
+                           0.533883855670116, "FALSE", -0.00151721292373704, -0.0857110745515169,
+                           "quantity", 0.173332201784873, "FALSE", -0.0145170235669472,
+                           -1.0338758817337, "treat (1) * quantity", 0.23791734274721
                       )
   )
 })
@@ -319,29 +322,14 @@ test_that("Error Handling", {
   status <- results[["status"]]
   expect_identical(status, "validationError")
 
-  # infinity check
+  # infinity, <2 observations and variance checks: the form does not accept a covariate with fewer than 2
+  # numeric values
+  for (covariate in c("debInf", "debMiss99", "debSame")) {
     options <- initClassicalRegressionOptions("RegressionLogistic")
-  options$covariates <- list("debInf")
-  options$dependent <- "contBinom"
-  results <- jaspTools::runAnalysis("RegressionLogistic", "debug.csv", options)
-  status <- results[["status"]]
-  expect_identical(status, "validationError")
-
-  # <2 observations
-    options <- initClassicalRegressionOptions("RegressionLogistic")
-  options$covariates <- list("debMiss99")
-  options$dependent <- "contBinom"
-  results <- jaspTools::runAnalysis("RegressionLogistic", "debug.csv", options)
-  status <- results[["status"]]
-  expect_identical(status, "validationError")
-
-  # variance check
-    options <- initClassicalRegressionOptions("RegressionLogistic")
-  options$covariates <- list("debSame")
-  options$dependent <- "contBinom"
-  results <- jaspTools::runAnalysis("RegressionLogistic", "debug.csv", options)
-  status <- results[["status"]]
-  expect_identical(status, "validationError")
+    options$covariates <- list(covariate)
+    options$dependent <- "contBinom"
+    expectRejectedByForm(jaspTools::runAnalysis("RegressionLogistic", "debug.csv", options), covariate)
+  }
 })
 
 test_that("Pseudo R-squared are correct", {
@@ -436,4 +424,24 @@ test_that("Performance plots match", {
   testPlot <- results[["state"]][["figures"]][[plotName]][["obj"]]
   jaspTools::expect_equal_plots(testPlot, "prPlot")
 
+})
+
+test_that("The conditional estimates plot names the dependent variable after logistf is loaded", {
+  # logistf (Firth logistic regression in the generalized linear model) imports formula.tools, whose
+  # as.character() method gives a formula as one string
+  loadNamespace("logistf")
+
+  options <- initClassicalRegressionOptions("RegressionLogistic")
+  options$dependent <- "facGender"
+  options$covariates <- "contNormal"
+  options$modelTerms <- list(
+    list(components = NULL, name = "model0", title = "Model 0"),
+    list(components = list("contNormal"), name = "model1", title = "Model 1")
+  )
+  options$conditionalEstimatePlot <- TRUE
+  results <- jaspTools::runAnalysis("RegressionLogistic", "debug.csv", options)
+
+  plotName <- results[["results"]][["estimatesPlot"]][["collection"]][["estimatesPlot_contNormal"]][["data"]]
+  testPlot <- results[["state"]][["figures"]][[plotName]][["obj"]]
+  expect_identical(deparse1(ggplot2::get_labs(testPlot)[["y"]]), deparse1(expression("P(" * "facGender" ~ "=" ~ "m" * ")")))
 })

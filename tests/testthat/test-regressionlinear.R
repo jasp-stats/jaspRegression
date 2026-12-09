@@ -125,7 +125,8 @@ test_that("Part and Partial Correlations table results match", {
   options$covariates <- c("debCollin2", "contGamma")
   options$modelTerms <- list(
     list(components=list("debCollin2"), name="model0", title = "Model 0"),
-    list(components=list("contGamma", "debCollin2"), name="model1", title = "Model 1")
+    # the models are nested: a model starts with the terms of the previous one
+    list(components=list("debCollin2", "contGamma"), name="model1", title = "Model 1")
   )
   options$partAndPartialCorrelation <- TRUE
 
@@ -133,8 +134,8 @@ test_that("Part and Partial Correlations table results match", {
   table <- results[["results"]][["modelContainer"]][["collection"]][["modelContainer_partialCorTable"]][["data"]]
   jaspTools::expect_equal_tables(table,
                                  list("FALSE", "M<unicode>", "debCollin2", -0.0094541786161782, -0.0094541786161782,
-                                      "TRUE", "M<unicode>", "contGamma", -0.0617145529439822, -0.0617173111983367,
-                                      "FALSE", "M<unicode>", "debCollin2", -0.0198338559459935, -0.0198687032851424
+                                      "TRUE", "M<unicode>", "debCollin2", -0.0198338559459935, -0.0198687032851424,
+                                      "FALSE", "M<unicode>", "contGamma", -0.0617145529439822, -0.0617173111983367
                                  )
   )
 })
@@ -379,8 +380,8 @@ test_that("Analysis handles errors", {
     list(components=list(options$covariates), name="model1", title = "Model 1")
   )
   options$modelTerms <- list(list(components="debInf", name="model0", title = "Model 0"))
-  results <- jaspTools::runAnalysis("RegressionLinear", "test.csv", options)
-  expect_identical(results[["status"]], "validationError", label="Inf covariate check")
+  # the form does not accept a covariate with fewer than 2 numeric values (debInf has 1 apart from Inf)
+  expectRejectedByForm(jaspTools::runAnalysis("RegressionLinear", "test.csv", options), "debInf")
 
   options$covariates <- "contGamma"
   options$weights <- "debInf"
@@ -407,8 +408,7 @@ test_that("Analysis handles errors", {
     list(components=NULL, name="model0", title = "Model 0"),
     list(components=list(options$covariates), name="model1", title = "Model 1")
   )
-  results <- jaspTools::runAnalysis("RegressionLinear", "test.csv", options)
-  expect_identical(results[["status"]], "validationError", label="No variance covariate check")
+  expectRejectedByForm(jaspTools::runAnalysis("RegressionLinear", "test.csv", options), "debSame")
 
   options$dependent <- "contGamma"
   options$covariates <- "contcor1"
@@ -427,8 +427,8 @@ test_that("Analysis handles errors", {
     list(components=NULL, name="model0", title = "Model 0"),
     list(components=list(options$covariates), name="model1", title = "Model 1")
   )
-  results <- jaspTools::runAnalysis("RegressionLinear", "test.csv", options)
-  expect_identical(results[["status"]], "validationError", label="Too few obs dependent check")
+  # debNaN has no numeric value at all: the form rejects it as dependent, covariate and weights
+  expectRejectedByForm(jaspTools::runAnalysis("RegressionLinear", "test.csv", options), "debNaN")
 
   options$dependent <- "contGamma"
   options$covariates <- "debNaN"
@@ -436,8 +436,7 @@ test_that("Analysis handles errors", {
     list(components=NULL, name="model0", title = "Model 0"),
     list(components=list(options$covariates), name="model1", title = "Model 1")
   )
-  results <- jaspTools::runAnalysis("RegressionLinear", "test.csv", options)
-  expect_identical(results[["status"]], "validationError", label="Too few obs covariate check")
+  expectRejectedByForm(jaspTools::runAnalysis("RegressionLinear", "test.csv", options), "debNaN")
 
   options$dependent <- "contGamma"
   options$covariates <- "contNormal"
@@ -446,8 +445,7 @@ test_that("Analysis handles errors", {
     list(components=NULL, name="model0", title = "Model 0"),
     list(components=list(options$covariates), name="model1", title = "Model 1")
   )
-  results <- jaspTools::runAnalysis("RegressionLinear", "test.csv", options)
-  expect_identical(results[["status"]], "validationError", label="Too few obs weights check")
+  expectRejectedByForm(jaspTools::runAnalysis("RegressionLinear", "test.csv", options), "debNaN")
 
   options <- jaspTools::analysisOptions("RegressionLinear")
   options$dependent <- "contNormal"
@@ -520,29 +518,32 @@ test_that("Bootstrapping runs", {
   options$coefficientBootstrapSamples <- 100
   options$coefficientCi <- TRUE
 
+  # jaspBase before jasp-stats/jaspBase#230 ran analyses with the legacy sample.kind "Rounding" unless this option
+  # is FALSE; newer jaspBase ignores it. This way the bootstrap samples are the same with both.
+  withr::local_options(jaspLegacyRngKind = FALSE)
   set.seed(1)
   results <- jaspTools::runAnalysis("RegressionLinear", testData, options)
 
   table <- results[["results"]][["modelContainer"]][["collection"]][["modelContainer_bootstrapCoeffTable"]][["data"]]
   jaspTools::expect_equal_tables(table,
-                                 list("FALSE", 0.0998957223362395, -0.000889223735744071, -0.400661842088638,
-                                      "H<unicode>", "(Intercept)", 0.1200000001, -0.198940836903414,
-                                      0.0235981427404004, "FALSE", 0.112187827694195, -0.00253188343531965,
-                                      -0.0441455978813581, "H<unicode>", "contcor1", 0.1800000001,
-                                      0.176524255654758, 0.394786085624383, "TRUE", 0.175150315273731,
-                                      -0.00289810869532725, -0.654200114073205, "H<unicode>", "(Intercept)",
-                                      0.0700000001, -0.361576874223558, 0.0143680426079194, "FALSE",
-                                      0.116836035315656, 0.0113358413902619, -0.0430592781366748,
-                                      "H<unicode>", "contcor1", 0.1200000001, 0.191798786560478, 0.443064395802951,
-                                      "FALSE", 0.274053233142539, -0.0338647998948993, -0.663094065407741,
-                                      "H<unicode>", "facFive (2)", 0.9900000001, -0.0182010680002372,
-                                      0.520022559578832, "FALSE", 0.321752383164526, -0.0110564722644724,
-                                      -0.0861099530443645, "H<unicode>", "facFive (3)", 0.1200000001,
-                                      0.529159014118249, 1.11379895505474, "FALSE", 0.326698225179954,
-                                      -0.0131956271183243, -0.714263511271674, "H<unicode>", "facFive (4)",
-                                      0.9200000001, -0.0271369694556396, 0.636248056838376, "FALSE",
-                                      0.336066363446404, 0.0515283211744709, -0.404736238389874, "H<unicode>",
-                                      "facFive (5)", 0.6200000001, 0.385401773180763, 0.837810349834156
+                                 list("FALSE", 0.11073235853296, 0.00191788421934722, -0.43442722668221,
+                                      "H<unicode>", "(Intercept)", 0.0800000001, -0.197418028837481,
+                                      0.0288130065571982, "FALSE", 0.11452902405485, 0.00418482841679538,
+                                      -0.020717190917827, "H<unicode>", "contcor1", 0.1700000001,
+                                      0.172246647640362, 0.413317808786661, "TRUE", 0.172119984194013,
+                                      0.00178831436723675, -0.703559792529432, "H<unicode>", "(Intercept)",
+                                      0.0400000001, -0.344410402566418, -0.0421571876889891, "FALSE",
+                                      0.111380392845284, 0.00392835331721267, -0.0264265297206333,
+                                      "H<unicode>", "contcor1", 0.0900000001, 0.184738361769119, 0.408487141752064,
+                                      "FALSE", 0.246974784074955, -0.00151465398510327, -0.590887384995991,
+                                      "H<unicode>", "facFive (2)", 0.8700000001, -0.00501676070321145,
+                                      0.491304466532988, "FALSE", 0.32777313979979, -0.00117245889452167,
+                                      0.0281777225625422, "H<unicode>", "facFive (3)", 0.0400000001,
+                                      0.494650964943703, 1.31579806783013, "FALSE", 0.285482839169982,
+                                      0.00239407746841372, -0.62223702753946, "H<unicode>", "facFive (4)",
+                                      0.8500000001, -0.0628504250479154, 0.525008770969966, "FALSE",
+                                      0.323456454621169, 0.00998699071976084, -1.01274730074905, "H<unicode>",
+                                      "facFive (5)", 0.5700000001, 0.323508910403083, 0.803874682329656
                                       )
                                  )
 })
@@ -1022,4 +1023,40 @@ test_that("VIF is correct when the model contains factors", {
          0.00143678740883328, 17, 0.0320323631529717, 0.451475486051242,
          0.531086364342148, 0.416285068431465, 0.491762787848195, "H<unicode>"
     ))
+})
+
+test_that("Standardized coefficients use the WLS weights", {
+  # https://github.com/jasp-stats/jasp-issues/issues/4727
+  # with one predictor the standardized coefficient equals the weighted correlation, which is R:
+  # cov.wt(cbind(x, y), wt = w, cor = TRUE)$cor[1, 2] = sqrt(summary(lm(y ~ x, weights = w))$r.squared) = 0.788771149090996
+  dataset <- data.frame(y = c(4, 7, 1, 8, 4, 7, 8, 8),
+                        x = c(3, 9, 4, 8, 6, 7, 7, 6),
+                        w = c(1, 1, 4, 4, 4, 4, 4, 4))
+  options <- initOptsLinReg()
+  options$dependent <- "y"
+  options$covariates <- "x"
+  options$weights <- "w"
+  options$modelTerms <- list(
+    list(components = NULL, name = "model0", title = "Model 0"),
+    list(components = "x", name = "model1", title = "Model 1")
+  )
+  results <- jaspTools::runAnalysis("RegressionLinear", dataset, options)
+  table <- results[["results"]][["modelContainer"]][["collection"]][["modelContainer_coeffTable"]][["data"]]
+  expect_equal(table[[3]][["standCoeff"]], 0.788771149090996, tolerance = 1e-8)
+
+  # with several predictors and an interaction: coef(lm(z(y) ~ z(x1) + z(x2) + z(x1 * x2), weights = w))
+  # where z() standardises with the weighted mean and the weighted standard deviation
+  dataset <- data.frame(y  = c(3, 6, 5, 9, 6, 9, 10, 2, 11, 8),
+                        x1 = c(2, 4, 3, 7, 5, 6, 8, 1, 9, 5),
+                        x2 = c(5, 3, 6, 2, 4, 7, 3, 6, 2, 8),
+                        w  = c(1, 2, 1, 3, 2, 1, 4, 2, 1, 3))
+  options$covariates <- c("x1", "x2")
+  options$modelTerms <- list(
+    list(components = NULL, name = "model0", title = "Model 0"),
+    list(components = list("x1", "x2", list("x1", "x2")), name = "model1", title = "Model 1")
+  )
+  results <- jaspTools::runAnalysis("RegressionLinear", dataset, options)
+  table <- results[["results"]][["modelContainer"]][["collection"]][["modelContainer_coeffTable"]][["data"]]
+  standCoeffs <- vapply(table[3:5], `[[`, numeric(1), "standCoeff")
+  expect_equal(standCoeffs, c(0.900633217756624, -0.00672368862837408, 0.199000668687073), tolerance = 1e-8)
 })

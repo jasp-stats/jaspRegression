@@ -109,8 +109,8 @@
 <text x='497.59' y='534.27' text-anchor='middle' style='font-size: 17.00px; font-family: sans;' textLength='33.09px' lengthAdjust='spacingAndGlyphs'>1.10</text>
 <text x='594.29' y='534.27' text-anchor='middle' style='font-size: 17.00px; font-family: sans;' textLength='33.09px' lengthAdjust='spacingAndGlyphs'>1.15</text>
 <text x='690.99' y='534.27' text-anchor='middle' style='font-size: 17.00px; font-family: sans;' textLength='33.09px' lengthAdjust='spacingAndGlyphs'>1.20</text>
-<text x='400.89' y='566.78' text-anchor='middle' style='font-size: 20.40px; font-family: sans;' textLength='119.08px' lengthAdjust='spacingAndGlyphs'>jaspColumn1</text>
-<text transform='translate(19.02,263.90) rotate(-90)' text-anchor='middle' style='font-size: 20.40px; font-family: sans;' textLength='119.08px' lengthAdjust='spacingAndGlyphs'>jaspColumn2</text>
+<text x='400.89' y='566.78' text-anchor='middle' style='font-size: 20.40px; font-family: sans;' textLength='112.27px' lengthAdjust='spacingAndGlyphs'>Height Ratio</text>
+<text transform='translate(19.02,263.90) rotate(-90)' text-anchor='middle' style='font-size: 20.40px; font-family: sans;' textLength='117.96px' lengthAdjust='spacingAndGlyphs'>Popular Vote</text>
 <text x='400.89' y='11.70' text-anchor='middle' style='font-size: 17.00px; font-family: sans;' textLength='231.54px' lengthAdjust='spacingAndGlyphs'>analysis-1_figure-2_scatterplot</text>
 </g>
 </svg>

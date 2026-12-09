@@ -134,11 +134,15 @@
 #' @param weights, Prior weights of the model. Mandatory when the binomial family is selected. In this case, the name changes to total Number of Trials, and the dependent variable now refers to the proportion of success (between 0 and 1).
 #' @param workingResponseVsLinearPredictorPlot, Displays a scatter plot of the model's working responses z against the predicted linear predictor values.
 #'    Defaults to \code{FALSE}.
+#' @param ... options that are not an argument of this function: the options of an older version of the
+#'   analysis, to be used together with `version`. They are upgraded to the options of this version.
+#' @export
 GeneralizedLinearModel <- function(
           data = NULL,
           version = "1",
           formula = NULL,
           isNuisance = NULL,
+          brantTest = FALSE,
           coefficientCi = FALSE,
           coefficientCiLevel = 0.95,
           coefficientEstimate = TRUE,
@@ -201,14 +205,15 @@ GeneralizedLinearModel <- function(
           tolerance = FALSE,
           vif = FALSE,
           weights = list(types = list(), value = ""),
-          workingResponseVsLinearPredictorPlot = FALSE) {
+          workingResponseVsLinearPredictorPlot = FALSE,
+          ...) {
 
-   defaultArgCalls <- formals(jaspRegression::GeneralizedLinearModel)
-   defaultArgs <- lapply(defaultArgCalls, eval)
-   options <- as.list(match.call())[-1L]
-   options <- lapply(options, eval)
-   defaults <- setdiff(names(defaultArgs), names(options))
-   options[defaults] <- defaultArgs[defaults]
+   options <- mget(setdiff(names(formals(sys.function())), "..."), envir = environment(), inherits = FALSE)
+   options <- c(options, list(...))
+   if (!all(nzchar(names(options))) || anyDuplicated(names(options)))
+      stop("The extra options given to GeneralizedLinearModel must be named, each name once.")
+   if (...length() > 0L && missing(version))
+      stop("GeneralizedLinearModel has no option ", paste(names(list(...)), collapse = ", "), ". Options of an older version need the `version` they were written for.")
    options[["data"]] <- NULL
    options[["version"]] <- NULL
 
@@ -227,5 +232,7 @@ GeneralizedLinearModel <- function(
    for (name in optionsWithFormula) {
       if ((name %in% optionsWithFormula) && inherits(options[[name]], "formula")) options[[name]] = jaspBase::jaspFormula(options[[name]], data)   }
 
+   # Options not given in the call get their default from the form, which can depend on the other options.
+   options <- options[names(options) %in% names(match.call())[-1L]]
    return(jaspBase::runWrappedAnalysis("jaspRegression", "GeneralizedLinearModel", "GeneralizedLinearModel.qml", options, version, TRUE))
 }

@@ -1,19 +1,25 @@
 context("Example: Physical Activity and BMI")
 
 # This test file was auto-generated from a JASP example file.
-# The JASP file is stored in the module's examples/ folder.
+# The JASP file is stored in the module's inst/examples/ folder.
 
 test_that("RegressionLinear (analysis 2) results match", {
 
-  # Load from JASP example file
-  jaspFile <- testthat::test_path("..", "..", "examples", "Physical Activity and BMI.jasp")
-  opts <- jaspTools::analysisOptions(jaspFile)[[2]]
-  dataset <- jaspTools::extractDatasetFromJASPFile(jaspFile)
-
-  # Encode and run analysis
-  encoded <- jaspTools:::encodeOptionsAndDataset(opts, dataset)
+  # Run the R syntax of analysis 2 of the JASP example file on the data of the file
+  jaspFile <- exampleJaspFile("Physical Activity and BMI.jasp")
   set.seed(1)
-  results <- jaspTools::runAnalysis("RegressionLinear", encoded$dataset, encoded$options, encodedDataset = TRUE)
+  results <- jaspTools::runAnalysisSyntax(jaspFile = jaspFile, jaspRegression::RegressionLinear(
+          data = NULL,
+          version = "0.96.5",
+          coefficientCi = TRUE,
+          covariates = ~ PA,
+          dependent = ~ BMI,
+          modelTerms = list(list(components = list(types = list(), value = list()), name = "model0", title = "Model 0"), list(components = list(types = "scale", value = list("PA")), name = "model1", title = "Model 1")),
+          optimizationPlotCustomParameterValues = list(optionKey = "variable", types = "scale", value = list(list(variable = "PA"))),
+          rSquaredChange = FALSE,
+          residualCasewiseDiagnosticCooksDistanceThreshold = 0,
+          residualCasewiseDiagnosticType = "allCases",
+          residualHistogramStandardizedPlot = FALSE))
 
   table <- results[["results"]][["modelContainer"]][["collection"]][["modelContainer_anovaTable"]][["data"]]
   jaspTools::expect_equal_tables(table,
@@ -29,7 +35,7 @@ test_that("RegressionLinear (analysis 2) results match", {
      "TRUE", 1.41197828710779, 26.7762221827865, "M<unicode>", "(Intercept)",
      5.70690457996434e-38, 20.9480892235324, 29.5782471400245, 32.3802720972626,
      "FALSE", 0.158336131923101, -0.968898666442348, "M<unicode>",
-     "jaspColumn1", 7.50303223656677e-05, -0.385409058932744, -4.13478438443952,
+     "PA", 7.50303223656677e-05, -0.385409058932744, -4.13478438443952,
      -0.654685765768193, -0.340472865094038))
 
   table <- results[["results"]][["modelContainer"]][["collection"]][["modelContainer_summaryTable"]][["data"]]

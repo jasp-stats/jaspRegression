@@ -40,7 +40,8 @@ CorrelationBayesian(
   spearman = FALSE,
   supportCorrelationFlagged = FALSE,
   variablePairs = list(),
-  variables = list(types = list(), value = list())
+  variables = list(types = list(), value = list()),
+  ...
 )
 }
 \arguments{
@@ -102,6 +103,9 @@ Defaults to \code{TRUE}.}
 Defaults to \code{FALSE}.}
 
 \item{variables, }{Variables for which to compute the correlation coefficient.}
+
+\item{...}{options that are not an argument of this function: the options of an older version of the
+analysis, to be used together with `version`. They are upgraded to the options of this version.}
 }
 \description{
 The Bayesian Correlation analysis allows for the estimation of the population correlation, as well as the comparison of hypotheses. The three comparisons are (i) between the null hypothesis (H0) that the correlation between pairs of variables equals 0, and the alternative hypothesis (H1) that the population correlation takes its value between -1 and 1; (ii) between H0 and the alternative hypothesis (H+) that the population correlation is positive; and (iii) between H0 and the alternative hypothesis (H-) that the population correlation is negative. All possible pairs of the specified variables are analyzed.

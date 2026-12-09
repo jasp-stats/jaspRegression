@@ -294,7 +294,7 @@ msgstr "Información de estimación"
 
 msgctxt "CorrelationBayesian|"
 msgid "Testing info"
-msgstr "Información de contraste"
+msgstr "Comprobar la información"
 
 msgctxt "CorrelationBayesian|"
 msgid "Bayes factor robustness check"
@@ -3510,8 +3510,8 @@ msgid ""
 "be numerically unstable for large n or R2 close to 1. Default choice of "
 "alpha is 3."
 msgstr ""
-"Una mezcla de g-previas en las que la previa de g/(1+g) es una Beta(1, "
-"alpha/2). Esto utiliza la biblioteca Cephes para la evaluación de las "
+"Una mezcla de g-previas en las que la previa de g/(1+g) es una Beta(1, alpha/"
+"2). Esto utiliza la biblioteca Cephes para la evaluación de las "
 "verosimiltudes marginales y puede ser numéricamente inestable para n grande "
 "o R2 cercano a 1. La elección predeterminada de alfa es 3."
 
@@ -3652,7 +3652,7 @@ msgstr ""
 
 msgctxt "RegressionLogistic|"
 msgid "Adds every two-way interaction."
-msgstr "Añade toda interacción bidireccional."
+msgstr "Añade toda interacción de dos factores."
 
 msgctxt "RegressionLogistic|"
 msgid ""

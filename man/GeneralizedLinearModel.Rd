@@ -9,6 +9,7 @@ GeneralizedLinearModel(
   version = "1",
   formula = NULL,
   isNuisance = NULL,
+  brantTest = FALSE,
   coefficientCi = FALSE,
   coefficientCiLevel = 0.95,
   coefficientEstimate = TRUE,
@@ -71,7 +72,8 @@ GeneralizedLinearModel(
   tolerance = FALSE,
   vif = FALSE,
   weights = list(types = list(), value = ""),
-  workingResponseVsLinearPredictorPlot = FALSE
+  workingResponseVsLinearPredictorPlot = FALSE,
+  ...
 )
 }
 \arguments{
@@ -197,6 +199,9 @@ Defaults to \code{FALSE}.}
 
 \item{workingResponseVsLinearPredictorPlot, }{Displays a scatter plot of the model's working responses z against the predicted linear predictor values.
 Defaults to \code{FALSE}.}
+
+\item{...}{options that are not an argument of this function: the options of an older version of the
+analysis, to be used together with `version`. They are upgraded to the options of this version.}
 }
 \description{
 A generalized linear model (GLM) is a flexible extension of ordinary linear regression. A widely used GLM is binary logistic regression. Generally speaking, a GLM consists of a random component and a systematic component:
