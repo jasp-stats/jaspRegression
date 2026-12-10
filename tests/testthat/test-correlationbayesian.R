@@ -147,7 +147,7 @@ options$pairsMethod <- "kendall"
 options$variablePairs <- list(c("Month", "Stress.frequency"))
 options$priorWidth <- 1
 set.seed(1)
-results <- jaspTools::runAnalysis("CorrelationBayesian", "Memory of Life Stresses.csv", options)
+results <- jaspTools::runAnalysis("CorrelationBayesian", testthat::test_path("Memory of Life Stresses.csv"), options)
 
 test_that("Bayesian Kendall's Tau Correlations table results match", {
   table <- results[["results"]][["corBayesTable"]][["data"]]
