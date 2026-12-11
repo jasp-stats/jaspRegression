@@ -592,24 +592,17 @@
   # type = "Y" : outcome scaled
   # type = "XY" : covariates and outcomes scaled
   # NB: factors (dummy-coded) will never be scaled.
-  if (attr(glmModel[["terms"]], "intercept"))
-    b <- summary(glmModel)[["coefficients"]][-1,1]
-  else
-    b <- summary(glmModel)[["coefficients"]][,1]
+  # The variables are scaled in place, so every column keeps its name and the coefficients come in the order of the
+  # original model, also when a factor comes before a covariate (jasp-stats/jasp-issues#4751).
+  stdDat <- glmModel[["model"]]
 
-  factors <- names(glmModel[["xlevels"]])
-  xmod <- glmModel[["model"]][!names(glmModel[["model"]]) %in% factors][,-1]
-  xfac <- glmModel[["model"]][names(glmModel[["model"]]) %in% factors]
-  ymod <- glmModel[["model"]][1]
+  isCovariate    <- !names(stdDat) %in% names(glmModel[["xlevels"]])
+  isCovariate[1] <- FALSE # the outcome
 
-  if (type == "X")
-    stdDat <- cbind(ymod, scale(xmod), xfac)
-  else if (type == "Y")
-    stdDat <- cbind(scale(ymod), xmod, xfac)
-  else if (type == "XY")
-    stdDat <- cbind(scale(ymod), scale(xmod), xfac)
-
-  names(stdDat) <- names(glmModel[["model"]])
+  if (type %in% c("X", "XY"))
+    stdDat[isCovariate] <- lapply(stdDat[isCovariate], function(x) as.numeric(scale(x)))
+  if (type %in% c("Y", "XY"))
+    stdDat[[1]] <- as.numeric(scale(stdDat[[1]]))
 
   stdMod <- stats::glm(formula = glmModel[["formula"]], data = stdDat,
                        family = glmModel[["family"]])
