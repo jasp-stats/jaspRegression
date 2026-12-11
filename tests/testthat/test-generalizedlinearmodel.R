@@ -478,7 +478,11 @@ test_that("Brant test runs successfully and matches STATA's brant output", {
   results <- jaspTools::runAnalysis("GeneralizedLinearModel", dataset, options)
   snapshotTableNode <- results[["results"]][["brantTable"]]
   table <- snapshotTableNode[["data"]]
-  jaspTools::expect_snapshot_table(snapshotTableNode, "brant-test-runs-successfully-and-matches-stata-s-brant-output")
+  # With VGAM 1.1-14, the threshold fits differ slightly across R platforms.
+  jaspTools::expect_snapshot_table(
+    snapshotTableNode, "brant-test-runs-successfully-and-matches-stata-s-brant-output",
+    columns = list(chiSq = list(rtol = 4e-7), p = list(rtol = 3e-7, atol = 0))
+  )
 })
 
 test_that("Brant test correctly identifies perfect separation", {
