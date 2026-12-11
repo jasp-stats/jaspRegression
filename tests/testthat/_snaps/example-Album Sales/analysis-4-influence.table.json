@@ -1,0 +1,145 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "caseN": 1,
+      "cooksDistance": 0.05870388206017204,
+      "dependent": 330,
+      "predicted": 229.92025478255943,
+      "residual": 100.07974521744057,
+      "stdResidual": 2.177404082383754
+    },
+    {
+      "caseN": 2,
+      "cooksDistance": 0.01088943225000396,
+      "dependent": 120,
+      "predicted": 228.94899172587884,
+      "residual": -108.94899172587884,
+      "stdResidual": -2.3230827786547907
+    },
+    {
+      "caseN": 10,
+      "cooksDistance": 0.017756471647923995,
+      "dependent": 300,
+      "predicted": 200.46624875604127,
+      "residual": 99.53375124395873,
+      "stdResidual": 2.1302887762946856
+    },
+    {
+      "caseN": 47,
+      "cooksDistance": 0.02411518791531301,
+      "dependent": 40,
+      "predicted": 154.96981928383605,
+      "residual": -114.96981928383605,
+      "stdResidual": -2.460996150919228
+    },
+    {
+      "caseN": 52,
+      "cooksDistance": 0.03315917737165745,
+      "dependent": 190,
+      "predicted": 92.59733853517622,
+      "residual": 97.40266146482378,
+      "stdResidual": 2.0994462133587044
+    },
+    {
+      "caseN": 55,
+      "cooksDistance": 0.04041589657073597,
+      "dependent": 190,
+      "predicted": 304.12308139571445,
+      "residual": -114.12308139571445,
+      "stdResidual": -2.4559129351370736
+    },
+    {
+      "caseN": 61,
+      "cooksDistance": 0.005948358028308778,
+      "dependent": 300,
+      "predicted": 201.1897049782316,
+      "residual": 98.81029502176841,
+      "stdResidual": 2.104078752900706
+    },
+    {
+      "caseN": 68,
+      "cooksDistance": 0.022288983119374564,
+      "dependent": 70,
+      "predicted": 180.4156415061731,
+      "residual": -110.4156415061731,
+      "stdResidual": -2.363549409811693
+    },
+    {
+      "caseN": 100,
+      "cooksDistance": 0.03136402063517716,
+      "dependent": 250,
+      "predicted": 152.71333907621366,
+      "residual": 97.28666092378634,
+      "stdResidual": 2.095399160767416
+    },
+    {
+      "caseN": 164,
+      "cooksDistance": 0.07076588175162393,
+      "dependent": 120,
+      "predicted": 241.32404875998006,
+      "residual": -121.32404875998006,
+      "stdResidual": -2.628814090716543
+    },
+    {
+      "caseN": 169,
+      "cooksDistance": 0.05086699972030787,
+      "dependent": 360,
+      "predicted": 215.86753770613842,
+      "residual": 144.13246229386158,
+      "stdResidual": 3.0933329665313445
+    },
+    {
+      "caseN": 200,
+      "cooksDistance": 0.02513455309593718,
+      "dependent": 110,
+      "predicted": 207.2060597036308,
+      "residual": -97.20605970363081,
+      "stdResidual": -2.0880441737565745
+    }
+  ],
+  "footnotes": [],
+  "name": "modelContainer_influenceTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "caseN",
+        "title": "Case Number",
+        "type": "integer"
+      },
+      {
+        "format": "dp:3",
+        "name": "stdResidual",
+        "title": "Std. Residual",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "dependent",
+        "title": "sales",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "predicted",
+        "title": "Predicted Value",
+        "type": "number"
+      },
+      {
+        "format": "dp:3",
+        "name": "residual",
+        "title": "Residual",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "cooksDistance",
+        "title": "Cook's Distance",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Influential Cases"
+}

@@ -1,0 +1,79 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "aic": 150.1467687369902,
+      "bic": 150.54466400978856,
+      "chi": "",
+      "ddf": "",
+      "dev": 112.670049156685,
+      "dof": 10,
+      "mod": "H₀",
+      "pvl": ""
+    },
+    {
+      "aic": 49.8081852397221,
+      "bic": 50.60397578531884,
+      "chi": 102.33858349726808,
+      "ddf": 1,
+      "dev": 10.331465659416914,
+      "dof": 9,
+      "mod": "H₁",
+      "pvl": 4.679878746080749e-24
+    }
+  ],
+  "footnotes": [],
+  "name": "modelSummary",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "mod",
+        "title": "Model",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "dev",
+        "title": "Deviance",
+        "type": "number"
+      },
+      {
+        "name": "dof",
+        "title": "Residual df",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "aic",
+        "title": "AIC",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "bic",
+        "title": "BIC",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "chi",
+        "title": "Χ²",
+        "type": "number"
+      },
+      {
+        "name": "ddf",
+        "title": "df",
+        "type": "integer"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "pvl",
+        "title": "p",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Model Summary - DV"
+}

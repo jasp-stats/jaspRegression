@@ -1,0 +1,131 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "(Intercept)": 0.10736514272157203,
+      ".isNewGroup": false,
+      "adverts": 0.1073651427215718,
+      "airplay": null,
+      "attract": null,
+      "condIndex": 1,
+      "dimension": 1,
+      "eigenvalue": 1.7852697145568568,
+      "model": "M₀"
+    },
+    {
+      "(Intercept)": 0.892634857278428,
+      ".isNewGroup": false,
+      "adverts": 0.8926348572784283,
+      "airplay": null,
+      "attract": null,
+      "condIndex": 2.8834024830552276,
+      "dimension": 2,
+      "eigenvalue": 0.2147302854431439,
+      "model": "M₀"
+    },
+    {
+      "(Intercept)": 0.0027733197842981084,
+      ".isNewGroup": true,
+      "adverts": 0.022585735005973533,
+      "airplay": 0.01121716054608218,
+      "attract": 0.0029255359699433855,
+      "condIndex": 1,
+      "dimension": 1,
+      "eigenvalue": 3.5620911600709073,
+      "model": "M₁"
+    },
+    {
+      "(Intercept)": 0.006384202334640022,
+      ".isNewGroup": false,
+      "adverts": 0.9598845477493668,
+      "airplay": 0.05348361692527843,
+      "attract": 0.007629124196809433,
+      "condIndex": 3.40061065062144,
+      "dimension": 2,
+      "eigenvalue": 0.30802871793237097,
+      "model": "M₁"
+    },
+    {
+      "(Intercept)": 0.05368636678541213,
+      ".isNewGroup": false,
+      "adverts": 0.015217503078323527,
+      "airplay": 0.9324047792456742,
+      "attract": 0.06854064158887255,
+      "condIndex": 5.703692609052874,
+      "dimension": 3,
+      "eigenvalue": 0.10949462632810379,
+      "model": "M₁"
+    },
+    {
+      "(Intercept)": 0.9371561110956498,
+      ".isNewGroup": false,
+      "adverts": 0.002312214166336123,
+      "airplay": 0.0028944432829651314,
+      "attract": 0.9209046982443747,
+      "condIndex": 13.218795288024271,
+      "dimension": 4,
+      "eigenvalue": 0.020385495668616208,
+      "model": "M₁"
+    }
+  ],
+  "footnotes": [],
+  "name": "modelContainer_collinearityTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "model",
+        "title": "Model",
+        "type": "string"
+      },
+      {
+        "name": "dimension",
+        "title": "Dimension",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "eigenvalue",
+        "title": "Eigenvalue",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "condIndex",
+        "title": "Condition Index",
+        "type": "number"
+      },
+      {
+        "format": "number",
+        "name": "(Intercept)",
+        "overTitle": "Variance Proportions",
+        "title": "(Intercept)",
+        "type": "number"
+      },
+      {
+        "format": "number",
+        "name": "adverts",
+        "overTitle": "Variance Proportions",
+        "title": "adverts",
+        "type": "number"
+      },
+      {
+        "format": "number",
+        "name": "airplay",
+        "overTitle": "Variance Proportions",
+        "title": "airplay",
+        "type": "number"
+      },
+      {
+        "format": "number",
+        "name": "attract",
+        "overTitle": "Variance Proportions",
+        "title": "attract",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Collinearity Diagnostics"
+}

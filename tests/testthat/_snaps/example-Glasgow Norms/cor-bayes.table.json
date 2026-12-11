@@ -1,0 +1,622 @@
+{
+  "casesAcrossColumns": false,
+  "citation": [
+    "Ly, A., Marsman, M., Wagenmakers, E.-J. (2018). Analytic Posteriors for Pearson's Correlation Coefficient. Statistica Neerlandica, 72(1), 4-13.",
+    "Ly, A., Verhagen, A. J. & Wagenmakers, E.-J. (2016). Harold Jeffreys's Default Bayes Factor Hypothesis Tests: Explanation, Extension, and Application in Psychology. Journal of Mathematical Psychology, 72, 19-32."
+  ],
+  "data": [
+    {
+      ".isNewGroup": true,
+      "M AOA": null,
+      "M AROU": "—",
+      "M CNC": null,
+      "M DOM": null,
+      "M FAM": null,
+      "M GEND": null,
+      "M IMAG": null,
+      "M SIZE": null,
+      "M VAL": null,
+      "itemColumn": "Pearson's r",
+      "variable": "1. M AROU"
+    },
+    {
+      ".isNewGroup": false,
+      "M AOA": null,
+      "M AROU": "—",
+      "M CNC": null,
+      "M DOM": null,
+      "M FAM": null,
+      "M GEND": null,
+      "M IMAG": null,
+      "M SIZE": null,
+      "M VAL": null,
+      "itemColumn": "BF₁₀",
+      "variable": ""
+    },
+    {
+      ".isNewGroup": false,
+      "M AOA": null,
+      "M AROU": "—",
+      "M CNC": null,
+      "M DOM": null,
+      "M FAM": null,
+      "M GEND": null,
+      "M IMAG": null,
+      "M SIZE": null,
+      "M VAL": null,
+      "itemColumn": "Upper 95% CI",
+      "variable": ""
+    },
+    {
+      ".isNewGroup": false,
+      "M AOA": null,
+      "M AROU": "—",
+      "M CNC": null,
+      "M DOM": null,
+      "M FAM": null,
+      "M GEND": null,
+      "M IMAG": null,
+      "M SIZE": null,
+      "M VAL": null,
+      "itemColumn": "Lower 95% CI",
+      "variable": ""
+    },
+    {
+      ".isNewGroup": true,
+      "M AOA": null,
+      "M AROU": 0.31703438611428775,
+      "M CNC": null,
+      "M DOM": null,
+      "M FAM": null,
+      "M GEND": null,
+      "M IMAG": null,
+      "M SIZE": null,
+      "M VAL": "—",
+      "itemColumn": "Pearson's r",
+      "variable": "2. M VAL"
+    },
+    {
+      ".isNewGroup": false,
+      "M AOA": null,
+      "M AROU": 7.312103942565096e+125,
+      "M CNC": null,
+      "M DOM": null,
+      "M FAM": null,
+      "M GEND": null,
+      "M IMAG": null,
+      "M SIZE": null,
+      "M VAL": "—",
+      "itemColumn": "BF₁₀",
+      "variable": ""
+    },
+    {
+      ".isNewGroup": false,
+      "M AOA": null,
+      "M AROU": 0.3404147446706778,
+      "M CNC": null,
+      "M DOM": null,
+      "M FAM": null,
+      "M GEND": null,
+      "M IMAG": null,
+      "M SIZE": null,
+      "M VAL": "—",
+      "itemColumn": "Upper 95% CI",
+      "variable": ""
+    },
+    {
+      ".isNewGroup": false,
+      "M AOA": null,
+      "M AROU": 0.29310016872773725,
+      "M CNC": null,
+      "M DOM": null,
+      "M FAM": null,
+      "M GEND": null,
+      "M IMAG": null,
+      "M SIZE": null,
+      "M VAL": "—",
+      "itemColumn": "Lower 95% CI",
+      "variable": ""
+    },
+    {
+      ".footnotes": {
+        "M VAL": [
+          0
+        ]
+      },
+      ".isNewGroup": true,
+      "M AOA": null,
+      "M AROU": 0.3472921422033926,
+      "M CNC": null,
+      "M DOM": "—",
+      "M FAM": null,
+      "M GEND": null,
+      "M IMAG": null,
+      "M SIZE": null,
+      "M VAL": 0.7100306808656053,
+      "itemColumn": "Pearson's r",
+      "variable": "3. M DOM"
+    },
+    {
+      ".isNewGroup": false,
+      "M AOA": null,
+      "M AROU": 1.249379765390891e+153,
+      "M CNC": null,
+      "M DOM": "—",
+      "M FAM": null,
+      "M GEND": null,
+      "M IMAG": null,
+      "M SIZE": null,
+      "M VAL": "∞",
+      "itemColumn": "BF₁₀",
+      "variable": ""
+    },
+    {
+      ".isNewGroup": false,
+      "M AOA": null,
+      "M AROU": 0.3701250109672718,
+      "M CNC": null,
+      "M DOM": "—",
+      "M FAM": null,
+      "M GEND": null,
+      "M IMAG": null,
+      "M SIZE": null,
+      "M VAL": "",
+      "itemColumn": "Upper 95% CI",
+      "variable": ""
+    },
+    {
+      ".isNewGroup": false,
+      "M AOA": null,
+      "M AROU": 0.32386608980062315,
+      "M CNC": null,
+      "M DOM": "—",
+      "M FAM": null,
+      "M GEND": null,
+      "M IMAG": null,
+      "M SIZE": null,
+      "M VAL": "",
+      "itemColumn": "Lower 95% CI",
+      "variable": ""
+    },
+    {
+      ".isNewGroup": true,
+      "M AOA": null,
+      "M AROU": -0.26496653412028354,
+      "M CNC": "—",
+      "M DOM": 0.03914547589665657,
+      "M FAM": null,
+      "M GEND": null,
+      "M IMAG": null,
+      "M SIZE": null,
+      "M VAL": 0.05632885545117012,
+      "itemColumn": "Pearson's r",
+      "variable": "4. M CNC"
+    },
+    {
+      ".isNewGroup": false,
+      "M AOA": null,
+      "M AROU": 8.678232634447402e+85,
+      "M CNC": "—",
+      "M DOM": 1.1847329381739673,
+      "M FAM": null,
+      "M GEND": null,
+      "M IMAG": null,
+      "M SIZE": null,
+      "M VAL": 113.5246313662453,
+      "itemColumn": "BF₁₀",
+      "variable": ""
+    },
+    {
+      ".isNewGroup": false,
+      "M AOA": null,
+      "M AROU": -0.24027435523722418,
+      "M CNC": "—",
+      "M DOM": 0.06536329965344301,
+      "M FAM": null,
+      "M GEND": null,
+      "M IMAG": null,
+      "M SIZE": null,
+      "M VAL": 0.0824870482477853,
+      "itemColumn": "Upper 95% CI",
+      "variable": ""
+    },
+    {
+      ".isNewGroup": false,
+      "M AOA": null,
+      "M AROU": -0.2891802497685988,
+      "M CNC": "—",
+      "M DOM": 0.012851754286467898,
+      "M FAM": null,
+      "M GEND": null,
+      "M IMAG": null,
+      "M SIZE": null,
+      "M VAL": 0.030061627625423304,
+      "itemColumn": "Lower 95% CI",
+      "variable": ""
+    },
+    {
+      ".footnotes": {
+        "M CNC": [
+          0
+        ]
+      },
+      ".isNewGroup": true,
+      "M AOA": null,
+      "M AROU": -0.101350145944514,
+      "M CNC": 0.9082515839969231,
+      "M DOM": 0.06946409345623811,
+      "M FAM": null,
+      "M GEND": null,
+      "M IMAG": "—",
+      "M SIZE": null,
+      "M VAL": 0.09091803512966391,
+      "itemColumn": "Pearson's r",
+      "variable": "5. M IMAG"
+    },
+    {
+      ".isNewGroup": false,
+      "M AOA": null,
+      "M AROU": 46436035825.36042,
+      "M CNC": "∞",
+      "M DOM": 11325.271205663164,
+      "M FAM": null,
+      "M GEND": null,
+      "M IMAG": "—",
+      "M SIZE": null,
+      "M VAL": 168810006.19827044,
+      "itemColumn": "BF₁₀",
+      "variable": ""
+    },
+    {
+      ".isNewGroup": false,
+      "M AOA": null,
+      "M AROU": -0.07522637978642877,
+      "M CNC": "",
+      "M DOM": 0.09556631360953238,
+      "M FAM": null,
+      "M GEND": null,
+      "M IMAG": "—",
+      "M SIZE": null,
+      "M VAL": 0.11690951112701642,
+      "itemColumn": "Upper 95% CI",
+      "variable": ""
+    },
+    {
+      ".isNewGroup": false,
+      "M AOA": null,
+      "M AROU": -0.1272791243984701,
+      "M CNC": "",
+      "M DOM": 0.04322763501733662,
+      "M FAM": null,
+      "M GEND": null,
+      "M IMAG": "—",
+      "M SIZE": null,
+      "M VAL": 0.06475146775253737,
+      "itemColumn": "Lower 95% CI",
+      "variable": ""
+    },
+    {
+      ".isNewGroup": true,
+      "M AOA": null,
+      "M AROU": 0.18929296484154876,
+      "M CNC": 0.09241048750616136,
+      "M DOM": 0.1919307215454247,
+      "M FAM": "—",
+      "M GEND": null,
+      "M IMAG": 0.21041838284916875,
+      "M SIZE": null,
+      "M VAL": 0.24571555076647836,
+      "itemColumn": "Pearson's r",
+      "variable": "6. M FAM"
+    },
+    {
+      ".isNewGroup": false,
+      "M AOA": null,
+      "M AROU": 1.562675542649606e+42,
+      "M CNC": 362975534.58878297,
+      "M DOM": 2.826329402829442e+43,
+      "M FAM": "—",
+      "M GEND": null,
+      "M IMAG": 6.21099982812573e+52,
+      "M SIZE": null,
+      "M VAL": 1.8399818854963012e+73,
+      "itemColumn": "BF₁₀",
+      "variable": ""
+    },
+    {
+      ".isNewGroup": false,
+      "M AOA": null,
+      "M AROU": 0.2144711636082004,
+      "M CNC": 0.11839336895468922,
+      "M DOM": 0.21708023991673464,
+      "M FAM": "—",
+      "M GEND": null,
+      "M IMAG": 0.2353568525612273,
+      "M SIZE": null,
+      "M VAL": 0.2702024166554,
+      "itemColumn": "Upper 95% CI",
+      "variable": ""
+    },
+    {
+      ".isNewGroup": false,
+      "M AOA": null,
+      "M AROU": 0.1637603365491791,
+      "M CNC": 0.06624968949469157,
+      "M DOM": 0.16642220885549808,
+      "M FAM": "—",
+      "M GEND": null,
+      "M IMAG": 0.1850893727852465,
+      "M SIZE": null,
+      "M VAL": 0.22078030113987324,
+      "itemColumn": "Lower 95% CI",
+      "variable": ""
+    },
+    {
+      ".footnotes": {
+        "M FAM": [
+          0
+        ],
+        "M IMAG": [
+          0
+        ]
+      },
+      ".isNewGroup": true,
+      "M AOA": "—",
+      "M AROU": -9.88699815533153e-05,
+      "M CNC": -0.3670556054341187,
+      "M DOM": -0.12940803436743314,
+      "M FAM": -0.6722648977862488,
+      "M GEND": null,
+      "M IMAG": -0.47696045358457295,
+      "M SIZE": null,
+      "M VAL": -0.187006591212369,
+      "itemColumn": "Pearson's r",
+      "variable": "7. M AOA"
+    },
+    {
+      ".isNewGroup": false,
+      "M AOA": "—",
+      "M AROU": 0.01681854138668893,
+      "M CNC": 3.9657628094000014e+172,
+      "M DOM": 3.760759763518041e+18,
+      "M FAM": "∞",
+      "M GEND": null,
+      "M IMAG": "∞",
+      "M SIZE": null,
+      "M VAL": 1.3156137182391024e+41,
+      "itemColumn": "BF₁₀",
+      "variable": ""
+    },
+    {
+      ".isNewGroup": false,
+      "M AOA": "—",
+      "M AROU": 0.02619722041510375,
+      "M CNC": -0.34398844228697567,
+      "M DOM": -0.10342807197054005,
+      "M FAM": "",
+      "M GEND": null,
+      "M IMAG": "",
+      "M SIZE": null,
+      "M VAL": -0.16145336165443225,
+      "itemColumn": "Upper 95% CI",
+      "variable": ""
+    },
+    {
+      ".isNewGroup": false,
+      "M AOA": "—",
+      "M AROU": -0.026394768388880663,
+      "M CNC": -0.3895058767690358,
+      "M DOM": -0.15514090775675948,
+      "M FAM": "",
+      "M GEND": null,
+      "M IMAG": "",
+      "M SIZE": null,
+      "M VAL": -0.2122093603499947,
+      "itemColumn": "Lower 95% CI",
+      "variable": ""
+    },
+    {
+      ".footnotes": {
+        "M AROU": [
+          0
+        ]
+      },
+      ".isNewGroup": true,
+      "M AOA": 0.22433725102745808,
+      "M AROU": 0.5150896257209548,
+      "M CNC": -0.4076102330415297,
+      "M DOM": 0.07829017937918473,
+      "M FAM": 0.0377864041988949,
+      "M GEND": null,
+      "M IMAG": -0.3311470286921679,
+      "M SIZE": "—",
+      "M VAL": 0.06788594827412371,
+      "itemColumn": "Pearson's r",
+      "variable": "8. M SIZE"
+    },
+    {
+      ".isNewGroup": false,
+      "M AOA": 2.797279214677451e+60,
+      "M AROU": "∞",
+      "M CNC": 1.4512157598052954e+217,
+      "M DOM": 430595.1608509896,
+      "M FAM": 0.8860311606821197,
+      "M GEND": null,
+      "M IMAG": 1.5162988531250576e+138,
+      "M SIZE": "—",
+      "M VAL": 6189.104218826934,
+      "itemColumn": "BF₁₀",
+      "variable": ""
+    },
+    {
+      ".isNewGroup": false,
+      "M AOA": 0.2491052566237082,
+      "M AROU": "",
+      "M CNC": -0.38534647844021275,
+      "M DOM": 0.10434973962722571,
+      "M FAM": 0.06400828607334086,
+      "M GEND": null,
+      "M IMAG": -0.30744361880036597,
+      "M SIZE": "—",
+      "M VAL": 0.0939953686447661,
+      "itemColumn": "Upper 95% CI",
+      "variable": ""
+    },
+    {
+      ".isNewGroup": false,
+      "M AOA": 0.1991555029144889,
+      "M AROU": "",
+      "M CNC": -0.42921377057098176,
+      "M DOM": 0.052079522450073634,
+      "M FAM": 0.011491251872630892,
+      "M GEND": null,
+      "M IMAG": -0.3542777982027969,
+      "M SIZE": "—",
+      "M VAL": 0.04164531083973477,
+      "itemColumn": "Lower 95% CI",
+      "variable": ""
+    },
+    {
+      ".isNewGroup": true,
+      "M AOA": 0.13770514821341343,
+      "M AROU": -0.127036888188237,
+      "M CNC": 0.12696658207192923,
+      "M DOM": -0.06153934124500779,
+      "M FAM": -0.1765976127161771,
+      "M GEND": "—",
+      "M IMAG": 0.05562667521600139,
+      "M SIZE": 0.15527178127001814,
+      "M VAL": -0.3867471840373733,
+      "itemColumn": "Pearson's r",
+      "variable": "9. M GEND"
+    },
+    {
+      ".isNewGroup": false,
+      "M AOA": 1.9693260572776457e+21,
+      "M AROU": 6.766042120190714e+17,
+      "M CNC": 6.433746319431876e+17,
+      "M DOM": 627.6179614439983,
+      "M FAM": 2.527391656857864e+36,
+      "M GEND": "—",
+      "M IMAG": 91.21528444387131,
+      "M SIZE": 4.2879058065990964e+27,
+      "M VAL": 2.808058602522133e+193,
+      "itemColumn": "BF₁₀",
+      "variable": ""
+    },
+    {
+      ".isNewGroup": false,
+      "M AOA": 0.16337221943231528,
+      "M AROU": -0.10104315300240141,
+      "M CNC": 0.15271813967749903,
+      "M DOM": -0.03528322764201608,
+      "M FAM": -0.15095413421472892,
+      "M GEND": "—",
+      "M IMAG": 0.08178760684535202,
+      "M SIZE": 0.1807877941051843,
+      "M VAL": -0.3640588575344337,
+      "itemColumn": "Upper 95% CI",
+      "variable": ""
+    },
+    {
+      ".isNewGroup": false,
+      "M AOA": 0.11177573718137768,
+      "M AROU": -0.15278791206194475,
+      "M CNC": 0.10097244308347819,
+      "M DOM": -0.0876764071997892,
+      "M FAM": -0.20190884223929761,
+      "M GEND": "—",
+      "M IMAG": 0.029358059283272953,
+      "M SIZE": 0.1294615116257487,
+      "M VAL": -0.4087966562176186,
+      "itemColumn": "Lower 95% CI",
+      "variable": ""
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": [
+        "M VAL"
+      ],
+      "myOrder": 219,
+      "rows": [
+        "M DOMpearsonstat"
+      ],
+      "symbol": 0,
+      "text": "Posterior is too peaked"
+    }
+  ],
+  "name": "corBayesTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "variable",
+        "title": "Variable",
+        "type": "string"
+      },
+      {
+        "name": "itemColumn",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "M AROU",
+        "title": "M AROU",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "M VAL",
+        "title": "M VAL",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "M DOM",
+        "title": "M DOM",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "M CNC",
+        "title": "M CNC",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "M IMAG",
+        "title": "M IMAG",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "M FAM",
+        "title": "M FAM",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "M AOA",
+        "title": "M AOA",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "M SIZE",
+        "title": "M SIZE",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "M GEND",
+        "title": "M GEND",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Bayesian Pearson Correlations"
+}

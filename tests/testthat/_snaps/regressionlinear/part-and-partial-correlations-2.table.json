@@ -1,0 +1,58 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      ".isNewGroup": false,
+      "model": "M₀",
+      "name": "education",
+      "part": -0.10754663758027186,
+      "partial": -0.2182953779007528
+    },
+    {
+      ".isNewGroup": false,
+      "model": "M₀",
+      "name": "prestige",
+      "part": 0.3634796417842825,
+      "partial": 0.6030661450855636
+    },
+    {
+      ".isNewGroup": false,
+      "model": "M₀",
+      "name": "occup_type",
+      "part": 0.23607365853206436,
+      "partial": 0.4407521140108407
+    }
+  ],
+  "footnotes": [],
+  "name": "modelContainer_partialCorTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "model",
+        "title": "Model",
+        "type": "string"
+      },
+      {
+        "name": "name",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "dp:3",
+        "name": "partial",
+        "title": "Partial",
+        "type": "number"
+      },
+      {
+        "format": "dp:3",
+        "name": "part",
+        "title": "Part",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Part And Partial Correlations"
+}

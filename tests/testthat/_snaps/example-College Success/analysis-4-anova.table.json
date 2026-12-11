@@ -1,0 +1,129 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      ".isNewGroup": false,
+      "F": 18.86059398113805,
+      "MS": 9.23744377485107,
+      "SS": 27.712331324553208,
+      "cases": "Regression",
+      "df": 3,
+      "model": "M₀",
+      "p": 6.35876966578536e-11
+    },
+    {
+      ".isNewGroup": false,
+      "F": null,
+      "MS": 0.4897748068851478,
+      "SS": 107.75045751473252,
+      "cases": "Residual",
+      "df": 220,
+      "model": "M₀",
+      "p": null
+    },
+    {
+      ".isNewGroup": false,
+      "F": null,
+      "MS": null,
+      "SS": 135.46278883928574,
+      "cases": "Total",
+      "df": 223,
+      "model": "M₀",
+      "p": null
+    },
+    {
+      ".isNewGroup": true,
+      "F": 11.691377323413672,
+      "MS": 5.728728978257329,
+      "SS": 28.643644891286645,
+      "cases": "Regression",
+      "df": 5,
+      "model": "M₁",
+      "p": 5.058252651811108e-10
+    },
+    {
+      ".isNewGroup": false,
+      "F": null,
+      "MS": 0.4899960731559592,
+      "SS": 106.81914394799911,
+      "cases": "Residual",
+      "df": 218,
+      "model": "M₁",
+      "p": null
+    },
+    {
+      ".isNewGroup": false,
+      "F": null,
+      "MS": null,
+      "SS": 135.46278883928576,
+      "cases": "Total",
+      "df": 223,
+      "model": "M₁",
+      "p": null
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "M₀ includes hsm, hss, hse"
+    },
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "M₁ includes hsm, hss, hse, satm, satv"
+    }
+  ],
+  "name": "modelContainer_anovaTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "model",
+        "title": "Model",
+        "type": "string"
+      },
+      {
+        "name": "cases",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "SS",
+        "title": "Sum of Squares",
+        "type": "number"
+      },
+      {
+        "name": "df",
+        "title": "df",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "MS",
+        "title": "Mean Square",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "F",
+        "title": "F",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p",
+        "title": "p",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "ANOVA"
+}

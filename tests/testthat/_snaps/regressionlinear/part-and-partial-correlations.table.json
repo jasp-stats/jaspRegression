@@ -1,0 +1,58 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      ".isNewGroup": false,
+      "model": "M₀",
+      "name": "debCollin2",
+      "part": -0.009454178616178848,
+      "partial": -0.009454178616178848
+    },
+    {
+      ".isNewGroup": true,
+      "model": "M₁",
+      "name": "debCollin2",
+      "part": -0.019833855945994433,
+      "partial": -0.01986870328514333
+    },
+    {
+      ".isNewGroup": false,
+      "model": "M₁",
+      "name": "contGamma",
+      "part": -0.06171455294398243,
+      "partial": -0.06171731119833692
+    }
+  ],
+  "footnotes": [],
+  "name": "modelContainer_partialCorTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "model",
+        "title": "Model",
+        "type": "string"
+      },
+      {
+        "name": "name",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "dp:3",
+        "name": "partial",
+        "title": "Partial",
+        "type": "number"
+      },
+      {
+        "format": "dp:3",
+        "name": "part",
+        "title": "Part",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Part And Partial Correlations"
+}

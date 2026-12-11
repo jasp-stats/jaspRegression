@@ -22,12 +22,9 @@ test_that("Correlation (analysis 2) results match", {
   testPlot <- results[["state"]][["figures"]][[plotName]][["obj"]]
   jaspTools::expect_equal_plots(testPlot, "analysis-2_figure-1_position-vs-creativity")
 
-  table <- results[["results"]][["mainTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-    list(-0.300241308065175, 0.00125880227934681, -0.373218381287678, 0.00172041688956587,
-     "<unicode>", "<unicode>", "<unicode>", "<unicode>", "Position",
-     "<unicode>", "<unicode>", "<unicode>", "<unicode>", "", "",
-     "", "", "Creativity"))
+  snapshotTableNode <- results[["results"]][["mainTable"]]
+  table <- snapshotTableNode[["data"]]
+  jaspTools::expect_snapshot_table(snapshotTableNode, "analysis-2-main")
 
 })
 

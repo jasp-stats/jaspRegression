@@ -22,10 +22,9 @@ test_that("CorrelationBayesian results match", {
           variablePairs = list(c("Freshness", "Box Office ($M)")),
           variables = ~ Freshness + `Box Office ($M)`))
 
-  table <- results[["results"]][["corBayesTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-    list(5.02017487281891, -0.0286389027751801, "-", "Freshness", "Box Office ($M)"
-    ))
+  snapshotTableNode <- results[["results"]][["corBayesTable"]]
+  table <- snapshotTableNode[["data"]]
+  jaspTools::expect_snapshot_table(snapshotTableNode, "cor-bayes")
 
   plotName <- results[["results"]][["pairsPlotCollection"]][["collection"]][["pairsPlotCollection_Box Office ($M)-Freshness"]][["collection"]][["pairsPlotCollection_Box Office ($M)-Freshness_bfRobustnessPlot"]][["data"]]
   testPlot <- results[["state"]][["figures"]][[plotName]][["obj"]]

@@ -1,0 +1,45 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "BF": 0.2969888928110045,
+      "pair": "v2 - v1"
+    },
+    {
+      "BF": 2.2885103827880484,
+      "pair": "v3 - v1"
+    },
+    {
+      "BF": 0.35437925291445654,
+      "pair": "v3 - v2"
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Evidence shown in favor of a quadratic model (q) against a linear model (l)."
+    }
+  ],
+  "name": "linearityTestTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "pair",
+        "title": "Pair",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "BF",
+        "title": "BF<sub>ql<\/sub>",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Linearity Test"
+}

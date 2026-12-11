@@ -1,0 +1,80 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "N": 103,
+      "SD": 12.57781501324587,
+      "max": 91.64384237485756,
+      "mean": 74.34366990291271,
+      "min": 21.43458701309231,
+      "type": "Predicted Value"
+    },
+    {
+      "N": 103,
+      "SD": 11.70533321761819,
+      "max": 36.4215915872078,
+      "mean": -2.291182346328979e-16,
+      "min": -68.8949230433909,
+      "type": "Residual"
+    },
+    {
+      "N": 103,
+      "SD": 1,
+      "max": 1.3754513366372298,
+      "mean": 2.3802342917583707e-16,
+      "min": -4.206540073462769,
+      "type": "Std. Predicted Value"
+    },
+    {
+      "N": 103,
+      "SD": 1.0168249472776085,
+      "max": 3.117466598989436,
+      "mean": -0.002900228425248047,
+      "min": -6.02974284991784,
+      "type": "Std. Residual"
+    }
+  ],
+  "footnotes": [],
+  "name": "modelContainer_residualsTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "type",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "min",
+        "title": "Minimum",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "max",
+        "title": "Maximum",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "mean",
+        "title": "Mean",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "SD",
+        "title": "SD",
+        "type": "number"
+      },
+      {
+        "name": "N",
+        "title": "N",
+        "type": "integer"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Residuals Statistics"
+}

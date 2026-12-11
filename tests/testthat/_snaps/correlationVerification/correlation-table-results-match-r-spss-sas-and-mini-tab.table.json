@@ -1,0 +1,243 @@
+{
+  "casesAcrossColumns": true,
+  "data": [
+    {
+      "X_kendall_estimate": "—",
+      "X_kendall_lower.ci": "—",
+      "X_kendall_p.value": "—",
+      "X_kendall_upper.ci": "—",
+      "X_pearson_estimate": "—",
+      "X_pearson_lower.ci": "—",
+      "X_pearson_p.value": "—",
+      "X_pearson_upper.ci": "—",
+      "X_spearman_estimate": "—",
+      "X_spearman_lower.ci": "—",
+      "X_spearman_p.value": "—",
+      "X_spearman_upper.ci": "—",
+      "Y_kendall_estimate": 0.6120844930884062,
+      "Y_kendall_lower.ci": 0.5172489679867939,
+      "Y_kendall_p.value": 3.5824301760250146e-16,
+      "Y_kendall_upper.ci": 0.7069200181900185,
+      "Y_pearson_estimate": 0.8064365359633744,
+      "Y_pearson_lower.ci": 0.7200843388698825,
+      "Y_pearson_p.value": 5.1188939606972355e-22,
+      "Y_pearson_upper.ci": 0.8681909691477391,
+      "Y_spearman_estimate": 0.7730333289064962,
+      "Y_spearman_lower.ci": 0.674464778571329,
+      "Y_spearman_p.value": 2.772579608587561e-19,
+      "Y_spearman_upper.ci": 0.8445275124928661,
+      "var1": "X"
+    },
+    {
+      "X_kendall_estimate": "",
+      "X_kendall_lower.ci": "",
+      "X_kendall_p.value": "",
+      "X_kendall_upper.ci": "",
+      "X_pearson_estimate": "",
+      "X_pearson_lower.ci": "",
+      "X_pearson_p.value": "",
+      "X_pearson_upper.ci": "",
+      "X_spearman_estimate": "",
+      "X_spearman_lower.ci": "",
+      "X_spearman_p.value": "",
+      "X_spearman_upper.ci": "",
+      "Y_kendall_estimate": "—",
+      "Y_kendall_lower.ci": "—",
+      "Y_kendall_p.value": "—",
+      "Y_kendall_upper.ci": "—",
+      "Y_pearson_estimate": "—",
+      "Y_pearson_lower.ci": "—",
+      "Y_pearson_p.value": "—",
+      "Y_pearson_upper.ci": "—",
+      "Y_spearman_estimate": "—",
+      "Y_spearman_lower.ci": "—",
+      "Y_spearman_p.value": "—",
+      "Y_spearman_upper.ci": "—",
+      "var1": "Y"
+    }
+  ],
+  "footnotes": [],
+  "name": "mainTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": false,
+        "name": "var1",
+        "overTitle": "Variable",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "X_pearson_estimate",
+        "overTitle": "1. X",
+        "title": "Pearson's r",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "X_pearson_p.value",
+        "overTitle": "1. X",
+        "title": "p-value",
+        "type": "pvalue"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "X_pearson_lower.ci",
+        "overTitle": "1. X",
+        "title": "Lower 95% CI",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "X_pearson_upper.ci",
+        "overTitle": "1. X",
+        "title": "Upper 95% CI",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "X_spearman_estimate",
+        "overTitle": "1. X",
+        "title": "Spearman's rho",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "X_spearman_p.value",
+        "overTitle": "1. X",
+        "title": "p-value",
+        "type": "pvalue"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "X_spearman_lower.ci",
+        "overTitle": "1. X",
+        "title": "Lower 95% CI",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "X_spearman_upper.ci",
+        "overTitle": "1. X",
+        "title": "Upper 95% CI",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "X_kendall_estimate",
+        "overTitle": "1. X",
+        "title": "Kendall's Tau B",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "X_kendall_p.value",
+        "overTitle": "1. X",
+        "title": "p-value",
+        "type": "pvalue"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "X_kendall_lower.ci",
+        "overTitle": "1. X",
+        "title": "Lower 95% CI",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "X_kendall_upper.ci",
+        "overTitle": "1. X",
+        "title": "Upper 95% CI",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Y_pearson_estimate",
+        "overTitle": "2. Y",
+        "title": "Pearson's r",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "Y_pearson_p.value",
+        "overTitle": "2. Y",
+        "title": "p-value",
+        "type": "pvalue"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Y_pearson_lower.ci",
+        "overTitle": "2. Y",
+        "title": "Lower 95% CI",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Y_pearson_upper.ci",
+        "overTitle": "2. Y",
+        "title": "Upper 95% CI",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Y_spearman_estimate",
+        "overTitle": "2. Y",
+        "title": "Spearman's rho",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "Y_spearman_p.value",
+        "overTitle": "2. Y",
+        "title": "p-value",
+        "type": "pvalue"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Y_spearman_lower.ci",
+        "overTitle": "2. Y",
+        "title": "Lower 95% CI",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Y_spearman_upper.ci",
+        "overTitle": "2. Y",
+        "title": "Upper 95% CI",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Y_kendall_estimate",
+        "overTitle": "2. Y",
+        "title": "Kendall's Tau B",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "Y_kendall_p.value",
+        "overTitle": "2. Y",
+        "title": "p-value",
+        "type": "pvalue"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Y_kendall_lower.ci",
+        "overTitle": "2. Y",
+        "title": "Lower 95% CI",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Y_kendall_upper.ci",
+        "overTitle": "2. Y",
+        "title": "Upper 95% CI",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Correlation Table"
+}

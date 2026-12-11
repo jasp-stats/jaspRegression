@@ -1,0 +1,128 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "DW": 2.2294931913876384,
+      "DW_ac": -0.12460608029057343,
+      "Fc": "",
+      "R": 0,
+      "R2": 0,
+      "R2c": 0,
+      "RMSE": 4.993553685566314,
+      "adjR2": 0,
+      "df1": 0,
+      "df2": 99,
+      "model": "M₀",
+      "p": ""
+    },
+    {
+      "DW": 2.22918408630401,
+      "DW_ac": -0.12443728102081818,
+      "Fc": 0.00015282171239602702,
+      "R": 0.0012487605041760462,
+      "R2": 1.559402796790013e-06,
+      "R2c": 1.559402796790013e-06,
+      "RMSE": 5.018962423340105,
+      "adjR2": -0.010202506317582793,
+      "df1": 1,
+      "df2": 98,
+      "model": "M₁",
+      "p": 0.9901618476606937
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "M₁ includes contGamma"
+    },
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "p-value for Durbin-Watson test is unavailable for weighted regression."
+    }
+  ],
+  "name": "modelContainer_summaryTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "model",
+        "title": "Model",
+        "type": "string"
+      },
+      {
+        "format": "dp:3",
+        "name": "R",
+        "title": "R",
+        "type": "number"
+      },
+      {
+        "format": "dp:3",
+        "name": "R2",
+        "title": "R²",
+        "type": "number"
+      },
+      {
+        "format": "dp:3",
+        "name": "adjR2",
+        "title": "Adjusted R²",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "RMSE",
+        "title": "RMSE",
+        "type": "number"
+      },
+      {
+        "format": "dp:3",
+        "name": "R2c",
+        "title": "R² Change",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Fc",
+        "title": "F Change",
+        "type": "number"
+      },
+      {
+        "name": "df1",
+        "title": "df1",
+        "type": "integer"
+      },
+      {
+        "name": "df2",
+        "title": "df2",
+        "type": "integer"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p",
+        "title": "p",
+        "type": "pvalue"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "DW_ac",
+        "overTitle": "Durbin-Watson",
+        "title": "Autocorrelation",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "DW",
+        "overTitle": "Durbin-Watson",
+        "title": "Statistic",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Model Summary - contNormal"
+}

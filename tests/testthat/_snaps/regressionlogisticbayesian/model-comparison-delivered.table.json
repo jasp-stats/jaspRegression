@@ -1,0 +1,95 @@
+{
+  "casesAcrossColumns": false,
+  "citation": [
+    "Clyde, M. A. (2018). BAS: Bayesian Adaptive Sampling for Bayesian Model Averaging. (Version 1.5.3)[Computer software].",
+    "Clyde, M. A., Ghosh, J., & Littman, M. L. (2011). Bayesian adaptive sampling for variable selection and model averaging. Journal of Computational and Graphical Statistics, 20, 80-101.",
+    "Consonni, G., Fouskakis, D., Liseo, B., & Ntzoufras, I. (2018). Prior Distributions for Objective Bayesian Analysis. Bayesian Analysis, 13, 627-679.",
+    "Liang, F., Paulo, R., Molina, G., Clyde, M. A., & Berger, J. O. (2008). Mixtures of g Priors for Bayesian Variable Selection. Journal of the American Statistical Association, 103, 410-423."
+  ],
+  "data": [
+    {
+      "BF": 1,
+      "BFM": 24815169383.86361,
+      "Models": "treat + quantity",
+      "R2": 0.22398947343029374,
+      "postProbModel": 0.9999999999194041,
+      "priorProbModel": 0.3333333333333333
+    },
+    {
+      "BF": 1.6114660392507593e-10,
+      "BFM": 4.028665098126808e-10,
+      "Models": "treat",
+      "R2": 0.12991218755929934,
+      "postProbModel": 8.057330195604412e-11,
+      "priorProbModel": 0.16666666666666669
+    },
+    {
+      "BF": 4.517302115687304e-14,
+      "BFM": 1.1293255288308326e-13,
+      "Models": "quantity",
+      "R2": 0.09833915188923592,
+      "postProbModel": 2.2586510576616148e-14,
+      "priorProbModel": 0.16666666666666669
+    },
+    {
+      "BF": 7.082318413942285e-24,
+      "BFM": 1.4164636826742912e-23,
+      "Models": "Null model",
+      "R2": -2.6645352591003757e-15,
+      "postProbModel": 7.082318413371454e-24,
+      "priorProbModel": 0.3333333333333333
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "B denotes the best model."
+    }
+  ],
+  "name": "bayesianLogisticReg_modelComparisonTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "Models",
+        "title": "Models",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "priorProbModel",
+        "title": "P(M)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "postProbModel",
+        "title": "P(M|data)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "BFM",
+        "title": "BF<sub>M<\/sub>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "BF",
+        "title": "\\(\\mathrm{BF}_{1\\mathrm{B}}\\)",
+        "type": "number"
+      },
+      {
+        "format": "dp:3",
+        "name": "R2",
+        "title": "R²",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Model Comparison - delivered"
+}

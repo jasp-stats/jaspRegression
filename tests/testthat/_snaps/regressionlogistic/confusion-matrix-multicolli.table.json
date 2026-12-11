@@ -1,0 +1,46 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "VIF": 1.0485748569574975,
+      "tolerance": 0.9536753559984832,
+      "var": "contNormal"
+    },
+    {
+      "VIF": 1.0264171221724332,
+      "tolerance": 0.9742627810840482,
+      "var": "contOutlier"
+    },
+    {
+      "VIF": 1.0663997470337074,
+      "tolerance": 0.937734656053319,
+      "var": "facFive"
+    }
+  ],
+  "footnotes": [],
+  "name": "multicolliTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "var",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "tolerance",
+        "title": "Tolerance",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "VIF",
+        "title": "VIF",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Multicollinearity Diagnostics"
+}

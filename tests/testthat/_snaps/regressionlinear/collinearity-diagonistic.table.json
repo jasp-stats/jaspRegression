@@ -1,0 +1,77 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "(Intercept)": 0.4739377376110885,
+      ".isNewGroup": true,
+      "condIndex": 1,
+      "contcor1": 0.4739377376110829,
+      "dimension": 1,
+      "eigenvalue": 1.0521245247778295,
+      "model": "M₁"
+    },
+    {
+      "(Intercept)": 0.5260622623889115,
+      ".isNewGroup": false,
+      "condIndex": 1.053556737218598,
+      "contcor1": 0.5260622623889172,
+      "dimension": 2,
+      "eigenvalue": 0.9478754752221717,
+      "model": "M₁"
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "The intercept model is omitted, as no meaningful information can be shown."
+    }
+  ],
+  "name": "modelContainer_collinearityTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "model",
+        "title": "Model",
+        "type": "string"
+      },
+      {
+        "name": "dimension",
+        "title": "Dimension",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "eigenvalue",
+        "title": "Eigenvalue",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "condIndex",
+        "title": "Condition Index",
+        "type": "number"
+      },
+      {
+        "format": "number",
+        "name": "(Intercept)",
+        "overTitle": "Variance Proportions",
+        "title": "(Intercept)",
+        "type": "number"
+      },
+      {
+        "format": "number",
+        "name": "contcor1",
+        "overTitle": "Variance Proportions",
+        "title": "contcor1",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Collinearity Diagnostics"
+}

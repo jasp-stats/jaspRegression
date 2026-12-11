@@ -1,0 +1,82 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "caseN": 55,
+      "cooksDistance": 0.05771232604395979,
+      "dependent": 3.356094448,
+      "predicted": -0.1872373053066827,
+      "residual": 3.5433317533066826,
+      "stdResidual": 3.348109347966085
+    },
+    {
+      ".footnotes": {
+        "cooksDistance": [
+          0
+        ]
+      },
+      "caseN": 83,
+      "cooksDistance": 1.1528959305031385,
+      "dependent": 2.958797116,
+      "predicted": -0.1435454945263661,
+      "residual": 3.102342610526366,
+      "stdResidual": 3.223776003712526
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": [
+        "cooksDistance"
+      ],
+      "myOrder": 33,
+      "rows": [
+        "83"
+      ],
+      "symbol": "*",
+      "text": "Potentially influential case, according to the selected influence measure."
+    }
+  ],
+  "name": "modelContainer_influenceTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "caseN",
+        "title": "Case Number",
+        "type": "integer"
+      },
+      {
+        "format": "dp:3",
+        "name": "stdResidual",
+        "title": "Std. Residual",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "dependent",
+        "title": "contNormal",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "predicted",
+        "title": "Predicted Value",
+        "type": "number"
+      },
+      {
+        "format": "dp:3",
+        "name": "residual",
+        "title": "Residual",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "cooksDistance",
+        "title": "Cook's Distance",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Influential Cases"
+}

@@ -1,0 +1,119 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "aic": 531.2505905263856,
+      "bic": 535.2420550734936,
+      "cas": null,
+      "chi": null,
+      "ddf": null,
+      "dev": 529.2505905263856,
+      "dof": 399,
+      "fad": 0,
+      "mod": "M₀",
+      "nag": null,
+      "pvl": null,
+      "tju": 0
+    },
+    {
+      "aic": 398.1850342822507,
+      "bic": 414.1508924706826,
+      "cas": 0.2936637574349947,
+      "chi": 139.06555624413494,
+      "ddf": 3,
+      "dev": 390.1850342822507,
+      "dof": 396,
+      "fad": 0.2627593785125911,
+      "mod": "M₁",
+      "nag": 0.40025122447397865,
+      "pvl": 0,
+      "tju": 0.33134124086732825
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "M₁ includes treat, quantity, treat:quantity"
+    }
+  ],
+  "name": "modelSummary",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "mod",
+        "title": "Model",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "dev",
+        "title": "Deviance",
+        "type": "number"
+      },
+      {
+        "name": "dof",
+        "title": "Residual df",
+        "type": "integer"
+      },
+      {
+        "format": "dp:3",
+        "name": "aic",
+        "title": "AIC",
+        "type": "number"
+      },
+      {
+        "format": "dp:3",
+        "name": "bic",
+        "title": "BIC",
+        "type": "number"
+      },
+      {
+        "format": "dp:3",
+        "name": "chi",
+        "title": "ΔΧ²",
+        "type": "number"
+      },
+      {
+        "name": "ddf",
+        "title": "df",
+        "type": "integer"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "pvl",
+        "title": "p",
+        "type": "pvalue"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "fad",
+        "title": "McFadden R²",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "nag",
+        "title": "Nagelkerke R²",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "tju",
+        "title": "Tjur R²",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "cas",
+        "title": "Cox & Snell R²",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Model Summary - delivered"
+}
