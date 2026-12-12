@@ -3713,60 +3713,16 @@ msgid "Descriptives Plots"
 msgstr "描述统计图"
 
 msgctxt "RegressionLinear|"
-msgid ""
-"Visualize the relationship between predictors and the dependent variable. "
-"Scale predictors can be placed on any axis and will be split into groups; "
-"categorical predictors are used directly. Use 'Separate Lines' or 'Separate "
-"Plots' to stratify by a second predictor."
-msgstr ""
-"可视化预测变量与因变量之间的关系。尺度型预测变量可放在任何坐标轴上，并将被分"
-"成若干组；分类预测变量直接使用。使用“分隔线（Separate Lines）”或“分隔图"
-"（Separate Plots）”按第二个预测变量分层。"
-
-msgctxt "RegressionLinear|"
 msgid "Horizontal Axis"
 msgstr "水平轴"
-
-msgctxt "RegressionLinear|"
-msgid ""
-"Predictor to display on the horizontal axis. Scale predictors will be split "
-"into groups according to the Scale Predictor Grouping settings."
-msgstr ""
-"要在水平轴上显示的预测变量。尺度型预测变量将根据“尺度型预测变量分组”设置分成"
-"若干组。"
 
 msgctxt "RegressionLinear|"
 msgid "Separate Lines"
 msgstr "分隔线"
 
 msgctxt "RegressionLinear|"
-msgid ""
-"Predictor whose levels are shown as separate lines. Scale predictors will be "
-"binned into groups."
-msgstr "其水平显示为分隔线的预测变量。尺度型预测变量将被分入各组。"
-
-msgctxt "RegressionLinear|"
 msgid "Separate Plots"
 msgstr "分隔图"
-
-msgctxt "RegressionLinear|"
-msgid ""
-"Predictor whose levels are shown as separate plots. Scale predictors will be "
-"binned into groups."
-msgstr "其水平显示为分隔图的预测变量。尺度型预测变量将被分入各组。"
-
-msgctxt "RegressionLinear|"
-msgid "Scale Predictor Grouping"
-msgstr "尺度型预测变量分组"
-
-msgctxt "RegressionLinear|"
-msgid ""
-"Controls how continuous (scale) predictors assigned to Horizontal Axis, "
-"Separate Lines, or Separate Plots are divided into discrete groups for "
-"plotting."
-msgstr ""
-"控制分配给水平轴、分隔线或分隔图的连续（尺度型）预测变量如何为绘图而划分为离"
-"散组。"
 
 msgctxt "RegressionLinear|"
 msgid "Grouping method"
@@ -3792,25 +3748,6 @@ msgstr "百分位法"
 msgctxt "RegressionLinear|"
 msgid "Number of groups"
 msgstr "组数"
-
-msgctxt "RegressionLinear|"
-msgid ""
-"Number of groups to create for each scale predictor. Minimum 2, maximum 10."
-msgstr "为每个尺度型预测变量创建的组数。最小 2，最大 10。"
-
-msgctxt "RegressionLinear|"
-msgid "Error bars"
-msgstr "误差线"
-
-msgctxt "RegressionLinear|"
-msgid ""
-"Show error bars on the plot. For scatter plots the shaded band represents "
-"the confidence/prediction interval of the regression line."
-msgstr "在图上显示误差线。对于散点图，阴影带表示回归线的置信/预测区间。"
-
-msgctxt "RegressionLinear|"
-msgid "Standard error"
-msgstr "标准误"
 
 msgctxt "RegressionLinearBayesian|"
 msgid "Zellner's g-prior. The default g = n is the unit-information prior."
@@ -4102,3 +4039,124 @@ msgid ""
 msgstr ""
 "这是需要可视化数据的典型示例。 <br><br> 示例 JASP 文件演示了如何使用绘图而不"
 "是统计输出彻底检查数据。<br><br> <i>虚拟数据来自 Anscombe (1973).</i>"
+
+#, fuzzy
+msgctxt "GeneralizedLinearModel|"
+msgid "Assumption Checks"
+msgstr "假设检验"
+
+msgctxt "GeneralizedLinearModel|"
+msgid "Brant test of proportional odds"
+msgstr ""
+
+msgctxt "RegressionLinear|"
+msgid ""
+"Visualize the relationship between predictors and the dependent variable. A "
+"covariate on the horizontal axis gives a scatter plot with regression lines; "
+"a factor gives a plot of the group means. Use 'Separate Lines' or 'Separate "
+"Plots' to stratify by a second predictor; covariates there are split into "
+"groups."
+msgstr ""
+
+msgctxt "RegressionLinear|"
+msgid ""
+"Predictor to display on the horizontal axis. Covariates are shown as a "
+"scatter plot with regression lines; factors as group means."
+msgstr ""
+
+msgctxt "RegressionLinear|"
+msgid ""
+"Predictor whose levels are shown as separate lines. Covariates will be "
+"binned into groups."
+msgstr ""
+
+msgctxt "RegressionLinear|"
+msgid ""
+"Predictor whose levels are shown as separate plots. Covariates will be "
+"binned into groups."
+msgstr ""
+
+msgctxt "RegressionLinear|"
+msgid "Covariate Grouping"
+msgstr ""
+
+msgctxt "RegressionLinear|"
+msgid ""
+"Controls how covariates assigned to Separate Lines or Separate Plots are "
+"divided into discrete groups for plotting. Only shown when a covariate is "
+"assigned to one of these."
+msgstr ""
+
+msgctxt "RegressionLinear|"
+msgid "Number of groups to create for each covariate. Minimum 2, maximum 10."
+msgstr ""
+
+msgctxt "RegressionLinear|"
+msgid "Group labels"
+msgstr ""
+
+msgctxt "RegressionLinear|"
+msgid ""
+"Labels for the groups of binned covariates, from lowest to highest. Leave a "
+"field empty to use the default label shown in grey."
+msgstr ""
+
+#, qt-format
+msgctxt "RegressionLinear|"
+msgid "Q%1"
+msgstr ""
+
+msgctxt "RegressionLinear|"
+msgid "Low"
+msgstr ""
+
+msgctxt "RegressionLinear|"
+msgid "High"
+msgstr ""
+
+msgctxt "RegressionLinear|"
+msgid "Medium"
+msgstr ""
+
+msgctxt "RegressionLinear|"
+msgid "Med-Low"
+msgstr ""
+
+msgctxt "RegressionLinear|"
+msgid "Med-High"
+msgstr ""
+
+msgctxt "RegressionLinear|"
+msgid "Very Low"
+msgstr ""
+
+msgctxt "RegressionLinear|"
+msgid "Very High"
+msgstr ""
+
+#, qt-format
+msgctxt "RegressionLinear|"
+msgid "G%1"
+msgstr ""
+
+#, qt-format
+msgctxt "RegressionLinear|"
+msgid "Group %1"
+msgstr ""
+
+#, fuzzy
+msgctxt "RegressionLinear|"
+msgid "Show data points"
+msgstr "显示数据点"
+
+msgctxt "RegressionLinear|"
+msgid ""
+"Show the individual observations in the scatter plot (covariate on the "
+"horizontal axis). Hiding them zooms in on the regression lines."
+msgstr ""
+
+msgctxt "RegressionLinear|"
+msgid ""
+"Show confidence intervals: error bars around the group means, or a shaded "
+"band around the regression line in the scatter plot."
+msgstr ""

@@ -4103,66 +4103,16 @@ msgid "Descriptives Plots"
 msgstr "Beschrijvende grafieken"
 
 msgctxt "RegressionLinear|"
-msgid ""
-"Visualize the relationship between predictors and the dependent variable. "
-"Scale predictors can be placed on any axis and will be split into groups; "
-"categorical predictors are used directly. Use 'Separate Lines' or 'Separate "
-"Plots' to stratify by a second predictor."
-msgstr ""
-"Visualiseer het verband tussen predictoren en de afhankelijke variabele. "
-"Schaalpredictoren kunnen op elke as worden geplaatst en worden in groepen "
-"verdeeld; categorische predictoren worden direct gebruikt. Gebruik 'Aparte "
-"lijnen' of 'Aparte grafieken' om te stratificeren naar een tweede predictor."
-
-msgctxt "RegressionLinear|"
 msgid "Horizontal Axis"
 msgstr "Horizontale as"
-
-msgctxt "RegressionLinear|"
-msgid ""
-"Predictor to display on the horizontal axis. Scale predictors will be split "
-"into groups according to the Scale Predictor Grouping settings."
-msgstr ""
-"Predictor om op de horizontale as weer te geven. Schaalpredictoren worden in "
-"groepen verdeeld volgens de instellingen van Schaalpredictor groepering."
 
 msgctxt "RegressionLinear|"
 msgid "Separate Lines"
 msgstr "Aparte lijnen"
 
 msgctxt "RegressionLinear|"
-msgid ""
-"Predictor whose levels are shown as separate lines. Scale predictors will be "
-"binned into groups."
-msgstr ""
-"Predictor waarvan de niveaus als aparte lijnen worden weergegeven. "
-"Schaalpredictoren worden in groepen verdeeld."
-
-msgctxt "RegressionLinear|"
 msgid "Separate Plots"
 msgstr "Aparte grafieken"
-
-msgctxt "RegressionLinear|"
-msgid ""
-"Predictor whose levels are shown as separate plots. Scale predictors will be "
-"binned into groups."
-msgstr ""
-"Predictor waarvan de niveaus als aparte grafieken worden weergegeven. "
-"Schaalpredictoren worden in groepen verdeeld."
-
-msgctxt "RegressionLinear|"
-msgid "Scale Predictor Grouping"
-msgstr "Schaalpredictor groepering"
-
-msgctxt "RegressionLinear|"
-msgid ""
-"Controls how continuous (scale) predictors assigned to Horizontal Axis, "
-"Separate Lines, or Separate Plots are divided into discrete groups for "
-"plotting."
-msgstr ""
-"Bepaalt hoe continue (schaal)predictoren die zijn toegewezen aan Horizontale "
-"as, Aparte lijnen of Aparte grafieken worden verdeeld in discrete groepen "
-"voor de grafiek."
 
 msgctxt "RegressionLinear|"
 msgid "Grouping method"
@@ -4190,29 +4140,6 @@ msgstr "Percentiel"
 msgctxt "RegressionLinear|"
 msgid "Number of groups"
 msgstr "Aantal groepen"
-
-msgctxt "RegressionLinear|"
-msgid ""
-"Number of groups to create for each scale predictor. Minimum 2, maximum 10."
-msgstr ""
-"Aantal groepen dat voor elke schaalpredictor moet worden gemaakt. Minimaal "
-"2, maximaal 10."
-
-msgctxt "RegressionLinear|"
-msgid "Error bars"
-msgstr "Foutbalken"
-
-msgctxt "RegressionLinear|"
-msgid ""
-"Show error bars on the plot. For scatter plots the shaded band represents "
-"the confidence/prediction interval of the regression line."
-msgstr ""
-"Toon foutbalken in de grafiek. Bij spreidingsdiagrammen stelt het gearceerde "
-"band het betrouwbaarheids-/voorspellingsinterval van de regressielijn voor."
-
-msgctxt "RegressionLinear|"
-msgid "Standard error"
-msgstr "Standaardfout"
 
 msgctxt "RegressionLinearBayesian|"
 msgid "Zellner's g-prior. The default g = n is the unit-information prior."
@@ -4519,3 +4446,124 @@ msgstr ""
 "Het voorbeeldbestand in JASP laat zien hoe data grondig kan worden "
 "geinspecteerd met grafieken in plaats van statistische uitvoer. <br><br> "
 "<i>Fictieve data van Anscombe (1973).</i>"
+
+#, fuzzy
+msgctxt "GeneralizedLinearModel|"
+msgid "Assumption Checks"
+msgstr "Verificatie van aannames"
+
+msgctxt "GeneralizedLinearModel|"
+msgid "Brant test of proportional odds"
+msgstr ""
+
+msgctxt "RegressionLinear|"
+msgid ""
+"Visualize the relationship between predictors and the dependent variable. A "
+"covariate on the horizontal axis gives a scatter plot with regression lines; "
+"a factor gives a plot of the group means. Use 'Separate Lines' or 'Separate "
+"Plots' to stratify by a second predictor; covariates there are split into "
+"groups."
+msgstr ""
+
+msgctxt "RegressionLinear|"
+msgid ""
+"Predictor to display on the horizontal axis. Covariates are shown as a "
+"scatter plot with regression lines; factors as group means."
+msgstr ""
+
+msgctxt "RegressionLinear|"
+msgid ""
+"Predictor whose levels are shown as separate lines. Covariates will be "
+"binned into groups."
+msgstr ""
+
+msgctxt "RegressionLinear|"
+msgid ""
+"Predictor whose levels are shown as separate plots. Covariates will be "
+"binned into groups."
+msgstr ""
+
+msgctxt "RegressionLinear|"
+msgid "Covariate Grouping"
+msgstr ""
+
+msgctxt "RegressionLinear|"
+msgid ""
+"Controls how covariates assigned to Separate Lines or Separate Plots are "
+"divided into discrete groups for plotting. Only shown when a covariate is "
+"assigned to one of these."
+msgstr ""
+
+msgctxt "RegressionLinear|"
+msgid "Number of groups to create for each covariate. Minimum 2, maximum 10."
+msgstr ""
+
+msgctxt "RegressionLinear|"
+msgid "Group labels"
+msgstr ""
+
+msgctxt "RegressionLinear|"
+msgid ""
+"Labels for the groups of binned covariates, from lowest to highest. Leave a "
+"field empty to use the default label shown in grey."
+msgstr ""
+
+#, qt-format
+msgctxt "RegressionLinear|"
+msgid "Q%1"
+msgstr ""
+
+msgctxt "RegressionLinear|"
+msgid "Low"
+msgstr ""
+
+msgctxt "RegressionLinear|"
+msgid "High"
+msgstr ""
+
+msgctxt "RegressionLinear|"
+msgid "Medium"
+msgstr ""
+
+msgctxt "RegressionLinear|"
+msgid "Med-Low"
+msgstr ""
+
+msgctxt "RegressionLinear|"
+msgid "Med-High"
+msgstr ""
+
+msgctxt "RegressionLinear|"
+msgid "Very Low"
+msgstr ""
+
+msgctxt "RegressionLinear|"
+msgid "Very High"
+msgstr ""
+
+#, qt-format
+msgctxt "RegressionLinear|"
+msgid "G%1"
+msgstr ""
+
+#, qt-format
+msgctxt "RegressionLinear|"
+msgid "Group %1"
+msgstr ""
+
+#, fuzzy
+msgctxt "RegressionLinear|"
+msgid "Show data points"
+msgstr "Toon datapunten"
+
+msgctxt "RegressionLinear|"
+msgid ""
+"Show the individual observations in the scatter plot (covariate on the "
+"horizontal axis). Hiding them zooms in on the regression lines."
+msgstr ""
+
+msgctxt "RegressionLinear|"
+msgid ""
+"Show confidence intervals: error bars around the group means, or a shaded "
+"band around the regression line in the scatter plot."
+msgstr ""

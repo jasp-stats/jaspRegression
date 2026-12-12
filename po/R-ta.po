@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: jaspRegression 0.19.2\n"
-"POT-Creation-Date: 2026-10-10 02:57\n"
+"POT-Creation-Date: 2026-12-12 02:45\n"
 "PO-Revision-Date: 2026-03-22 14:09+0000\n"
 "Last-Translator: தமிழ்நேரம் <tamilneram247@gmail.com>\n"
 "Language-Team: Tamil <https://hosted.weblate.org/projects/jasp/"
@@ -253,6 +253,11 @@ msgstr ""
 
 msgid "Computing Durbin-Watson Statistics"
 msgstr "டர்பின்-வாட்சன் புள்ளிவிவரங்களை கணக்கிடுதல்"
+
+msgid ""
+"Brant test failed: An underlying binary model exhibits perfect or near-"
+"perfect prediction."
+msgstr ""
 
 msgid "Kendall's Tau"
 msgstr "கெண்டலின் த அயு"
@@ -719,6 +724,28 @@ msgstr "முரண்பாடுகள் விகிதம்"
 msgid "Ratio"
 msgstr "விகிதம்"
 
+msgid "Brant Test for Proportional Odds Assumption"
+msgstr ""
+
+msgid "H0: The proportional odds (parallel lines) assumption holds."
+msgstr ""
+
+msgid "The Brant test requires at least one predictor in the model."
+msgstr ""
+
+msgid "The Brant test does not support offset terms."
+msgstr ""
+
+msgid "The Brant test does not support weighted models."
+msgstr ""
+
+msgid ""
+"Negative Χ² statistics are computational artifacts. They indicate the "
+"estimated covariance matrix is not positive semi-definite or is ill-"
+"conditioned, often due to small samples or sparse data. Test results might "
+"be misleading."
+msgstr ""
+
 msgid "ROC curve of %s mostly lying under the diagonal. Switching scores."
 msgstr ""
 "%s இன் ROC வளைவு பெரும்பாலும் மூலைவிட்டத்தின் கீழ் உள்ளது. மதிப்பெண்களை மாற்றுகிறது."
@@ -1079,6 +1106,44 @@ msgstr ""
 #, fuzzy
 msgid "Descriptives Plots"
 msgstr "விளக்கமான"
+
+msgid "The group labels for covariates must be unique."
+msgstr ""
+
+#, fuzzy
+msgid "Plotting not possible: fewer than 2 complete observations."
+msgstr "சூழ்ச்சி செய்ய முடியாது: அவதானிப்புகளின் எண்ணிக்கை <3"
+
+msgid "All"
+msgstr ""
+
+#, fuzzy
+msgid "Low"
+msgstr "கீழ்"
+
+msgid "High"
+msgstr ""
+
+msgid "Medium"
+msgstr ""
+
+msgid "Med-Low"
+msgstr ""
+
+msgid "Med-High"
+msgstr ""
+
+msgid "Very Low"
+msgstr ""
+
+msgid "Very High"
+msgstr ""
+
+msgid "G%d"
+msgstr ""
+
+msgid "Q%d"
+msgstr ""
 
 msgid "All effects are specified as nuisance"
 msgstr "அனைத்து விளைவுகளும் தொல்லை என குறிப்பிடப்படுகின்றன"

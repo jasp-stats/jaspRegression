@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: JASP 0.9.2\n"
-"POT-Creation-Date: 2026-10-10 02:57\n"
+"POT-Creation-Date: 2026-12-12 02:45\n"
 "PO-Revision-Date: 2026-09-26 15:24+0000\n"
 "Last-Translator: ecadrian <ecadrian@hotmail.com>\n"
 "Language-Team: Spanish <https://hosted.weblate.org/projects/jasp/"
@@ -266,6 +266,11 @@ msgstr ""
 msgid "Computing Durbin-Watson Statistics"
 msgstr "Cálculo de las estadísticas de Durbin-Watson"
 
+msgid ""
+"Brant test failed: An underlying binary model exhibits perfect or near-"
+"perfect prediction."
+msgstr ""
+
 msgid "Kendall's Tau"
 msgstr "Tau de Kendall"
 
@@ -494,11 +499,11 @@ msgstr ""
 "Para cada par A - B, contrasta si A se predice mejor como función lineal de "
 "B, p.e. l := A ~ 1 + B, o como función cuadrática de B, p.e. q := A ~ 1 + B "
 "+ B^2.\n"
-"    Utiliza la configuración predeterminada para la regresión bayesiana, p."
-"e. una previa-JZS con alfa establecida en 0.354, y para el modelo previo una "
-"distribución Beta-Binomial con alfa = 1 y beta = 1. Observa que, dado que "
-"solo se consideran dos modelos, el modelo previo es equivalente a un modelo "
-"previo uniforme."
+"    Utiliza la configuración predeterminada para la regresión bayesiana, "
+"p.e. una previa-JZS con alfa establecida en 0.354, y para el modelo previo "
+"una distribución Beta-Binomial con alfa = 1 y beta = 1. Observa que, dado "
+"que solo se consideran dos modelos, el modelo previo es equivalente a un "
+"modelo previo uniforme."
 
 msgid ""
 "Evidence shown in favor of a linear model (l) against a quadratic model (q)."
@@ -740,6 +745,29 @@ msgstr "Razón de Probabilidades"
 
 msgid "Ratio"
 msgstr "Proporción"
+
+msgid "Brant Test for Proportional Odds Assumption"
+msgstr ""
+
+msgid "H0: The proportional odds (parallel lines) assumption holds."
+msgstr ""
+
+#, fuzzy
+msgid "The Brant test requires at least one predictor in the model."
+msgstr "Hay coeficientes con alias en el modelo"
+
+msgid "The Brant test does not support offset terms."
+msgstr ""
+
+msgid "The Brant test does not support weighted models."
+msgstr ""
+
+msgid ""
+"Negative Χ² statistics are computational artifacts. They indicate the "
+"estimated covariance matrix is not positive semi-definite or is ill-"
+"conditioned, often due to small samples or sparse data. Test results might "
+"be misleading."
+msgstr ""
 
 msgid "ROC curve of %s mostly lying under the diagonal. Switching scores."
 msgstr ""
@@ -1116,6 +1144,44 @@ msgstr ""
 
 msgid "Descriptives Plots"
 msgstr "Gráficos descriptivos"
+
+msgid "The group labels for covariates must be unique."
+msgstr ""
+
+#, fuzzy
+msgid "Plotting not possible: fewer than 2 complete observations."
+msgstr "No es posible graficar: El número de observaciones es < 3"
+
+msgid "All"
+msgstr ""
+
+#, fuzzy
+msgid "Low"
+msgstr "Inferior"
+
+msgid "High"
+msgstr ""
+
+msgid "Medium"
+msgstr ""
+
+msgid "Med-Low"
+msgstr ""
+
+msgid "Med-High"
+msgstr ""
+
+msgid "Very Low"
+msgstr ""
+
+msgid "Very High"
+msgstr ""
+
+msgid "G%d"
+msgstr ""
+
+msgid "Q%d"
+msgstr ""
 
 msgid "All effects are specified as nuisance"
 msgstr "Todos los efectos se indican como molestos"
@@ -1535,9 +1601,6 @@ msgstr[1] "Gráfico de la regresión parcial"
 
 #~ msgid "requires vector of residuals"
 #~ msgstr "Requiere el vector de errores"
-
-#~ msgid "there are aliased coefficients in the model"
-#~ msgstr "Hay coeficientes con alias en el modelo"
 
 #~ msgid "No intercept: vifs may not be sensible."
 #~ msgstr "Non hay ordenada en el origen: los FIV pueden no ser sensibles."

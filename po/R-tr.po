@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: jaspRegression 0.95.0\n"
-"POT-Creation-Date: 2026-10-10 02:57\n"
+"POT-Creation-Date: 2026-12-12 02:45\n"
 "PO-Revision-Date: 2026-06-04 12:01+0000\n"
 "Last-Translator: Mert Şişmanoğlu <me@mertsismanoglu.com>\n"
 "Language-Team: Turkish <https://hosted.weblate.org/projects/jasp/"
@@ -252,6 +252,11 @@ msgstr ""
 
 msgid "Computing Durbin-Watson Statistics"
 msgstr "Durbin-Watson İstatistikleri Hesaplanıyor"
+
+msgid ""
+"Brant test failed: An underlying binary model exhibits perfect or near-"
+"perfect prediction."
+msgstr ""
 
 msgid "Kendall's Tau"
 msgstr "Kendall'ın Tau'su"
@@ -722,6 +727,28 @@ msgstr "Odds Oranı"
 msgid "Ratio"
 msgstr "Oran"
 
+msgid "Brant Test for Proportional Odds Assumption"
+msgstr ""
+
+msgid "H0: The proportional odds (parallel lines) assumption holds."
+msgstr ""
+
+msgid "The Brant test requires at least one predictor in the model."
+msgstr ""
+
+msgid "The Brant test does not support offset terms."
+msgstr ""
+
+msgid "The Brant test does not support weighted models."
+msgstr ""
+
+msgid ""
+"Negative Χ² statistics are computational artifacts. They indicate the "
+"estimated covariance matrix is not positive semi-definite or is ill-"
+"conditioned, often due to small samples or sparse data. Test results might "
+"be misleading."
+msgstr ""
+
 msgid "ROC curve of %s mostly lying under the diagonal. Switching scores."
 msgstr ""
 "%s'in ROC eğrisi çoğunlukla köşegenin altında kalıyor. Puanlar "
@@ -1079,6 +1106,44 @@ msgstr ""
 #, fuzzy
 msgid "Descriptives Plots"
 msgstr "Betimsel İstatistikler"
+
+msgid "The group labels for covariates must be unique."
+msgstr ""
+
+#, fuzzy
+msgid "Plotting not possible: fewer than 2 complete observations."
+msgstr "Grafik çizilemiyor: Gözlem sayısı < 3"
+
+msgid "All"
+msgstr ""
+
+#, fuzzy
+msgid "Low"
+msgstr "Alt"
+
+msgid "High"
+msgstr ""
+
+msgid "Medium"
+msgstr ""
+
+msgid "Med-Low"
+msgstr ""
+
+msgid "Med-High"
+msgstr ""
+
+msgid "Very Low"
+msgstr ""
+
+msgid "Very High"
+msgstr ""
+
+msgid "G%d"
+msgstr ""
+
+msgid "Q%d"
+msgstr ""
 
 msgid "All effects are specified as nuisance"
 msgstr "Tüm etkiler rahatsızlık parametresi olarak belirlenmiş"

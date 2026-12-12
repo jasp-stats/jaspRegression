@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: jaspRegression 0.96.4\n"
-"POT-Creation-Date: 2026-10-10 02:57\n"
+"POT-Creation-Date: 2026-12-12 02:45\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -240,6 +240,11 @@ msgid ""
 msgstr ""
 
 msgid "Computing Durbin-Watson Statistics"
+msgstr ""
+
+msgid ""
+"Brant test failed: An underlying binary model exhibits perfect or near-"
+"perfect prediction."
 msgstr ""
 
 msgid "Kendall's Tau"
@@ -662,6 +667,28 @@ msgstr ""
 msgid "Ratio"
 msgstr ""
 
+msgid "Brant Test for Proportional Odds Assumption"
+msgstr ""
+
+msgid "H0: The proportional odds (parallel lines) assumption holds."
+msgstr ""
+
+msgid "The Brant test requires at least one predictor in the model."
+msgstr ""
+
+msgid "The Brant test does not support offset terms."
+msgstr ""
+
+msgid "The Brant test does not support weighted models."
+msgstr ""
+
+msgid ""
+"Negative Χ² statistics are computational artifacts. They indicate the "
+"estimated covariance matrix is not positive semi-definite or is ill-"
+"conditioned, often due to small samples or sparse data. Test results might "
+"be misleading."
+msgstr ""
+
 msgid "ROC curve of %s mostly lying under the diagonal. Switching scores."
 msgstr ""
 
@@ -993,6 +1020,42 @@ msgid ""
 msgstr ""
 
 msgid "Descriptives Plots"
+msgstr ""
+
+msgid "The group labels for covariates must be unique."
+msgstr ""
+
+msgid "Plotting not possible: fewer than 2 complete observations."
+msgstr ""
+
+msgid "All"
+msgstr ""
+
+msgid "Low"
+msgstr ""
+
+msgid "High"
+msgstr ""
+
+msgid "Medium"
+msgstr ""
+
+msgid "Med-Low"
+msgstr ""
+
+msgid "Med-High"
+msgstr ""
+
+msgid "Very Low"
+msgstr ""
+
+msgid "Very High"
+msgstr ""
+
+msgid "G%d"
+msgstr ""
+
+msgid "Q%d"
 msgstr ""
 
 msgid "All effects are specified as nuisance"

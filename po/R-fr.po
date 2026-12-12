@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: jaspRegression 0.17.2\n"
-"POT-Creation-Date: 2026-10-10 02:57\n"
+"POT-Creation-Date: 2026-12-12 02:45\n"
 "PO-Revision-Date: 2024-07-11 15:09+0000\n"
 "Last-Translator: Florent Michelot <internet@florent.michelot.info>\n"
 "Language-Team: French <https://hosted.weblate.org/projects/jasp/"
@@ -265,6 +265,11 @@ msgstr ""
 #, fuzzy
 msgid "Computing Durbin-Watson Statistics"
 msgstr "Calcul des statistiques Durbin-Watson"
+
+msgid ""
+"Brant test failed: An underlying binary model exhibits perfect or near-"
+"perfect prediction."
+msgstr ""
 
 msgid "Kendall's Tau"
 msgstr "Tau de Kendall"
@@ -751,6 +756,28 @@ msgstr "Rapport de cotes"
 msgid "Ratio"
 msgstr "Rapport"
 
+msgid "Brant Test for Proportional Odds Assumption"
+msgstr ""
+
+msgid "H0: The proportional odds (parallel lines) assumption holds."
+msgstr ""
+
+msgid "The Brant test requires at least one predictor in the model."
+msgstr ""
+
+msgid "The Brant test does not support offset terms."
+msgstr ""
+
+msgid "The Brant test does not support weighted models."
+msgstr ""
+
+msgid ""
+"Negative Χ² statistics are computational artifacts. They indicate the "
+"estimated covariance matrix is not positive semi-definite or is ill-"
+"conditioned, often due to small samples or sparse data. Test results might "
+"be misleading."
+msgstr ""
+
 msgid "ROC curve of %s mostly lying under the diagonal. Switching scores."
 msgstr ""
 "La courbe ROC de %s se situe principalement sous la diagonale. Inversion des "
@@ -1142,6 +1169,44 @@ msgstr ""
 msgid "Descriptives Plots"
 msgstr "Statistiques descriptives"
 
+msgid "The group labels for covariates must be unique."
+msgstr ""
+
+#, fuzzy
+msgid "Plotting not possible: fewer than 2 complete observations."
+msgstr "Graphique impossible : nombre d'observations est < 3"
+
+msgid "All"
+msgstr ""
+
+#, fuzzy
+msgid "Low"
+msgstr "Inférieur"
+
+msgid "High"
+msgstr ""
+
+msgid "Medium"
+msgstr ""
+
+msgid "Med-Low"
+msgstr ""
+
+msgid "Med-High"
+msgstr ""
+
+msgid "Very Low"
+msgstr ""
+
+msgid "Very High"
+msgstr ""
+
+msgid "G%d"
+msgstr ""
+
+msgid "Q%d"
+msgstr ""
+
 msgid "All effects are specified as nuisance"
 msgstr "Tous les effets sont indiqués comme nuisibles"
 
@@ -1489,8 +1554,8 @@ msgstr[1] "Graphique de régression partielle"
 #~ "Unknown value provided for modelType, possible values: `alternative`, "
 #~ "`null`"
 #~ msgstr ""
-#~ "Valeur inconnue fournie pour modelType, valeurs possibles: `alternative`,"
-#~ "`null`"
+#~ "Valeur inconnue fournie pour modelType, valeurs possibles: "
+#~ "`alternative`,`null`"
 
 #~ msgid "We need at least one predictor, or an intercept to make a formula"
 #~ msgstr ""
