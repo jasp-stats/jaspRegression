@@ -22,7 +22,9 @@ test_that("RegressionLinearBayesian (analysis 2) results match", {
 
   snapshotTableNode <- results[["results"]][["basreg"]][["collection"]][["basreg_modelComparisonTable"]]
   table <- snapshotTableNode[["data"]]
-  jaspTools::expect_snapshot_table(snapshotTableNode, "analysis-2-basreg-model-comparison")
+  # The best model's Bayes factor against its complement differed by 2.1e-8 relative on macOS.
+  jaspTools::expect_snapshot_table(snapshotTableNode, "analysis-2-basreg-model-comparison",
+                                  columns = list(BFM = list(rtol = 2.5e-8)))
 
   plotName <- results[["results"]][["basreg"]][["collection"]][["basreg_postSumContainer"]][["collection"]][["basreg_postSumContainer_postSumPlot"]][["data"]]
   testPlot <- results[["state"]][["figures"]][[plotName]][["obj"]]
