@@ -1,0 +1,105 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      ".isNewGroup": false,
+      "SE": 0.052075514030884354,
+      "model": "M₀",
+      "name": "(Intercept)",
+      "p": 3.198411446528074e-124,
+      "standCoeff": null,
+      "t": 50.60388290594402,
+      "unstandCoeff": 2.6352232142857166
+    },
+    {
+      ".isNewGroup": true,
+      "SE": 0.2942432383696758,
+      "model": "M₁",
+      "name": "(Intercept)",
+      "p": 0.04621816750046128,
+      "standCoeff": null,
+      "t": 2.0047244607523496,
+      "unstandCoeff": 0.5898766173706734
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 0.03549213895551538,
+      "model": "M₁",
+      "name": "hsm",
+      "p": 3.678355847719439e-06,
+      "standCoeff": 0.3544241008971582,
+      "t": 4.749407813314163,
+      "unstandCoeff": 0.16856664206655675
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 0.03755888045280739,
+      "model": "M₁",
+      "name": "hss",
+      "p": 0.3619024285522964,
+      "standCoeff": 0.07483355200442617,
+      "t": 0.9136472509458692,
+      "unstandCoeff": 0.03431556787431202
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 0.03869585443030897,
+      "model": "M₁",
+      "name": "hse",
+      "p": 0.24505989036968548,
+      "standCoeff": 0.08725723933649492,
+      "t": 1.165546677124179,
+      "unstandCoeff": 0.04510182454972756
+    }
+  ],
+  "footnotes": [],
+  "name": "modelContainer_coeffTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "model",
+        "title": "Model",
+        "type": "string"
+      },
+      {
+        "name": "name",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "unstandCoeff",
+        "title": "Unstandardized",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "SE",
+        "title": "Standard Error",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "standCoeff",
+        "title": "Standardized",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "t",
+        "title": "t",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p",
+        "title": "p",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Coefficients"
+}

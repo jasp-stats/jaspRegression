@@ -1,0 +1,129 @@
+{
+  "casesAcrossColumns": true,
+  "data": [
+    {
+      "adverts_pearson_estimate": 0.5784877419816891,
+      "adverts_pearson_p.value": 1.470989926082981e-19,
+      "airplay_pearson_estimate": 0.5989187975988531,
+      "airplay_pearson_p.value": 3.7125658339377355e-21,
+      "attract_pearson_estimate": 0.3261110522376132,
+      "attract_pearson_p.value": 1.2236682502845356e-06,
+      "sales_pearson_estimate": "—",
+      "sales_pearson_p.value": "—",
+      "var1": "sales"
+    },
+    {
+      "adverts_pearson_estimate": "—",
+      "adverts_pearson_p.value": "—",
+      "airplay_pearson_estimate": 0.1018828103273437,
+      "airplay_pearson_p.value": 0.07556557925039518,
+      "attract_pearson_estimate": 0.08075150700943169,
+      "attract_pearson_p.value": 0.12783227546499698,
+      "sales_pearson_estimate": "",
+      "sales_pearson_p.value": "",
+      "var1": "adverts"
+    },
+    {
+      "adverts_pearson_estimate": "",
+      "adverts_pearson_p.value": "",
+      "airplay_pearson_estimate": "—",
+      "airplay_pearson_p.value": "—",
+      "attract_pearson_estimate": 0.18198863302572366,
+      "attract_pearson_p.value": 0.004952186104740861,
+      "sales_pearson_estimate": "",
+      "sales_pearson_p.value": "",
+      "var1": "airplay"
+    },
+    {
+      "adverts_pearson_estimate": "",
+      "adverts_pearson_p.value": "",
+      "airplay_pearson_estimate": "",
+      "airplay_pearson_p.value": "",
+      "attract_pearson_estimate": "—",
+      "attract_pearson_p.value": "—",
+      "sales_pearson_estimate": "",
+      "sales_pearson_p.value": "",
+      "var1": "attract"
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "All tests one-tailed, for positive correlation."
+    }
+  ],
+  "name": "mainTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": false,
+        "name": "var1",
+        "overTitle": "Variable",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "sales_pearson_estimate",
+        "overTitle": "1. sales",
+        "title": "Pearson's r",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "sales_pearson_p.value",
+        "overTitle": "1. sales",
+        "title": "p-value",
+        "type": "pvalue"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "adverts_pearson_estimate",
+        "overTitle": "2. adverts",
+        "title": "Pearson's r",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "adverts_pearson_p.value",
+        "overTitle": "2. adverts",
+        "title": "p-value",
+        "type": "pvalue"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "airplay_pearson_estimate",
+        "overTitle": "3. airplay",
+        "title": "Pearson's r",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "airplay_pearson_p.value",
+        "overTitle": "3. airplay",
+        "title": "p-value",
+        "type": "pvalue"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "attract_pearson_estimate",
+        "overTitle": "4. attract",
+        "title": "Pearson's r",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "attract_pearson_p.value",
+        "overTitle": "4. attract",
+        "title": "p-value",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Pearson's Correlations"
+}

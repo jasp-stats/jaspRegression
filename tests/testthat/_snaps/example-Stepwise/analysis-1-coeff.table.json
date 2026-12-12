@@ -1,0 +1,175 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      ".isNewGroup": false,
+      "SE": 70.07095920853462,
+      "model": "M₀",
+      "name": "(Intercept)",
+      "p": 0.3991335633855527,
+      "standCoeff": null,
+      "t": 0.8906024693367809,
+      "unstandCoeff": 62.40536929991777
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 0.7447698671309773,
+      "model": "M₀",
+      "name": "x1",
+      "p": 0.07082168742971974,
+      "standCoeff": 0.6065119517478216,
+      "t": 2.082660316915946,
+      "unstandCoeff": 1.5511026475084482
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 0.7237880018351632,
+      "model": "M₀",
+      "name": "x2",
+      "p": 0.5009011034742773,
+      "standCoeff": 0.52770563116376,
+      "t": 0.7048577461789725,
+      "unstandCoeff": 0.5101675796849151
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 0.7547090450512931,
+      "model": "M₀",
+      "name": "x3",
+      "p": 0.8959226905101036,
+      "standCoeff": 0.04338969836570245,
+      "t": 0.135031379639469,
+      "unstandCoeff": 0.10190940357966227
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 0.7090520634464933,
+      "model": "M₀",
+      "name": "x4",
+      "p": 0.8440714732918841,
+      "standCoeff": -0.16028741596540008,
+      "t": -0.20317412006500096,
+      "unstandCoeff": -0.1440610290710145
+    },
+    {
+      ".isNewGroup": true,
+      "SE": 14.142393484794317,
+      "model": "M₁",
+      "name": "(Intercept)",
+      "p": 0.0006753321641596432,
+      "standCoeff": null,
+      "t": 5.066207997357021,
+      "unstandCoeff": 71.6483069744348
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 0.11699759496819345,
+      "model": "M₁",
+      "name": "x1",
+      "p": 5.780763673513163e-07,
+      "standCoeff": 0.5677365899589527,
+      "t": 12.40998127715807,
+      "unstandCoeff": 1.451937963027804
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 0.18561048700205424,
+      "model": "M₁",
+      "name": "x2",
+      "p": 0.05168734897742334,
+      "standCoeff": 0.43041438402890775,
+      "t": 2.2418440286852697,
+      "unstandCoeff": 0.4161097619469201
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 0.17328779499119823,
+      "model": "M₁",
+      "name": "x4",
+      "p": 0.20539543810168567,
+      "standCoeff": -0.26318304238906126,
+      "t": -1.3650137076923792,
+      "unstandCoeff": -0.23654021553877239
+    },
+    {
+      ".isNewGroup": true,
+      "SE": 2.2861743345033547,
+      "model": "M₂",
+      "name": "(Intercept)",
+      "p": 5.456570901491316e-10,
+      "standCoeff": null,
+      "t": 22.997961305304973,
+      "unstandCoeff": 52.5773488820895
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 0.12130092360626668,
+      "model": "M₂",
+      "name": "x1",
+      "p": 2.692212179685589e-07,
+      "standCoeff": 0.5741367168086402,
+      "t": 12.10465426447667,
+      "unstandCoeff": 1.4683057422155548
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 0.04585472146852279,
+      "model": "M₂",
+      "name": "x2",
+      "p": 5.028960315638743e-08,
+      "standCoeff": 0.6850167031437691,
+      "t": 14.442362096327422,
+      "unstandCoeff": 0.6622504912746449
+    }
+  ],
+  "footnotes": [],
+  "name": "modelContainer_coeffTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "model",
+        "title": "Model",
+        "type": "string"
+      },
+      {
+        "name": "name",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "unstandCoeff",
+        "title": "Unstandardized",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "SE",
+        "title": "Standard Error",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "standCoeff",
+        "title": "Standardized",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "t",
+        "title": "t",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p",
+        "title": "p",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Coefficients"
+}

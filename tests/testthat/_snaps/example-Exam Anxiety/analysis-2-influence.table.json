@@ -1,0 +1,242 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      ".footnotes": {
+        "DFBETAS_Revise": [
+          0
+        ],
+        "covarianceRatio": [
+          0
+        ],
+        "dffits": [
+          0
+        ],
+        "leverage": [
+          0
+        ]
+      },
+      "DFBETAS_(Intercept)": 0.23757670523023242,
+      "DFBETAS_Exam": 0.030183662346732722,
+      "DFBETAS_GenderMale": 0.2271417162478813,
+      "DFBETAS_Revise": -1.0394983468337597,
+      "caseN": 24,
+      "cooksDistance": 0.3383066549346272,
+      "covarianceRatio": 0.841853042255206,
+      "dependent": 0.056,
+      "dffits": -1.2106822977529137,
+      "leverage": 0.1370128976980423,
+      "mahalanobis": 12.9850243030644,
+      "predicted": 32.27967846939746,
+      "residual": -32.22367846939746,
+      "stdResidual": -2.919487990002014
+    },
+    {
+      "DFBETAS_(Intercept)": 0.03148979937508442,
+      "DFBETAS_Exam": 0.11802215567551183,
+      "DFBETAS_GenderMale": -0.16298836477972642,
+      "DFBETAS_Revise": -0.03422724990069521,
+      "caseN": 55,
+      "cooksDistance": 0.015952514913010987,
+      "covarianceRatio": 0.9651050630736681,
+      "dependent": 89.522,
+      "dffits": 0.25453722405351764,
+      "leverage": 0.025074160973236066,
+      "mahalanobis": 1.5672731571341563,
+      "predicted": 71.04339332991803,
+      "residual": 18.478606670081977,
+      "stdResidual": 1.5751327482868034
+    },
+    {
+      "DFBETAS_(Intercept)": 0.08778168098057942,
+      "DFBETAS_Exam": -0.21278877348934913,
+      "DFBETAS_GenderMale": -0.1312680753038692,
+      "DFBETAS_Revise": 0.213183823711587,
+      "caseN": 71,
+      "cooksDistance": 0.02764096610712353,
+      "covarianceRatio": 0.992911428679847,
+      "dependent": 63.73,
+      "dffits": -0.33475742260623076,
+      "leverage": 0.04566554020318939,
+      "mahalanobis": 3.6675938385893976,
+      "predicted": 81.37327408937091,
+      "residual": -17.64327408937091,
+      "stdResidual": -1.5200665705860559
+    },
+    {
+      ".footnotes": {
+        "DFBETAS_Exam": [
+          0
+        ],
+        "DFBETAS_Revise": [
+          0
+        ],
+        "covarianceRatio": [
+          0
+        ],
+        "dffits": [
+          0
+        ]
+      },
+      "DFBETAS_(Intercept)": 0.9028600364222207,
+      "DFBETAS_Exam": -1.7180897901287064,
+      "DFBETAS_GenderMale": -0.6296681823490728,
+      "DFBETAS_Revise": 1.3274612834764674,
+      "caseN": 78,
+      "cooksDistance": 0.7391868157086856,
+      "covarianceRatio": 0.18051754565911501,
+      "dependent": 10,
+      "dffits": -2.150733672721392,
+      "leverage": 0.07520746278976377,
+      "mahalanobis": 6.680869942419986,
+      "predicted": 78.8949230433909,
+      "residual": -68.8949230433909,
+      "stdResidual": -6.02974284991784
+    },
+    {
+      "DFBETAS_(Intercept)": 0.1719578493592063,
+      "DFBETAS_Exam": -0.135174269380703,
+      "DFBETAS_GenderMale": 0.1540282728177093,
+      "DFBETAS_Revise": -0.39481755867901547,
+      "caseN": 83,
+      "cooksDistance": 0.08054187650694401,
+      "covarianceRatio": 0.9999118824830843,
+      "dependent": 20.206,
+      "dffits": -0.5743016598270845,
+      "leverage": 0.08957402594040718,
+      "mahalanobis": 8.146259383785614,
+      "predicted": 40.72049024503972,
+      "residual": -20.51449024503972,
+      "stdResidual": -1.8095564688296113
+    },
+    {
+      ".footnotes": {
+        "covarianceRatio": [
+          0
+        ],
+        "dffits": [
+          0
+        ]
+      },
+      "DFBETAS_(Intercept)": 0.015501363265513839,
+      "DFBETAS_Exam": 0.09377926699360863,
+      "DFBETAS_GenderMale": -0.30101642902762193,
+      "DFBETAS_Revise": 0.3058543225382326,
+      "caseN": 87,
+      "cooksDistance": 0.08317376768532142,
+      "covarianceRatio": 0.7124559550502136,
+      "dependent": 95.97,
+      "dffits": 0.6043043497502417,
+      "leverage": 0.033099728416861256,
+      "mahalanobis": 2.3858810363839265,
+      "predicted": 59.5484084127922,
+      "residual": 36.4215915872078,
+      "stdResidual": 3.117466598989436
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": [
+        "DFBETAS_Revise"
+      ],
+      "myOrder": 35,
+      "rows": [
+        "24",
+        "78"
+      ],
+      "symbol": "*",
+      "text": "Potentially influential case, according to the selected influence measure."
+    }
+  ],
+  "name": "modelContainer_influenceTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "caseN",
+        "title": "Case Number",
+        "type": "integer"
+      },
+      {
+        "format": "dp:3",
+        "name": "stdResidual",
+        "title": "Std. Residual",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "dependent",
+        "title": "Anxiety",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "predicted",
+        "title": "Predicted Value",
+        "type": "number"
+      },
+      {
+        "format": "dp:3",
+        "name": "residual",
+        "title": "Residual",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "cooksDistance",
+        "title": "Cook's Distance",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "DFBETAS_(Intercept)",
+        "title": "DFBETAS:Intercept",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "DFBETAS_Revise",
+        "title": "DFBETAS:Revise",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "DFBETAS_Exam",
+        "title": "DFBETAS:Exam",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "DFBETAS_GenderMale",
+        "title": "DFBETAS:GenderMale",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "dffits",
+        "title": "DFFITS",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "covarianceRatio",
+        "title": "Covariance Ratio",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "leverage",
+        "title": "Leverage",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "mahalanobis",
+        "title": "Mahalanobis",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Influential Cases"
+}

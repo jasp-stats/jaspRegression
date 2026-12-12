@@ -1,0 +1,204 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      ".isNewGroup": false,
+      "F": 32.2682210635856,
+      "MS": 309.42026739784274,
+      "SS": 2475.362139182742,
+      "cases": "Regression",
+      "df": 8,
+      "model": "M₀",
+      "p": 0.007914567497920603
+    },
+    {
+      ".isNewGroup": false,
+      "F": null,
+      "MS": 9.589009161308267,
+      "SS": 28.7670274839248,
+      "cases": "Residual",
+      "df": 3,
+      "model": "M₀",
+      "p": null
+    },
+    {
+      ".isNewGroup": false,
+      "F": null,
+      "MS": null,
+      "SS": 2504.1291666666666,
+      "cases": "Total",
+      "df": 11,
+      "model": "M₀",
+      "p": null
+    },
+    {
+      ".isNewGroup": true,
+      "F": 70.21269702884045,
+      "MS": 412.4595036109154,
+      "SS": 2474.7570216654926,
+      "cases": "Regression",
+      "df": 6,
+      "model": "M₁",
+      "p": 0.0001153832556858479
+    },
+    {
+      ".isNewGroup": false,
+      "F": null,
+      "MS": 5.874429000234733,
+      "SS": 29.372145001173667,
+      "cases": "Residual",
+      "df": 5,
+      "model": "M₁",
+      "p": null
+    },
+    {
+      ".isNewGroup": false,
+      "F": null,
+      "MS": null,
+      "SS": 2504.129166666666,
+      "cases": "Total",
+      "df": 11,
+      "model": "M₁",
+      "p": null
+    },
+    {
+      ".isNewGroup": true,
+      "F": 91.76745593742153,
+      "MS": 494.361302342999,
+      "SS": 2471.806511714995,
+      "cases": "Regression",
+      "df": 5,
+      "model": "M₂",
+      "p": 1.3908620129421819e-05
+    },
+    {
+      ".isNewGroup": false,
+      "F": null,
+      "MS": 5.387109158611916,
+      "SS": 32.322654951671495,
+      "cases": "Residual",
+      "df": 6,
+      "model": "M₂",
+      "p": null
+    },
+    {
+      ".isNewGroup": false,
+      "F": null,
+      "MS": null,
+      "SS": 2504.1291666666666,
+      "cases": "Total",
+      "df": 11,
+      "model": "M₂",
+      "p": null
+    },
+    {
+      ".isNewGroup": true,
+      "F": 50.23146501223811,
+      "MS": 604.9563848956914,
+      "SS": 2419.8255395827655,
+      "cases": "Regression",
+      "df": 4,
+      "model": "M₃",
+      "p": 3.0679801319410636e-05
+    },
+    {
+      ".isNewGroup": false,
+      "F": null,
+      "MS": 12.04337529770042,
+      "SS": 84.30362708390294,
+      "cases": "Residual",
+      "df": 7,
+      "model": "M₃",
+      "p": null
+    },
+    {
+      ".isNewGroup": false,
+      "F": null,
+      "MS": null,
+      "SS": 2504.1291666666684,
+      "cases": "Total",
+      "df": 11,
+      "model": "M₃",
+      "p": null
+    },
+    {
+      ".isNewGroup": true,
+      "F": 75.64044777267014,
+      "MS": 806.2845579376038,
+      "SS": 2418.8536738128114,
+      "cases": "Regression",
+      "df": 3,
+      "model": "M₄",
+      "p": 3.264156760004194e-06
+    },
+    {
+      ".isNewGroup": false,
+      "F": null,
+      "MS": 10.659436606732049,
+      "SS": 85.27549285385639,
+      "cases": "Residual",
+      "df": 8,
+      "model": "M₄",
+      "p": null
+    },
+    {
+      ".isNewGroup": false,
+      "F": null,
+      "MS": null,
+      "SS": 2504.129166666668,
+      "cases": "Total",
+      "df": 11,
+      "model": "M₄",
+      "p": null
+    }
+  ],
+  "footnotes": [],
+  "name": "modelContainer_anovaTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "model",
+        "title": "Model",
+        "type": "string"
+      },
+      {
+        "name": "cases",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "SS",
+        "title": "Sum of Squares",
+        "type": "number"
+      },
+      {
+        "name": "df",
+        "title": "df",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "MS",
+        "title": "Mean Square",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "F",
+        "title": "F",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p",
+        "title": "p",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "ANOVA"
+}

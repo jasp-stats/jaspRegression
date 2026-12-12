@@ -1,0 +1,65 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "R": 0,
+      "R2": 0,
+      "RMSE": 3.940822223594944,
+      "adjR2": 0,
+      "model": "M₀"
+    },
+    {
+      "R": 0.38540905893274396,
+      "R2": 0.14854014270742333,
+      "RMSE": 3.654883109502608,
+      "adjR2": 0.13985177681668282,
+      "model": "M₁"
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "M₁ includes PA"
+    }
+  ],
+  "name": "modelContainer_summaryTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "model",
+        "title": "Model",
+        "type": "string"
+      },
+      {
+        "format": "dp:3",
+        "name": "R",
+        "title": "R",
+        "type": "number"
+      },
+      {
+        "format": "dp:3",
+        "name": "R2",
+        "title": "R²",
+        "type": "number"
+      },
+      {
+        "format": "dp:3",
+        "name": "adjR2",
+        "title": "Adjusted R²",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "RMSE",
+        "title": "RMSE",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Model Summary - BMI"
+}

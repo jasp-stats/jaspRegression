@@ -1,0 +1,118 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      ".isNewGroup": false,
+      "SE": 1.692978808218457,
+      "model": "M₀",
+      "name": "(Intercept)",
+      "p": 4.5717674128901715e-68,
+      "standCoeff": null,
+      "t": 43.91293591037061,
+      "unstandCoeff": 74.34366990291271
+    },
+    {
+      ".isNewGroup": true,
+      "SE": 3.0800361914514083,
+      "model": "M₁",
+      "name": "(Intercept)",
+      "p": 2.8843077179238163e-52,
+      "standCoeff": null,
+      "t": 30.601001298531013,
+      "unstandCoeff": 94.25219149412706
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 0.07089677343904728,
+      "model": "M₁",
+      "name": "Revise",
+      "p": 1.7038769266983114e-13,
+      "standCoeff": -0.6394095372299605,
+      "t": -8.533522427288723,
+      "unstandCoeff": -0.6049992061645174
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 0.04944908968833543,
+      "model": "M₁",
+      "name": "Exam",
+      "p": 0.013841880503651585,
+      "standCoeff": -0.1870864773715285,
+      "t": -2.5059622549175375,
+      "unstandCoeff": -0.1239175522990006
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 2.3521856145030027,
+      "model": "M₁",
+      "name": "Gender (Male)",
+      "p": 0.45723464352869203,
+      "standCoeff": null,
+      "t": -0.7463334516132186,
+      "unstandCoeff": -1.7555148085069856
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": [
+        "standCoeff"
+      ],
+      "myOrder": 30,
+      "rows": null,
+      "symbol": 0,
+      "text": "Standardized coefficients can only be computed for continuous predictors."
+    }
+  ],
+  "name": "modelContainer_coeffTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "model",
+        "title": "Model",
+        "type": "string"
+      },
+      {
+        "name": "name",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "unstandCoeff",
+        "title": "Unstandardized",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "SE",
+        "title": "Standard Error",
+        "type": "number"
+      },
+      {
+        ".footnotes": [
+          0
+        ],
+        "format": "sf:4;dp:3",
+        "name": "standCoeff",
+        "title": "Standardized",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "t",
+        "title": "t",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p",
+        "title": "p",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Coefficients"
+}

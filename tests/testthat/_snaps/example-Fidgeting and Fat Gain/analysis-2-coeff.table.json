@@ -1,0 +1,105 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      ".isNewGroup": false,
+      "SE": 0.28473306212427574,
+      "lower": 1.7806058441293695,
+      "model": "M₀",
+      "name": "(Intercept)",
+      "p": 4.803619229008159e-07,
+      "standCoeff": null,
+      "t": 8.385046619412053,
+      "unstandCoeff": 2.3875,
+      "upper": 2.994394155870631
+    },
+    {
+      ".isNewGroup": true,
+      "SE": 0.30361640286327385,
+      "lower": 2.8539304965364334,
+      "model": "M₁",
+      "name": "(Intercept)",
+      "p": 1.5344471311572993e-08,
+      "standCoeff": null,
+      "t": 11.54457691539649,
+      "unstandCoeff": 3.5051229156310724,
+      "upper": 4.156315334725711
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 0.0007414096147092097,
+      "lower": -0.005031652510047516,
+      "model": "M₁",
+      "name": "NEA",
+      "p": 0.00038095430786145787,
+      "standCoeff": -0.7785558457058475,
+      "t": -4.641816035087068,
+      "unstandCoeff": -0.0034414870381249342,
+      "upper": -0.001851321566202353
+    }
+  ],
+  "footnotes": [],
+  "name": "modelContainer_coeffTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "model",
+        "title": "Model",
+        "type": "string"
+      },
+      {
+        "name": "name",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "unstandCoeff",
+        "title": "Unstandardized",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "SE",
+        "title": "Standard Error",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "standCoeff",
+        "title": "Standardized",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "t",
+        "title": "t",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p",
+        "title": "p",
+        "type": "pvalue"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "lower",
+        "overTitle": "95% CI",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "upper",
+        "overTitle": "95% CI",
+        "title": "Upper",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Coefficients"
+}

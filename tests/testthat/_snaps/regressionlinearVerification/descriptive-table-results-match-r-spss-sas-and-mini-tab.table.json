@@ -1,0 +1,56 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "N": 91,
+      "SD": 11.711593246071022,
+      "SE": 1.2277085613711083,
+      "mean": 23.835164835164836,
+      "var": "Y"
+    },
+    {
+      "N": 91,
+      "SD": 1.74923670777544,
+      "SE": 0.1833698316598363,
+      "mean": 1.1461708795133242e-15,
+      "var": "MeanCenteredX"
+    }
+  ],
+  "footnotes": [],
+  "name": "modelContainer_descriptivesTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "var",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "name": "N",
+        "title": "N",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "mean",
+        "title": "Mean",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "SD",
+        "title": "SD",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "SE",
+        "title": "SE",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Descriptives"
+}

@@ -1,0 +1,123 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "BFincl": 1,
+      "coefficient": "Intercept",
+      "lowerCri": 185.60061509719952,
+      "mean": 193.20000000000002,
+      "pExcl": 0,
+      "pExclprior": 0,
+      "pIncl": 1,
+      "pInclprior": 1,
+      "sd": 3.4881473625464965,
+      "upperCri": 199.21056279744644
+    },
+    {
+      "BFincl": 86178799.64666925,
+      "coefficient": "adverts",
+      "lowerCri": 0.027088368984517306,
+      "mean": 0.05338405999760639,
+      "pExcl": 6.384273418551111e-09,
+      "pExclprior": 0.4444444444444444,
+      "pIncl": 0.2750945099134362,
+      "pInclprior": 0.2222222222222222,
+      "sd": 0.015332033894999353,
+      "upperCri": 0.08509056754774227
+    },
+    {
+      "BFincl": 366560012.35131574,
+      "coefficient": "airplay",
+      "lowerCri": 1.3615828086270985,
+      "mean": 1.9522233462714516,
+      "pExcl": 1.5009521253131312e-09,
+      "pExclprior": 0.4444444444444444,
+      "pIncl": 0.2750945147967575,
+      "pInclprior": 0.2222222222222222,
+      "sd": 0.3060971170954165,
+      "upperCri": 2.5415274407640918
+    },
+    {
+      "BFincl": 0.8783714463386615,
+      "coefficient": "adverts ✻ airplay",
+      "lowerCri": -0.0013908718455923881,
+      "mean": -0.00033132124449967326,
+      "pExcl": 0.2750945084124842,
+      "pExclprior": 0.1111111111111111,
+      "pIncl": 0.7249054837022904,
+      "pInclprior": 0.3333333333333333,
+      "sd": 0.0004817090147703064,
+      "upperCri": 0.00042638270370054645
+    }
+  ],
+  "footnotes": [],
+  "name": "basreg_postSumContainer_postSumTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "coefficient",
+        "title": "Coefficient",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "pInclprior",
+        "title": "P(incl)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "pExclprior",
+        "title": "P(excl)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "pIncl",
+        "title": "P(incl|data)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "pExcl",
+        "title": "P(excl|data)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "BFincl",
+        "title": "BF<sub>inclusion<\/sub>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "mean",
+        "title": "Mean",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "sd",
+        "title": "SD",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "lowerCri",
+        "overTitle": "95% Credible Interval",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "upperCri",
+        "overTitle": "95% Credible Interval",
+        "title": "Upper",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Posterior Summaries of Coefficients"
+}

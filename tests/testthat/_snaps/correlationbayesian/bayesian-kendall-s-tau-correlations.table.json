@@ -1,0 +1,52 @@
+{
+  "casesAcrossColumns": false,
+  "citation": [
+    "van Doorn, J.B., Ly, A., Marsman, M. & Wagenmakers, E.-J. (2018). Bayesian Inference for Kendall's Rank Correlation Coefficient. The American Statistician, 72(4), 303-308.",
+    "van Doorn, J.B., Ly, A., Marsman, M., & Wagenmakers, E.-J. (2019). Bayesian Estimation of Kendall's tau Using a Latent Normal Approach. Statistics and Probability Letters, 145, 268-272."
+  ],
+  "data": [
+    {
+      "kendallbf": 57.667648989352195,
+      "kendallstat": -0.580116034811604,
+      "separator": "-",
+      "variable1": "Month",
+      "variable2": "Stress.frequency"
+    }
+  ],
+  "footnotes": [],
+  "name": "corBayesTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "variable1",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "name": "separator",
+        "title": "",
+        "type": "separator"
+      },
+      {
+        "name": "variable2",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "kendallstat",
+        "title": "Kendall's tau B",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "kendallbf",
+        "title": "BF₁₀",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Bayesian Kendall's Tau Correlations"
+}

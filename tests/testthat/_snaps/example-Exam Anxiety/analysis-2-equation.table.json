@@ -1,0 +1,33 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "formula": "Anxiety = 74.344",
+      "model": "M₀"
+    },
+    {
+      "formula": "Anxiety = 94.252 – 0.605 Revise – 0.124 Exam – 1.756 Gender (Male)",
+      "model": "M₁"
+    }
+  ],
+  "footnotes": [],
+  "name": "modelContainer_equationTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "model",
+        "title": "Model",
+        "type": "string"
+      },
+      {
+        "name": "formula",
+        "title": "Equation",
+        "type": "string"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Regression Equations"
+}

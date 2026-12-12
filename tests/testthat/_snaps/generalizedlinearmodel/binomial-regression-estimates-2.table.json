@@ -1,0 +1,75 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "ciLow": -2.6760191509372135,
+      "ciUpp": -1.9006694833039022,
+      "est": -2.2758074623368088,
+      "param": "(Intercept)",
+      "pval": 9.5528685139781e-31,
+      "se": 0.19741866573331904,
+      "testStat": -11.527823136091193
+    },
+    {
+      "ciLow": 0.00045830960969309013,
+      "ciUpp": 0.0007036014615665804,
+      "est": 0.000578321087875188,
+      "param": "Hours",
+      "pval": 2.4933099015801276e-20,
+      "se": 6.259714858227106e-05,
+      "testStat": 9.23877686081985
+    }
+  ],
+  "footnotes": [],
+  "name": "estimatesTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "param",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "est",
+        "title": "Estimate",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "se",
+        "title": "Standard Error",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "testStat",
+        "title": "z",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "pval",
+        "title": "p",
+        "type": "pvalue"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "ciLow",
+        "overTitle": "95 % Confidence Interval",
+        "title": "Lower Bound",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "ciUpp",
+        "overTitle": "95 % Confidence Interval",
+        "title": "Upper Bound",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Coefficients"
+}

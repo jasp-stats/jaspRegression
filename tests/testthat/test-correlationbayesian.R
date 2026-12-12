@@ -15,22 +15,8 @@ test_that("Bayesian Correlation Table results match", {
   options$priorWidth <- 1.5
   set.seed(1)
   results <- jaspTools::runAnalysis("CorrelationBayesian", "test.csv", options)
-  table <- results[["results"]][["corBayesTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-                      list("TRUE", "<unicode>", "Pearson's r", "1. contcor1", "FALSE", "<unicode>",
-                           "BF<unicode><unicode>", "", "FALSE", "<unicode>", "Upper 95% CI",
-                           "", "FALSE", "<unicode>", "Lower 95% CI", "", "FALSE", "<unicode>",
-                           "Kendall's tau", "", "FALSE", "<unicode>", "BF<unicode><unicode>",
-                           "", "FALSE", "<unicode>", "Upper 95% CI", "", "FALSE", "<unicode>",
-                           "Lower 95% CI", "", 1, "TRUE", 0.657010063712354, "<unicode>",
-                           "Pearson's r", "2. contcor2", "FALSE", 71191291327.7135, "<unicode>",
-                           "BF<unicode><unicode>", "", "FALSE", 0.753487301516098, "<unicode>",
-                           "Upper 95% CI", "", "FALSE", 0.524567068817432, "<unicode>",
-                           "Lower 95% CI", "", 1, "FALSE", 0.503030303030303, "<unicode>",
-                           "Kendall's tau", "", "FALSE", 78878934747.8062, "<unicode>",
-                           "BF<unicode><unicode>", "", "FALSE", 0.621810905452726, "<unicode>",
-                           "Upper 95% CI", "", "FALSE", 0.36168084042021, "<unicode>",
-                           "Lower 95% CI", ""))
+  table <- results[["results"]][["corBayesTable"]]
+  jaspTools::expect_snapshot_table(table, "bayesian-correlation")
 })
 
 # Note(Alexander): The difference in the Kendall's version is quite small. The differences in ci is due to me using
@@ -96,10 +82,8 @@ test_that("Bayesian Pearson Correlation PAIRWISE table results match", {
   options$priorWidth <- 2
   set.seed(1)
   results <- jaspTools::runAnalysis("CorrelationBayesian", "test.csv", options)
-  table <- results[["results"]][["corBayesTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-                      list(64323420095.6647, 0.526024457777766, 0.657010063712354, 0.754530668995199,
-                           "-", "contcor1", "contcor2"))
+  table <- results[["results"]][["corBayesTable"]]
+  jaspTools::expect_snapshot_table(table, "bayesian-pearson-correlation-pairwise")
 })
 
 # Pairs plot
@@ -150,10 +134,8 @@ set.seed(1)
 results <- jaspTools::runAnalysis("CorrelationBayesian", "Memory of Life Stresses.csv", options)
 
 test_that("Bayesian Kendall's Tau Correlations table results match", {
-  table <- results[["results"]][["corBayesTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-    list(57.6676489893522, -0.580116034811604, "-", "Month", "Stress.frequency")
-  )
+  table <- results[["results"]][["corBayesTable"]]
+  jaspTools::expect_snapshot_table(table, "bayesian-kendall-s-tau-correlations")
 })
 
 test_that("Bayesian Correlation Matrix Plot with ranks matches", {
@@ -184,10 +166,8 @@ set.seed(1)
 results <- jaspTools::runAnalysis("CorrelationBayesian", dataset, options)
 
 test_that("Linearity table results match", {
-  table <- results[["results"]][["linearityTestTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-                                 list(0.296988892811004, "v2 - v1", 2.28851038278805, "v3 - v1", 0.354379252914457, "v3 - v2")
-  )
+  table <- results[["results"]][["linearityTestTable"]]
+  jaspTools::expect_snapshot_table(table, "linearity")
 })
 
 test_that("Correlation matrix plot with ranks leaves out missing values", {

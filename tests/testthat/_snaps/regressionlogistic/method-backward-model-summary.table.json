@@ -1,0 +1,111 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "aic": 139.46647706809227,
+      "bic": 144.67681744006845,
+      "cas": 0,
+      "chi": null,
+      "ddf": null,
+      "dev": 135.46647706809227,
+      "dof": 98,
+      "fad": 0,
+      "mod": "M₀",
+      "nag": 0,
+      "pvl": null,
+      "tju": 0.005770095138221354
+    },
+    {
+      "aic": 138.0584000384307,
+      "bic": 140.6635702244188,
+      "cas": -0.005901745577771987,
+      "chi": 0.5919229703384303,
+      "ddf": 1,
+      "dev": 136.0584000384307,
+      "dof": 99,
+      "fad": -0.004350506621944916,
+      "mod": "M₁",
+      "nag": -0.007937904969459434,
+      "pvl": 0.4416764799385674,
+      "tju": 0
+    }
+  ],
+  "footnotes": [],
+  "name": "modelSummary",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "mod",
+        "title": "Model",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "dev",
+        "title": "Deviance",
+        "type": "number"
+      },
+      {
+        "name": "dof",
+        "title": "Residual df",
+        "type": "integer"
+      },
+      {
+        "format": "dp:3",
+        "name": "aic",
+        "title": "AIC",
+        "type": "number"
+      },
+      {
+        "format": "dp:3",
+        "name": "bic",
+        "title": "BIC",
+        "type": "number"
+      },
+      {
+        "format": "dp:3",
+        "name": "chi",
+        "title": "ΔΧ²",
+        "type": "number"
+      },
+      {
+        "name": "ddf",
+        "title": "df",
+        "type": "integer"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "pvl",
+        "title": "p",
+        "type": "pvalue"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "fad",
+        "title": "McFadden R²",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "nag",
+        "title": "Nagelkerke R²",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "tju",
+        "title": "Tjur R²",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "cas",
+        "title": "Cox & Snell R²",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Model Summary - contBinom"
+}

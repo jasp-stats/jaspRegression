@@ -1,0 +1,351 @@
+{
+  "casesAcrossColumns": true,
+  "data": [
+    {
+      "gpa_pearson_estimate": "—",
+      "gpa_pearson_p.value": "—",
+      "gpa_spearman_estimate": "—",
+      "gpa_spearman_p.value": "—",
+      "hse_pearson_estimate": 0.28900125112985764,
+      "hse_pearson_p.value": 1.1060535790204873e-05,
+      "hse_spearman_estimate": 0.31644423963863766,
+      "hse_spearman_p.value": 1.3353647440928773e-06,
+      "hsm_pearson_estimate": 0.4364988481136751,
+      "hsm_pearson_p.value": 7.773549713142215e-12,
+      "hsm_spearman_estimate": 0.462679542529614,
+      "hsm_spearman_p.value": 2.7772096807350117e-13,
+      "hss_pearson_estimate": 0.3294253347485704,
+      "hss_pearson_p.value": 4.551557796028634e-07,
+      "hss_spearman_estimate": 0.3947683497900762,
+      "hss_spearman_p.value": 9.016279292682482e-10,
+      "satm_pearson_estimate": 0.2517142892929782,
+      "satm_pearson_p.value": 0.0001402488401462425,
+      "satm_spearman_estimate": 0.27236481119302064,
+      "satm_spearman_p.value": 3.5967753377569046e-05,
+      "satv_pearson_estimate": 0.11449045735283955,
+      "satv_pearson_p.value": 0.08734440867200154,
+      "satv_spearman_estimate": 0.1547329717811109,
+      "satv_spearman_p.value": 0.020512145358708603,
+      "var1": "gpa"
+    },
+    {
+      "gpa_pearson_estimate": "",
+      "gpa_pearson_p.value": "",
+      "gpa_spearman_estimate": "",
+      "gpa_spearman_p.value": "",
+      "hse_pearson_estimate": 0.4468865240390913,
+      "hse_pearson_p.value": 2.1440356747402767e-12,
+      "hse_spearman_estimate": 0.4828679112091793,
+      "hse_spearman_p.value": 1.7395030892537772e-14,
+      "hsm_pearson_estimate": "—",
+      "hsm_pearson_p.value": "—",
+      "hsm_spearman_estimate": "—",
+      "hsm_spearman_p.value": "—",
+      "hss_pearson_estimate": 0.5756864625326935,
+      "hss_pearson_p.value": 3.602910889692664e-21,
+      "hss_spearman_estimate": 0.5868254672018377,
+      "hss_spearman_p.value": 4.0337525955524322e-22,
+      "satm_pearson_estimate": 0.4535139385542338,
+      "satm_pearson_p.value": 9.21089351208662e-13,
+      "satm_spearman_estimate": 0.44617866976678905,
+      "satm_spearman_p.value": 2.3439915130472988e-12,
+      "satv_pearson_estimate": 0.22112029487580218,
+      "satv_pearson_p.value": 0.0008614552870293034,
+      "satv_spearman_estimate": 0.2176570220682075,
+      "satv_spearman_p.value": 0.001042625875206086,
+      "var1": "hsm"
+    },
+    {
+      "gpa_pearson_estimate": "",
+      "gpa_pearson_p.value": "",
+      "gpa_spearman_estimate": "",
+      "gpa_spearman_p.value": "",
+      "hse_pearson_estimate": 0.5793745739235779,
+      "hse_pearson_p.value": 1.761214082394123e-21,
+      "hse_spearman_estimate": 0.5977681408334726,
+      "hse_spearman_p.value": 4.3175381248303636e-23,
+      "hsm_pearson_estimate": "",
+      "hsm_pearson_p.value": "",
+      "hsm_spearman_estimate": "",
+      "hsm_spearman_p.value": "",
+      "hss_pearson_estimate": "—",
+      "hss_pearson_p.value": "—",
+      "hss_spearman_estimate": "—",
+      "hss_spearman_p.value": "—",
+      "satm_pearson_estimate": 0.24047930730147926,
+      "satm_pearson_p.value": 0.0002807108605291617,
+      "satm_spearman_estimate": 0.23681256659175937,
+      "satm_spearman_p.value": 0.0003496270955682028,
+      "satv_pearson_estimate": 0.26169754057523364,
+      "satv_pearson_p.value": 7.366652580641705e-05,
+      "satv_spearman_estimate": 0.2714262014728927,
+      "satv_spearman_p.value": 3.8356337406118876e-05,
+      "var1": "hss"
+    },
+    {
+      "gpa_pearson_estimate": "",
+      "gpa_pearson_p.value": "",
+      "gpa_spearman_estimate": "",
+      "gpa_spearman_p.value": "",
+      "hse_pearson_estimate": "—",
+      "hse_pearson_p.value": "—",
+      "hse_spearman_estimate": "—",
+      "hse_spearman_p.value": "—",
+      "hsm_pearson_estimate": "",
+      "hsm_pearson_p.value": "",
+      "hsm_spearman_estimate": "",
+      "hsm_spearman_p.value": "",
+      "hss_pearson_estimate": "",
+      "hss_pearson_p.value": "",
+      "hss_spearman_estimate": "",
+      "hss_spearman_p.value": "",
+      "satm_pearson_estimate": 0.10828490596001392,
+      "satm_pearson_p.value": 0.1060188442441523,
+      "satm_spearman_estimate": 0.10950763435271366,
+      "satm_spearman_p.value": 0.10210973803304128,
+      "satv_pearson_estimate": 0.24371459893560565,
+      "satv_pearson_p.value": 0.00023062632447183652,
+      "satv_spearman_estimate": 0.27405287373888987,
+      "satv_spearman_p.value": 3.2020997969156466e-05,
+      "var1": "hse"
+    },
+    {
+      "gpa_pearson_estimate": "",
+      "gpa_pearson_p.value": "",
+      "gpa_spearman_estimate": "",
+      "gpa_spearman_p.value": "",
+      "hse_pearson_estimate": "",
+      "hse_pearson_p.value": "",
+      "hse_spearman_estimate": "",
+      "hse_spearman_p.value": "",
+      "hsm_pearson_estimate": "",
+      "hsm_pearson_p.value": "",
+      "hsm_spearman_estimate": "",
+      "hsm_spearman_p.value": "",
+      "hss_pearson_estimate": "",
+      "hss_pearson_p.value": "",
+      "hss_spearman_estimate": "",
+      "hss_spearman_p.value": "",
+      "satm_pearson_estimate": "—",
+      "satm_pearson_p.value": "—",
+      "satm_spearman_estimate": "—",
+      "satm_spearman_p.value": "—",
+      "satv_pearson_estimate": 0.4639418823451478,
+      "satv_pearson_p.value": 2.347851702804002e-13,
+      "satv_spearman_estimate": 0.4028708048910709,
+      "satv_spearman_p.value": 3.768437496804085e-10,
+      "var1": "satm"
+    },
+    {
+      "gpa_pearson_estimate": "",
+      "gpa_pearson_p.value": "",
+      "gpa_spearman_estimate": "",
+      "gpa_spearman_p.value": "",
+      "hse_pearson_estimate": "",
+      "hse_pearson_p.value": "",
+      "hse_spearman_estimate": "",
+      "hse_spearman_p.value": "",
+      "hsm_pearson_estimate": "",
+      "hsm_pearson_p.value": "",
+      "hsm_spearman_estimate": "",
+      "hsm_spearman_p.value": "",
+      "hss_pearson_estimate": "",
+      "hss_pearson_p.value": "",
+      "hss_spearman_estimate": "",
+      "hss_spearman_p.value": "",
+      "satm_pearson_estimate": "",
+      "satm_pearson_p.value": "",
+      "satm_spearman_estimate": "",
+      "satm_spearman_p.value": "",
+      "satv_pearson_estimate": "—",
+      "satv_pearson_p.value": "—",
+      "satv_spearman_estimate": "—",
+      "satv_spearman_p.value": "—",
+      "var1": "satv"
+    }
+  ],
+  "footnotes": [],
+  "name": "mainTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": false,
+        "name": "var1",
+        "overTitle": "Variable",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "gpa_pearson_estimate",
+        "overTitle": "1. gpa",
+        "title": "Pearson's r",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "gpa_pearson_p.value",
+        "overTitle": "1. gpa",
+        "title": "p-value",
+        "type": "pvalue"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "gpa_spearman_estimate",
+        "overTitle": "1. gpa",
+        "title": "Spearman's rho",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "gpa_spearman_p.value",
+        "overTitle": "1. gpa",
+        "title": "p-value",
+        "type": "pvalue"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "hsm_pearson_estimate",
+        "overTitle": "2. hsm",
+        "title": "Pearson's r",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "hsm_pearson_p.value",
+        "overTitle": "2. hsm",
+        "title": "p-value",
+        "type": "pvalue"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "hsm_spearman_estimate",
+        "overTitle": "2. hsm",
+        "title": "Spearman's rho",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "hsm_spearman_p.value",
+        "overTitle": "2. hsm",
+        "title": "p-value",
+        "type": "pvalue"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "hss_pearson_estimate",
+        "overTitle": "3. hss",
+        "title": "Pearson's r",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "hss_pearson_p.value",
+        "overTitle": "3. hss",
+        "title": "p-value",
+        "type": "pvalue"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "hss_spearman_estimate",
+        "overTitle": "3. hss",
+        "title": "Spearman's rho",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "hss_spearman_p.value",
+        "overTitle": "3. hss",
+        "title": "p-value",
+        "type": "pvalue"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "hse_pearson_estimate",
+        "overTitle": "4. hse",
+        "title": "Pearson's r",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "hse_pearson_p.value",
+        "overTitle": "4. hse",
+        "title": "p-value",
+        "type": "pvalue"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "hse_spearman_estimate",
+        "overTitle": "4. hse",
+        "title": "Spearman's rho",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "hse_spearman_p.value",
+        "overTitle": "4. hse",
+        "title": "p-value",
+        "type": "pvalue"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "satm_pearson_estimate",
+        "overTitle": "5. satm",
+        "title": "Pearson's r",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "satm_pearson_p.value",
+        "overTitle": "5. satm",
+        "title": "p-value",
+        "type": "pvalue"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "satm_spearman_estimate",
+        "overTitle": "5. satm",
+        "title": "Spearman's rho",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "satm_spearman_p.value",
+        "overTitle": "5. satm",
+        "title": "p-value",
+        "type": "pvalue"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "satv_pearson_estimate",
+        "overTitle": "6. satv",
+        "title": "Pearson's r",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "satv_pearson_p.value",
+        "overTitle": "6. satv",
+        "title": "p-value",
+        "type": "pvalue"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "satv_spearman_estimate",
+        "overTitle": "6. satv",
+        "title": "Spearman's rho",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "satv_spearman_p.value",
+        "overTitle": "6. satv",
+        "title": "p-value",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Correlation Table"
+}

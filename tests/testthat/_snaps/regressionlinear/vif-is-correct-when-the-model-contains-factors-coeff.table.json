@@ -1,0 +1,298 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      ".isNewGroup": false,
+      "SE": 0.10584136091931624,
+      "VIF": null,
+      "model": "M₀",
+      "name": "(Intercept)",
+      "p": 0.0775993871437191,
+      "standCoeff": null,
+      "t": -1.7833159541843449,
+      "tolerance": null,
+      "unstandCoeff": -0.18874858754000007
+    },
+    {
+      ".isNewGroup": true,
+      "SE": 0.38107770567752136,
+      "VIF": null,
+      "model": "M₁",
+      "name": "(Intercept)",
+      "p": 0.5015482514766263,
+      "standCoeff": null,
+      "t": -0.6750056373192571,
+      "tolerance": null,
+      "unstandCoeff": -0.2572295995890156
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 0.22941523330334365,
+      "VIF": 2.231351325944933,
+      "model": "M₁",
+      "name": "contcor1",
+      "p": 0.8568986161779226,
+      "standCoeff": 0.03967173877024476,
+      "t": 0.1808852428152898,
+      "tolerance": 0.4481589198314702,
+      "unstandCoeff": 0.04149783018160168
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 0.1474399724388949,
+      "VIF": 1.4231411905993407,
+      "model": "M₁",
+      "name": "contcor2",
+      "p": 0.7120636638951076,
+      "standCoeff": -0.05180513889201465,
+      "t": -0.37035201382190686,
+      "tolerance": 0.7026709694059664,
+      "unstandCoeff": -0.05460469071059117
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 0.0760326737019401,
+      "VIF": 1.1199793127480846,
+      "model": "M₁",
+      "name": "contGamma",
+      "p": 0.870044727845176,
+      "standCoeff": -0.01806554871280555,
+      "t": -0.16410847629555633,
+      "tolerance": 0.892873634912334,
+      "unstandCoeff": -0.012477606229902606
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 0.4792351395030217,
+      "VIF": 2.2850943736342733,
+      "model": "M₁",
+      "name": "contBinom (1)",
+      "p": 0.8020896683150784,
+      "standCoeff": null,
+      "t": -0.25144748934161926,
+      "tolerance": 0.4376186872359123,
+      "unstandCoeff": -0.12050247263231548
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 0.4686737107609154,
+      "VIF": 1.3974119351296341,
+      "model": "M₁",
+      "name": "facFive (2)",
+      "p": 0.693175018207069,
+      "standCoeff": null,
+      "t": -0.3959267310222795,
+      "tolerance": 0.715608601058093,
+      "unstandCoeff": -0.18556045021765058
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 0.44127721631809086,
+      "VIF": null,
+      "model": "M₁",
+      "name": "facFive (3)",
+      "p": 0.19919683870561514,
+      "standCoeff": null,
+      "t": 1.294167794560924,
+      "tolerance": null,
+      "unstandCoeff": 0.5710867618323674
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 0.45532778922305656,
+      "VIF": null,
+      "model": "M₁",
+      "name": "facFive (4)",
+      "p": 0.6857539787449352,
+      "standCoeff": null,
+      "t": -0.4060456914502607,
+      "tolerance": null,
+      "unstandCoeff": -0.18488388701159456
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 0.43834836958335494,
+      "VIF": null,
+      "model": "M₁",
+      "name": "facFive (5)",
+      "p": 0.849342613590101,
+      "standCoeff": null,
+      "t": -0.19055109411734927,
+      "tolerance": null,
+      "unstandCoeff": -0.08352776142866447
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 0.6783189069292841,
+      "VIF": 1.610841001366399,
+      "model": "M₁",
+      "name": "contBinom (1)  ✻  facFive (2)",
+      "p": 0.6011497558944281,
+      "standCoeff": null,
+      "t": 0.5247587300584363,
+      "tolerance": 0.6207937339264075,
+      "unstandCoeff": 0.3559537681748378
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 0.6883807643397198,
+      "VIF": null,
+      "model": "M₁",
+      "name": "contBinom (1)  ✻  facFive (3)",
+      "p": 0.6351231422680197,
+      "standCoeff": null,
+      "t": -0.476284458187594,
+      "tolerance": null,
+      "unstandCoeff": -0.3278650593703053
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 0.6681629412874664,
+      "VIF": null,
+      "model": "M₁",
+      "name": "contBinom (1)  ✻  facFive (4)",
+      "p": 0.6176812828778633,
+      "standCoeff": null,
+      "t": 0.5010227392478639,
+      "tolerance": null,
+      "unstandCoeff": 0.33476482710775607
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 0.7672243678441898,
+      "VIF": null,
+      "model": "M₁",
+      "name": "contBinom (1)  ✻  facFive (5)",
+      "p": 0.5619568055745103,
+      "standCoeff": null,
+      "t": 0.5822795643396323,
+      "tolerance": null,
+      "unstandCoeff": 0.4467390706590647
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 0.40007211139566967,
+      "VIF": 1.2579083938318973,
+      "model": "M₁",
+      "name": "contcor1  ✻  facFive (2)",
+      "p": 0.4240162211127829,
+      "standCoeff": null,
+      "t": 0.8034386052728727,
+      "tolerance": 0.7949704484869163,
+      "unstandCoeff": 0.3214333791883102
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 0.32869583868222846,
+      "VIF": null,
+      "model": "M₁",
+      "name": "contcor1  ✻  facFive (3)",
+      "p": 0.688152485067385,
+      "standCoeff": null,
+      "t": -0.40277066267061595,
+      "tolerance": null,
+      "unstandCoeff": -0.13238904076311503
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 0.28705488363919435,
+      "VIF": null,
+      "model": "M₁",
+      "name": "contcor1  ✻  facFive (4)",
+      "p": 0.9185772221830519,
+      "standCoeff": null,
+      "t": 0.10253769684089657,
+      "tolerance": null,
+      "unstandCoeff": 0.029433946635294552
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 0.35005721531051254,
+      "VIF": null,
+      "model": "M₁",
+      "name": "contcor1  ✻  facFive (5)",
+      "p": 0.007380015895261607,
+      "standCoeff": null,
+      "t": 2.7467356002510597,
+      "tolerance": null,
+      "unstandCoeff": 0.9615146154181351
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": [
+        "standCoeff"
+      ],
+      "myOrder": 30,
+      "rows": null,
+      "symbol": 0,
+      "text": "Standardized coefficients can only be computed for continuous predictors."
+    }
+  ],
+  "name": "modelContainer_coeffTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "model",
+        "title": "Model",
+        "type": "string"
+      },
+      {
+        "name": "name",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "unstandCoeff",
+        "title": "Unstandardized",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "SE",
+        "title": "Standard Error",
+        "type": "number"
+      },
+      {
+        ".footnotes": [
+          0
+        ],
+        "format": "sf:4;dp:3",
+        "name": "standCoeff",
+        "title": "Standardized",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "t",
+        "title": "t",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p",
+        "title": "p",
+        "type": "pvalue"
+      },
+      {
+        "format": "dp:3",
+        "name": "tolerance",
+        "overTitle": "Collinearity Statistics",
+        "title": "Tolerance",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "VIF",
+        "overTitle": "Collinearity Statistics",
+        "title": "VIF",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Coefficients"
+}

@@ -1,0 +1,147 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      ".isNewGroup": false,
+      "SE": 0.10584136091931624,
+      "VIF": null,
+      "lower": -0.36448664715123513,
+      "model": "M₀",
+      "name": "(Intercept)",
+      "p": 0.0775993871437191,
+      "standCoeff": null,
+      "t": -1.7833159541843449,
+      "tolerance": null,
+      "unstandCoeff": -0.18874858754000007,
+      "upper": -0.013010527928765031,
+      "vovksellke": 1.8546122259257536
+    },
+    {
+      ".isNewGroup": true,
+      "SE": 0.176988347288719,
+      "VIF": null,
+      "lower": -0.39952141977815914,
+      "model": "M₁",
+      "name": "(Intercept)",
+      "p": 0.5520300962016638,
+      "standCoeff": null,
+      "t": -0.5967805558923156,
+      "tolerance": null,
+      "unstandCoeff": -0.10562320428142394,
+      "upper": 0.18827501121531123,
+      "vovksellke": 1
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 0.06964736840931048,
+      "VIF": 1,
+      "lower": -0.15654184985196834,
+      "model": "M₁",
+      "name": "contGamma",
+      "p": 0.5584976876235335,
+      "standCoeff": -0.05920038595056431,
+      "t": -0.5870835956667133,
+      "tolerance": 1,
+      "unstandCoeff": -0.04088882747446226,
+      "upper": 0.07476419490304381,
+      "vovksellke": 1
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": [
+        "vovksellke"
+      ],
+      "myOrder": 33,
+      "rows": null,
+      "symbol": "*",
+      "text": "Vovk-Sellke Maximum <em>p<\/em>-Ratio: Based on the <em>p<\/em>-value, the maximum\n        possible odds in favor of H₁ over H₀ equals 1/(-e <em>p<\/em> log(<em>p<\/em>)) for <em>p<\/em> ≤ .37 (Sellke, Bayarri, & Berger, 2001)."
+    }
+  ],
+  "name": "modelContainer_coeffTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "model",
+        "title": "Model",
+        "type": "string"
+      },
+      {
+        "name": "name",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "unstandCoeff",
+        "title": "Unstandardized",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "SE",
+        "title": "Standard Error",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "standCoeff",
+        "title": "Standardized",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "t",
+        "title": "t",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p",
+        "title": "p",
+        "type": "pvalue"
+      },
+      {
+        ".footnotes": [
+          0
+        ],
+        "format": "sf:4;dp:3",
+        "name": "vovksellke",
+        "title": "VS-MPR",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "lower",
+        "overTitle": "90% CI",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "upper",
+        "overTitle": "90% CI",
+        "title": "Upper",
+        "type": "number"
+      },
+      {
+        "format": "dp:3",
+        "name": "tolerance",
+        "overTitle": "Collinearity Statistics",
+        "title": "Tolerance",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "VIF",
+        "overTitle": "Collinearity Statistics",
+        "title": "VIF",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Coefficients"
+}
