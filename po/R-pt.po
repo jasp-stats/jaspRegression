@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: R 3.6.1\n"
 "Report-Msgid-Bugs-To: github.com/jasp-stats/jasp-issues/issues\n"
-"POT-Creation-Date: 2026-10-10 02:57\n"
+"POT-Creation-Date: 2026-12-12 02:45\n"
 "PO-Revision-Date: 2025-10-12 08:59+0000\n"
 "Last-Translator: Wendel Paulo Silvestre <wpsilvestre@ucs.br>\n"
 "Language-Team: Portuguese <https://hosted.weblate.org/projects/jasp/"
@@ -266,6 +266,11 @@ msgstr ""
 
 msgid "Computing Durbin-Watson Statistics"
 msgstr "Calculando a estatística de Durbin-Watson"
+
+msgid ""
+"Brant test failed: An underlying binary model exhibits perfect or near-"
+"perfect prediction."
+msgstr ""
 
 msgid "Kendall's Tau"
 msgstr "Tau de Kendall"
@@ -742,6 +747,29 @@ msgstr "Razão de Chances"
 msgid "Ratio"
 msgstr "Razão"
 
+msgid "Brant Test for Proportional Odds Assumption"
+msgstr ""
+
+msgid "H0: The proportional odds (parallel lines) assumption holds."
+msgstr ""
+
+#, fuzzy
+msgid "The Brant test requires at least one predictor in the model."
+msgstr "Nenhuma covariável pôde ser inserida no modelo"
+
+msgid "The Brant test does not support offset terms."
+msgstr ""
+
+msgid "The Brant test does not support weighted models."
+msgstr ""
+
+msgid ""
+"Negative Χ² statistics are computational artifacts. They indicate the "
+"estimated covariance matrix is not positive semi-definite or is ill-"
+"conditioned, often due to small samples or sparse data. Test results might "
+"be misleading."
+msgstr ""
+
 msgid "ROC curve of %s mostly lying under the diagonal. Switching scores."
 msgstr ""
 "Curva ROC de %s, em sua maior parte, abaixo da diagonal. Pontuações "
@@ -1107,6 +1135,45 @@ msgstr ""
 #, fuzzy
 msgid "Descriptives Plots"
 msgstr "Descritivas"
+
+msgid "The group labels for covariates must be unique."
+msgstr ""
+
+#, fuzzy
+msgid "Plotting not possible: fewer than 2 complete observations."
+msgstr ""
+"Não foi possível realizar a plotagem: número de observações é inferior a 3"
+
+msgid "All"
+msgstr ""
+
+#, fuzzy
+msgid "Low"
+msgstr "Inferior"
+
+msgid "High"
+msgstr ""
+
+msgid "Medium"
+msgstr ""
+
+msgid "Med-Low"
+msgstr ""
+
+msgid "Med-High"
+msgstr ""
+
+msgid "Very Low"
+msgstr ""
+
+msgid "Very High"
+msgstr ""
+
+msgid "G%d"
+msgstr ""
+
+msgid "Q%d"
+msgstr ""
 
 msgid "All effects are specified as nuisance"
 msgstr "Todos os efeitos são especificados como incômodos"
@@ -1514,10 +1581,6 @@ msgstr[1] "Regressão"
 #, fuzzy
 #~ msgid "requires vector of residuals"
 #~ msgstr "Preditor - Gráficos de resíduos"
-
-#, fuzzy
-#~ msgid "there are aliased coefficients in the model"
-#~ msgstr "Nenhuma covariável pôde ser inserida no modelo"
 
 #~ msgid "no terms in scope"
 #~ msgstr "nenhum termo no escopo"

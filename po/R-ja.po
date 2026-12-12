@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: jaspRegression 0.0.0\n"
-"POT-Creation-Date: 2026-10-10 02:57\n"
+"POT-Creation-Date: 2026-12-12 02:45\n"
 "PO-Revision-Date: 2026-11-16 06:38+0000\n"
 "Last-Translator: Koji Kosugi <kosugitti@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Japanese <https://hosted.weblate.org/projects/jasp/"
@@ -256,6 +256,11 @@ msgstr ""
 
 msgid "Computing Durbin-Watson Statistics"
 msgstr "ダービン・ワトソン統計量を計算しています"
+
+msgid ""
+"Brant test failed: An underlying binary model exhibits perfect or near-"
+"perfect prediction."
+msgstr ""
 
 msgid "Kendall's Tau"
 msgstr "ケンドールのタウ"
@@ -705,6 +710,29 @@ msgstr "オッズ比"
 msgid "Ratio"
 msgstr "比"
 
+msgid "Brant Test for Proportional Odds Assumption"
+msgstr ""
+
+msgid "H0: The proportional odds (parallel lines) assumption holds."
+msgstr ""
+
+#, fuzzy
+msgid "The Brant test requires at least one predictor in the model."
+msgstr "モデルに共変量を組み込むことができませんでした"
+
+msgid "The Brant test does not support offset terms."
+msgstr ""
+
+msgid "The Brant test does not support weighted models."
+msgstr ""
+
+msgid ""
+"Negative Χ² statistics are computational artifacts. They indicate the "
+"estimated covariance matrix is not positive semi-definite or is ill-"
+"conditioned, often due to small samples or sparse data. Test results might "
+"be misleading."
+msgstr ""
+
 msgid "ROC curve of %s mostly lying under the diagonal. Switching scores."
 msgstr "%s のROC曲線がほぼ対角線の下にあります。スコアを反転します。"
 
@@ -965,8 +993,8 @@ msgid ""
 "log(<em>p</em>)) for <em>p</em> %3$s .37 (Sellke, Bayarri, & Berger, 2001)."
 msgstr ""
 "Vovk-Sellkeの最大の<em>p</em>-Ratio。<em>p</em>値に基づいて、\n"
-"       H%1$sがH%2$sよりも有利になる可能性のある最大オッズは、<em>p</em> "
-"%3$s .37に対して1/(-e <em>p</em> log(<em>p</em>))に等しい(Sellke, Bayarri, & "
+"       H%1$sがH%2$sよりも有利になる可能性のある最大オッズは、<em>p</em> %3$s "
+".37に対して1/(-e <em>p</em> log(<em>p</em>))に等しい(Sellke, Bayarri, & "
 "Berger, 2001)。"
 
 msgid ""
@@ -1055,6 +1083,44 @@ msgstr ""
 
 msgid "Descriptives Plots"
 msgstr "記述統計プロット"
+
+msgid "The group labels for covariates must be unique."
+msgstr ""
+
+#, fuzzy
+msgid "Plotting not possible: fewer than 2 complete observations."
+msgstr "プロットできません：観測数が3未満です"
+
+msgid "All"
+msgstr ""
+
+#, fuzzy
+msgid "Low"
+msgstr "下限"
+
+msgid "High"
+msgstr ""
+
+msgid "Medium"
+msgstr ""
+
+msgid "Med-Low"
+msgstr ""
+
+msgid "Med-High"
+msgstr ""
+
+msgid "Very Low"
+msgstr ""
+
+msgid "Very High"
+msgstr ""
+
+msgid "G%d"
+msgstr ""
+
+msgid "Q%d"
+msgstr ""
 
 msgid "All effects are specified as nuisance"
 msgstr "すべての効果は妨害要因として指定されています"
@@ -1447,10 +1513,6 @@ msgstr[0] "回帰プロット"
 #, fuzzy
 #~ msgid "requires vector of residuals"
 #~ msgstr "予測変数 - 残差プロット"
-
-#, fuzzy
-#~ msgid "there are aliased coefficients in the model"
-#~ msgstr "モデルに共変量を組み込むことができませんでした"
 
 #~ msgid "no terms in scope"
 #~ msgstr "範囲内の用語なし"
