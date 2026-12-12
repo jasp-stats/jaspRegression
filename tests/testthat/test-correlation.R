@@ -204,7 +204,7 @@ test_that("Pearson's partial correlation correct", {
   options$variables <- c("Exam", "Anxiety")
   options$partialOutVariables <- c("Revise")
 
-  results <- jaspTools::runAnalysis("Correlation", "Exam Anxiety.csv", options)
+  results <- jaspTools::runAnalysis("Correlation", exampleFile("Exam Anxiety.csv"), options)
   table <- results[["results"]][["mainTable"]][["data"]]
   jaspTools::expect_equal_tables(table,
                                  list(-0.246665820246124, 0.0124458135120866, "-", "Exam", "Anxiety"
