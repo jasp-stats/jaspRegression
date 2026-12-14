@@ -1,0 +1,66 @@
+{
+  "casesAcrossColumns": false,
+  "citation": [
+    "Ly, A., Marsman, M., Wagenmakers, E.-J. (2018). Analytic Posteriors for Pearson's Correlation Coefficient. Statistica Neerlandica, 72(1), 4-13.",
+    "Ly, A., Verhagen, A. J. & Wagenmakers, E.-J. (2016). Harold Jeffreys's Default Bayes Factor Hypothesis Tests: Explanation, Extension, and Application in Psychology. Journal of Mathematical Psychology, 72, 19-32."
+  ],
+  "data": [
+    {
+      "pearsonbf": 64323420095.66468,
+      "pearsonlowerCi": 0.5260244577777662,
+      "pearsonstat": 0.6570100637123542,
+      "pearsonupperCi": 0.7545306689951994,
+      "separator": "-",
+      "variable1": "contcor1",
+      "variable2": "contcor2"
+    }
+  ],
+  "footnotes": [],
+  "name": "corBayesTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "variable1",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "name": "separator",
+        "title": "",
+        "type": "separator"
+      },
+      {
+        "name": "variable2",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "pearsonstat",
+        "title": "Pearson's r",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "pearsonbf",
+        "title": "BF₁₀",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "pearsonlowerCi",
+        "title": "Lower 95% CI",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "pearsonupperCi",
+        "title": "Upper 95% CI",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Bayesian Pearson Correlations"
+}

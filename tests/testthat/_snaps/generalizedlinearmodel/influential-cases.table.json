@@ -1,0 +1,148 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "DFBETAS_(Intercept)": -0.6078988741345909,
+      "DFBETAS_Hours": 0.5625200305051631,
+      "caseN": 1,
+      "cooksDistance": 0.09100418754761685,
+      "covarianceRatio": 0.811136811632276,
+      "dependent": 0,
+      "dffits": -0.6085455308982423,
+      "leverage": 0.12201473189971546,
+      "predicted": 0.028639753702529733,
+      "residual": -1.0294841731599538,
+      "stdResidual": -1.6067030028229463
+    },
+    {
+      "DFBETAS_(Intercept)": -0.18257846111857431,
+      "DFBETAS_Hours": 0.04323717802055339,
+      "caseN": 7,
+      "cooksDistance": 0.0954834805489627,
+      "covarianceRatio": 1.1439682311732529,
+      "dependent": 0.214285714285714,
+      "dffits": -0.4214148144427925,
+      "leverage": 0.14120392531439904,
+      "predicted": 0.2837603320584261,
+      "residual": -0.34183467321847605,
+      "stdResidual": -1.1085802992734248
+    },
+    {
+      ".footnotes": {
+        "dffits": [
+          0
+        ]
+      },
+      "DFBETAS_(Intercept)": -0.2900057649380719,
+      "DFBETAS_Hours": 0.7500486499529988,
+      "caseN": 9,
+      "cooksDistance": 0.6321303802403987,
+      "covarianceRatio": 0.3537366210491839,
+      "dependent": 0.647058823529412,
+      "dffits": 1.439184159351644,
+      "leverage": 0.1902437574452768,
+      "predicted": 0.4684183310013462,
+      "residual": 0.7174242109577951,
+      "stdResidual": 2.327322727185695
+    },
+    {
+      "DFBETAS_(Intercept)": 0.48499781998508273,
+      "DFBETAS_Hours": -0.7076195850516259,
+      "caseN": 11,
+      "cooksDistance": 0.4472834337166609,
+      "covarianceRatio": 1.4455464627323464,
+      "dependent": 0.583333333333333,
+      "dffits": -0.8866670160951733,
+      "leverage": 0.36304481969477936,
+      "predicted": 0.662151029321139,
+      "residual": -0.3523254998487815,
+      "stdResidual": -1.2326217135089002
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": [
+        "dffits"
+      ],
+      "myOrder": 80,
+      "rows": [
+        "9"
+      ],
+      "symbol": "*",
+      "text": "Potentially influential case, according to the selected influence measure."
+    }
+  ],
+  "name": "diagnosticsContainer_influenceTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "caseN",
+        "title": "Case Number",
+        "type": "integer"
+      },
+      {
+        "format": "dp:3",
+        "name": "stdResidual",
+        "title": "Std. Residual",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "dependent",
+        "title": "DV",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "predicted",
+        "title": "Predicted Value",
+        "type": "number"
+      },
+      {
+        "format": "dp:3",
+        "name": "residual",
+        "title": "Residual",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "cooksDistance",
+        "title": "Cook's Distance",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "DFBETAS_(Intercept)",
+        "title": "DFBETAS:Intercept",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "DFBETAS_Hours",
+        "title": "DFBETAS:Hours",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "dffits",
+        "title": "DFFITS",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "covarianceRatio",
+        "title": "Covariance Ratio",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "leverage",
+        "title": "Leverage",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Influential Cases"
+}

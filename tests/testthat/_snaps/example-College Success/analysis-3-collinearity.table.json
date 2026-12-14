@@ -1,0 +1,117 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "(Intercept)": 0.0015984529290915405,
+      ".isNewGroup": true,
+      "condIndex": 1,
+      "dimension": 1,
+      "eigenvalue": 3.9453399845121027,
+      "hse": 0.0013668428571062454,
+      "hsm": 0.0015289006257229267,
+      "hss": 0.0014380902979492184,
+      "model": "M₁"
+    },
+    {
+      "(Intercept)": 0.6378071614148586,
+      ".isNewGroup": false,
+      "condIndex": 13.508898595825148,
+      "dimension": 2,
+      "eigenvalue": 0.021619445484106013,
+      "hse": 0.021667997775529656,
+      "hsm": 0.10183522867053485,
+      "hss": 0.35790498778229585,
+      "model": "M₁"
+    },
+    {
+      "(Intercept)": 0.044309501668236516,
+      ".isNewGroup": false,
+      "condIndex": 14.240379012658872,
+      "dimension": 3,
+      "eigenvalue": 0.019455452545571125,
+      "hse": 0.4110037496485317,
+      "hsm": 0.6336682825059297,
+      "hss": 0.09787101326036503,
+      "model": "M₁"
+    },
+    {
+      "(Intercept)": 0.3162848839878133,
+      ".isNewGroup": false,
+      "condIndex": 17.041605915651733,
+      "dimension": 4,
+      "eigenvalue": 0.013585117458226598,
+      "hse": 0.5659614097188325,
+      "hsm": 0.2629675881978127,
+      "hss": 0.5427859086593898,
+      "model": "M₁"
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "The intercept model is omitted, as no meaningful information can be shown."
+    }
+  ],
+  "name": "modelContainer_collinearityTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "model",
+        "title": "Model",
+        "type": "string"
+      },
+      {
+        "name": "dimension",
+        "title": "Dimension",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "eigenvalue",
+        "title": "Eigenvalue",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "condIndex",
+        "title": "Condition Index",
+        "type": "number"
+      },
+      {
+        "format": "number",
+        "name": "(Intercept)",
+        "overTitle": "Variance Proportions",
+        "title": "(Intercept)",
+        "type": "number"
+      },
+      {
+        "format": "number",
+        "name": "hsm",
+        "overTitle": "Variance Proportions",
+        "title": "hsm",
+        "type": "number"
+      },
+      {
+        "format": "number",
+        "name": "hss",
+        "overTitle": "Variance Proportions",
+        "title": "hss",
+        "type": "number"
+      },
+      {
+        "format": "number",
+        "name": "hse",
+        "overTitle": "Variance Proportions",
+        "title": "hse",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Collinearity Diagnostics"
+}

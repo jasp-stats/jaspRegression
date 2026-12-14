@@ -1,0 +1,80 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "pearson_estimate": 0.39672069692675677,
+      "pearson_lower.ci": 0.22009378529944792,
+      "pearson_p.value": 3.343451148053704e-05,
+      "pearson_upper.ci": 0.5481602286652338,
+      "separator": "-",
+      "variable1": "Revise",
+      "variable2": "Exam"
+    },
+    {
+      "pearson_estimate": -0.709249255109869,
+      "pearson_lower.ci": -0.7938168257567361,
+      "pearson_p.value": 5.108674850614698e-17,
+      "pearson_upper.ci": -0.597773293353828,
+      "separator": "-",
+      "variable1": "Revise",
+      "variable2": "Anxiety"
+    },
+    {
+      "pearson_estimate": -0.4409934116087887,
+      "pearson_lower.ci": -0.5846244152097844,
+      "pearson_p.value": 3.1278727730079227e-06,
+      "pearson_upper.ci": -0.27055909970250697,
+      "separator": "-",
+      "variable1": "Exam",
+      "variable2": "Anxiety"
+    }
+  ],
+  "footnotes": [],
+  "name": "mainTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "variable1",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "name": "separator",
+        "title": "",
+        "type": "separator"
+      },
+      {
+        "name": "variable2",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "pearson_estimate",
+        "title": "Pearson's r",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "pearson_p.value",
+        "title": "p",
+        "type": "pvalue"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "pearson_lower.ci",
+        "title": "Lower 95% CI",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "pearson_upper.ci",
+        "title": "Upper 95% CI",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Pearson's Correlations"
+}

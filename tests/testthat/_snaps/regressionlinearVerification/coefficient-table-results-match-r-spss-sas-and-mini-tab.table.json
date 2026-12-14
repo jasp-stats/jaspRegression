@@ -1,0 +1,85 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      ".isNewGroup": false,
+      "SE": 1.227708561371108,
+      "model": "M₀",
+      "name": "(Intercept)",
+      "p": 6.224657054692127e-34,
+      "standCoeff": null,
+      "t": 19.414350917733813,
+      "unstandCoeff": 23.835164835164832
+    },
+    {
+      ".isNewGroup": true,
+      "SE": 0.7300365143927396,
+      "model": "M₁",
+      "name": "(Intercept)",
+      "p": 2.549236694365547e-51,
+      "standCoeff": null,
+      "t": 32.6492776255054,
+      "unstandCoeff": 23.835164835164825
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 0.41965793749067065,
+      "model": "M₁",
+      "name": "MeanCenteredX",
+      "p": 5.118893960697272e-22,
+      "standCoeff": 0.8064365359633738,
+      "t": 12.865958662101274,
+      "unstandCoeff": 5.399301675977649
+    }
+  ],
+  "footnotes": [],
+  "name": "modelContainer_coeffTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "model",
+        "title": "Model",
+        "type": "string"
+      },
+      {
+        "name": "name",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "unstandCoeff",
+        "title": "Unstandardized",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "SE",
+        "title": "Standard Error",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "standCoeff",
+        "title": "Standardized",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "t",
+        "title": "t",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p",
+        "title": "p",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Coefficients"
+}

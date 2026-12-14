@@ -50,15 +50,8 @@ test_that("Logistic median-model summary runs after MCMC sampling", {
 })
 
 test_that("Model Comparison - delivered table results match", {
-  table <- results[["results"]][["bayesianLogisticReg"]][["collection"]][["bayesianLogisticReg_modelComparisonTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-                                 list(1, 24815169383.8636, "treat + quantity", 0.223989473430303, 0.999999999919404,
-                                      0.333333333333333, 1.61146603924989e-10, 4.02866509812463e-10,
-                                      "treat", 0.129912187559307, 8.05733019560006e-11, 0.166666666666667,
-                                      4.5173021156918e-14, 1.12932552883196e-13, "quantity", 0.0983391518892499,
-                                      2.25865105766386e-14, 0.166666666666667, 7.08231841392598e-24,
-                                      1.41646368267103e-23, "Null model", 0, 7.08231841335515e-24,
-                                      0.333333333333333))
+  table <- results[["results"]][["bayesianLogisticReg"]][["collection"]][["bayesianLogisticReg_modelComparisonTable"]]
+  jaspTools::expect_snapshot_table(table, "model-comparison-delivered")
 })
 
 test_that("Posterior Coefficients with 95% Credible Interval plot matches", {
@@ -68,13 +61,6 @@ test_that("Posterior Coefficients with 95% Credible Interval plot matches", {
 })
 
 test_that("Posterior Summaries of Coefficients table results match", {
-  table <- results[["results"]][["bayesianLogisticReg"]][["collection"]][["bayesianLogisticReg_postSumContainer"]][["collection"]][["bayesianLogisticReg_postSumContainer_postSumTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-                                 list(1, "Intercept", 2.52390178513271, 3.20607964259812, 0, 0, 1, 1,
-                                      0.34424219810404, 3.87295330988576, 44274213862885.1, "treat (1)",
-                                      -2.44114247242923, -1.92270259080336, 2.25375273998907e-14,
-                                      0.5, 0.999999999999977, 0.5, 0.261616354607274, -1.41589355089097,
-                                      12411058944.3811, "quantity", -0.893625282446246, -0.68243241619767,
-                                      8.05733257891461e-11, 0.5, 0.999999999919427, 0.5, 0.106572641921755,
-                                      -0.475977516565109))
+  table <- results[["results"]][["bayesianLogisticReg"]][["collection"]][["bayesianLogisticReg_postSumContainer"]][["collection"]][["bayesianLogisticReg_postSumContainer_postSumTable"]]
+  jaspTools::expect_snapshot_table(table, "posterior-summaries-of-coefficients")
 })

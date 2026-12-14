@@ -1,0 +1,56 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "pearson_estimate": -0.24666582024612416,
+      "pearson_p.value": 0.012445813512086554,
+      "separator": "-",
+      "variable1": "Exam",
+      "variable2": "Anxiety"
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Conditioned on variables: Revise."
+    }
+  ],
+  "name": "mainTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "variable1",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "name": "separator",
+        "title": "",
+        "type": "separator"
+      },
+      {
+        "name": "variable2",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "pearson_estimate",
+        "title": "Pearson's r",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "pearson_p.value",
+        "title": "p",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Pearson's Partial Correlations"
+}

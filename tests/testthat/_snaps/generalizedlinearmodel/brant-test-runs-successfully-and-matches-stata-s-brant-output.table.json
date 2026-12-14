@@ -1,0 +1,62 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "chiSq": 7.3464563981862465,
+      "df": 2,
+      "p": 0.025394359435350233,
+      "variable": "Omnibus"
+    },
+    {
+      "chiSq": 0.02413630875128467,
+      "df": 1,
+      "p": 0.8765385843185844,
+      "variable": "depth"
+    },
+    {
+      "chiSq": 7.211474581391991,
+      "df": 1,
+      "p": 0.007243895596451079,
+      "variable": "stations"
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "H0: The proportional odds (parallel lines) assumption holds."
+    }
+  ],
+  "name": "brantTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "variable",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "chiSq",
+        "title": "Χ²",
+        "type": "number"
+      },
+      {
+        "name": "df",
+        "title": "df",
+        "type": "integer"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p",
+        "title": "p",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Brant Test for Proportional Odds Assumption"
+}

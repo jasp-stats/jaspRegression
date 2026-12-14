@@ -1,0 +1,172 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "kendall_estimate": -0.02666666666666667,
+      "kendall_lower.ci": -0.1305185678355552,
+      "kendall_p.value": 0.6528814036211064,
+      "kendall_upper.ci": 1,
+      "pearson_estimate": -0.05920038595056425,
+      "pearson_lower.ci": -0.22249475793732035,
+      "pearson_p.value": 0.720751156188233,
+      "pearson_upper.ci": 1,
+      "separator": "-",
+      "spearman_estimate": -0.03417941794179418,
+      "spearman_lower.ci": -0.19853052610210606,
+      "spearman_p.value": 0.6324142890867521,
+      "spearman_upper.ci": 1,
+      "variable1": "contNormal",
+      "variable2": "contGamma"
+    },
+    {
+      "kendall_estimate": 0.08242424242424243,
+      "kendall_lower.ci": -0.03628310749787188,
+      "kendall_p.value": 0.11216938271508266,
+      "kendall_upper.ci": 1,
+      "pearson_estimate": 0.06280849037253423,
+      "pearson_lower.ci": -0.10374369323152054,
+      "pearson_p.value": 0.26736504956556617,
+      "pearson_upper.ci": 1,
+      "separator": "-",
+      "spearman_estimate": 0.11720372037203722,
+      "spearman_lower.ci": -0.04922491346416567,
+      "spearman_p.value": 0.12253607087988441,
+      "spearman_upper.ci": 1,
+      "variable1": "contNormal",
+      "variable2": "contExpon"
+    },
+    {
+      "kendall_estimate": 0.07474747474747474,
+      "kendall_lower.ci": -0.0315081778525471,
+      "kendall_p.value": 0.1352518761489731,
+      "kendall_upper.ci": 1,
+      "pearson_estimate": 0.062688895089753,
+      "pearson_lower.ci": -0.10386246752734653,
+      "pearson_p.value": 0.2677548907410342,
+      "pearson_upper.ci": 1,
+      "separator": "-",
+      "spearman_estimate": 0.12561656165616564,
+      "spearman_lower.ci": -0.0407034694516623,
+      "spearman_p.value": 0.10632176017535548,
+      "spearman_upper.ci": 1,
+      "variable1": "contGamma",
+      "variable2": "contExpon"
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "All tests one-tailed, for positive correlation."
+    }
+  ],
+  "name": "mainTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "variable1",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "name": "separator",
+        "title": "",
+        "type": "separator"
+      },
+      {
+        "name": "variable2",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "pearson_estimate",
+        "overTitle": "Pearson",
+        "title": "r",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "pearson_p.value",
+        "overTitle": "Pearson",
+        "title": "p",
+        "type": "pvalue"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "pearson_lower.ci",
+        "overTitle": "Pearson",
+        "title": "Lower 95% CI",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "pearson_upper.ci",
+        "overTitle": "Pearson",
+        "title": "Upper 95% CI",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "spearman_estimate",
+        "overTitle": "Spearman",
+        "title": "rho",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "spearman_p.value",
+        "overTitle": "Spearman",
+        "title": "p",
+        "type": "pvalue"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "spearman_lower.ci",
+        "overTitle": "Spearman",
+        "title": "Lower 95% CI",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "spearman_upper.ci",
+        "overTitle": "Spearman",
+        "title": "Upper 95% CI",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "kendall_estimate",
+        "overTitle": "Kendall",
+        "title": "tau B",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "kendall_p.value",
+        "overTitle": "Kendall",
+        "title": "p",
+        "type": "pvalue"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "kendall_lower.ci",
+        "overTitle": "Kendall",
+        "title": "Lower 95% CI",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "kendall_upper.ci",
+        "overTitle": "Kendall",
+        "title": "Upper 95% CI",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Correlation Table"
+}

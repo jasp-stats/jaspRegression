@@ -1,0 +1,119 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "BFincl": 1,
+      "coefficient": "Intercept",
+      "lowerCri": 2.5239017851327077,
+      "mean": 3.2060796425981137,
+      "pExcl": 0,
+      "pExclprior": 0,
+      "pIncl": 1,
+      "pInclprior": 1,
+      "sd": 0.34424219810404016,
+      "upperCri": 3.8729533098857507
+    },
+    {
+      "BFincl": 44274213862929.1,
+      "coefficient": "treat (1)",
+      "lowerCri": -2.441142472429221,
+      "mean": -1.922702590803346,
+      "pExcl": 2.2537527399890678e-14,
+      "pExclprior": 0.5,
+      "pIncl": 0.9999999999999775,
+      "pInclprior": 0.5,
+      "sd": 0.2616163546072736,
+      "upperCri": -1.415893550890958
+    },
+    {
+      "BFincl": 12411058944.374376,
+      "coefficient": "quantity",
+      "lowerCri": -0.8936252824462467,
+      "mean": -0.6824324161976699,
+      "pExcl": 8.057332578914611e-11,
+      "pExclprior": 0.5,
+      "pIncl": 0.9999999999194267,
+      "pInclprior": 0.5,
+      "sd": 0.10657264192175497,
+      "upperCri": -0.4759775165651093
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Inclusion/exclusion statistics for coefficients within factor(s) treat are the same as the coefficients are always included or excluded together."
+    }
+  ],
+  "name": "bayesianLogisticReg_postSumContainer_postSumTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "coefficient",
+        "title": "Coefficient",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "pInclprior",
+        "title": "P(incl)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "pExclprior",
+        "title": "P(excl)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "pIncl",
+        "title": "P(incl|data)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "pExcl",
+        "title": "P(excl|data)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "BFincl",
+        "title": "BF<sub>inclusion<\/sub>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "mean",
+        "title": "Mean",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "sd",
+        "title": "SD",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "lowerCri",
+        "overTitle": "95% Credible Interval",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "upperCri",
+        "overTitle": "95% Credible Interval",
+        "title": "Upper",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Posterior Summaries of Coefficients"
+}

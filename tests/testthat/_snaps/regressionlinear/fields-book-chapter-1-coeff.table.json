@@ -1,0 +1,85 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      ".isNewGroup": false,
+      "SE": 5.706277949784868,
+      "model": "M₀",
+      "name": "(Intercept)",
+      "p": 1.5990897219555563e-84,
+      "standCoeff": null,
+      "t": 33.8574464300821,
+      "unstandCoeff": 193.19999999999987
+    },
+    {
+      ".isNewGroup": true,
+      "SE": 7.5365746794719914,
+      "model": "M₁",
+      "name": "(Intercept)",
+      "p": 5.967817197974504e-43,
+      "standCoeff": null,
+      "t": 17.798528312529356,
+      "unstandCoeff": 134.1399378120741
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 0.009632366215230195,
+      "model": "M₁",
+      "name": "adverts",
+      "p": 2.9419798521657514e-19,
+      "standCoeff": 0.5784877419816892,
+      "t": 9.979322196231509,
+      "unstandCoeff": 0.09612448597387717
+    }
+  ],
+  "footnotes": [],
+  "name": "modelContainer_coeffTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "model",
+        "title": "Model",
+        "type": "string"
+      },
+      {
+        "name": "name",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "unstandCoeff",
+        "title": "Unstandardized",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "SE",
+        "title": "Standard Error",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "standCoeff",
+        "title": "Standardized",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "t",
+        "title": "t",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p",
+        "title": "p",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Coefficients"
+}

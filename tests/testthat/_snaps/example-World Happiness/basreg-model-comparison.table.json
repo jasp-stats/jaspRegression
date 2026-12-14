@@ -1,0 +1,150 @@
+{
+  "casesAcrossColumns": false,
+  "citation": [
+    "Clyde, M. A. (2018). BAS: Bayesian Adaptive Sampling for Bayesian Model Averaging. (Version 1.5.3)[Computer software].",
+    "Clyde, M. A., Ghosh, J., & Littman, M. L. (2011). Bayesian adaptive sampling for variable selection and model averaging. Journal of Computational and Graphical Statistics, 20, 80-101.",
+    "Consonni, G., Fouskakis, D., Liseo, B., & Ntzoufras, I. (2018). Prior Distributions for Objective Bayesian Analysis. Bayesian Analysis, 13, 627-679.",
+    "Liang, F., Paulo, R., Molina, G., Clyde, M. A., & Berger, J. O. (2008). Mixtures of g Priors for Bayesian Variable Selection. Journal of the American Statistical Association, 103, 410-423."
+  ],
+  "data": [
+    {
+      "BF": 1,
+      "BFM": 2.9765535446330116,
+      "Models": "GDP per Capita + Family + Life Expectancy + Freedom + Generosity + Government Corruption",
+      "R2": 0.8124246444270202,
+      "postProbModel": 0.33159202246531044,
+      "priorProbModel": 0.14285714285714285
+    },
+    {
+      "BF": 0.1780008479908896,
+      "BFM": 18.461477068193677,
+      "Models": "GDP per Capita + Family + Life Expectancy + Freedom + Government Corruption",
+      "R2": 0.8107308282667333,
+      "postProbModel": 0.3104779426690165,
+      "priorProbModel": 0.023809523809523808
+    },
+    {
+      "BF": 0.10621561553209721,
+      "BFM": 27.333874888573984,
+      "Models": "GDP per Capita + Family + Life Expectancy + Freedom",
+      "R2": 0.8056325565242113,
+      "postProbModel": 0.20812509272085772,
+      "priorProbModel": 0.009523809523809526
+    },
+    {
+      "BF": 0.38469663558745215,
+      "BFM": 6.878152836202129,
+      "Models": "GDP per Capita + Family + Life Expectancy + Freedom + Generosity",
+      "R2": 0.8087329264834031,
+      "postProbModel": 0.14365952796327072,
+      "priorProbModel": 0.023809523809523808
+    },
+    {
+      "BF": 8.854724790065529,
+      "BFM": 0.26028951460093497,
+      "Models": "Family + Life Expectancy + Freedom + Government Corruption",
+      "R2": 0.7936537848662433,
+      "postProbModel": 0.0024965355056345132,
+      "priorProbModel": 0.009523809523809526
+    },
+    {
+      "BF": 18.804915658773783,
+      "BFM": 0.12265932166970693,
+      "Models": "GDP per Capita + Family + Freedom",
+      "R2": 0.7842821719266131,
+      "postProbModel": 0.0008816631472383132,
+      "priorProbModel": 0.007142857142857146
+    },
+    {
+      "BF": 35.05482831506764,
+      "BFM": 0.0656254461357026,
+      "Models": "GDP per Capita + Family + Freedom + Generosity",
+      "R2": 0.7897776239114258,
+      "postProbModel": 0.0006306159777002475,
+      "priorProbModel": 0.009523809523809526
+    },
+    {
+      "BF": 26.483088478889098,
+      "BFM": 0.0870747466837208,
+      "Models": "Family + Life Expectancy + Freedom",
+      "R2": 0.7832888361073052,
+      "postProbModel": 0.0006260448488280324,
+      "priorProbModel": 0.007142857142857146
+    },
+    {
+      "BF": 96.27585394320697,
+      "BFM": 0.023548794005561525,
+      "Models": "Family + Life Expectancy + Freedom + Generosity + Government Corruption",
+      "R2": 0.7937787111953439,
+      "postProbModel": 0.000574031128408923,
+      "priorProbModel": 0.023809523809523808
+    },
+    {
+      "BF": 62.365485573928055,
+      "BFM": 0.03687701955060156,
+      "Models": "GDP per Capita + Family + Freedom + Government Corruption",
+      "R2": 0.7881329704913003,
+      "postProbModel": 0.0003544610392685244,
+      "priorProbModel": 0.009523809523809526
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "B denotes the best model."
+    },
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Table displays only a subset of models; to see all models, select \"No\" under \"Limit No. Models Shown\"."
+    }
+  ],
+  "name": "basreg_modelComparisonTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "Models",
+        "title": "Models",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "priorProbModel",
+        "title": "P(M)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "postProbModel",
+        "title": "P(M|data)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "BFM",
+        "title": "BF<sub>M<\/sub>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "BF",
+        "title": "\\(\\mathrm{BF}_{\\mathrm{B}1}\\)",
+        "type": "number"
+      },
+      {
+        "format": "dp:3",
+        "name": "R2",
+        "title": "R²",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Model Comparison - Happiness Score"
+}

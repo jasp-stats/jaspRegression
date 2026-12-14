@@ -1,0 +1,182 @@
+{
+  "casesAcrossColumns": false,
+  "citation": [
+    "Efron, B., & Tibshirani, R. J. (1994). An introduction to the bootstrap. CRC press.",
+    "Hall, P. (1992). The bootstrap and Edgeworth expansion. Springer Science & Business Media."
+  ],
+  "data": [
+    {
+      ".isNewGroup": false,
+      "SE": 0.11073235853296033,
+      "bias": 0.001917884219347299,
+      "lower": -0.43442722668221007,
+      "model": "M₀",
+      "name": "(Intercept)",
+      "pvalue": 0.0800000001,
+      "unstandCoeff": -0.19741802883748077,
+      "upper": 0.02881300655719805
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 0.11452902405485035,
+      "bias": 0.0041848284167956,
+      "lower": -0.020717190917826513,
+      "model": "M₀",
+      "name": "contcor1",
+      "pvalue": 0.17000000010000002,
+      "unstandCoeff": 0.17224664764036246,
+      "upper": 0.4133178087866609
+    },
+    {
+      ".isNewGroup": true,
+      "SE": 0.172119984194013,
+      "bias": 0.001788314367236421,
+      "lower": -0.7035597925294308,
+      "model": "M₁",
+      "name": "(Intercept)",
+      "pvalue": 0.0400000001,
+      "unstandCoeff": -0.3444104025664181,
+      "upper": -0.042157187688988594
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 0.11138039284528416,
+      "bias": 0.003928353317212974,
+      "lower": -0.026426529720633474,
+      "model": "M₁",
+      "name": "contcor1",
+      "pvalue": 0.09000000009999999,
+      "unstandCoeff": 0.18473836176911895,
+      "upper": 0.4084871417520632
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 0.24697478407495538,
+      "bias": -0.001514653985103193,
+      "lower": -0.5908873849959908,
+      "model": "M₁",
+      "name": "facFive (2)",
+      "pvalue": 0.8700000001,
+      "unstandCoeff": -0.00501676070321152,
+      "upper": 0.491304466532988
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 0.32777313979978995,
+      "bias": -0.0011724588945215553,
+      "lower": 0.028177722562542088,
+      "model": "M₁",
+      "name": "facFive (3)",
+      "pvalue": 0.0400000001,
+      "unstandCoeff": 0.4946509649437031,
+      "upper": 1.3157980678301258
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 0.2854828391699819,
+      "bias": 0.002394077468413698,
+      "lower": -0.6222370275394603,
+      "model": "M₁",
+      "name": "facFive (4)",
+      "pvalue": 0.8500000001,
+      "unstandCoeff": -0.06285042504791583,
+      "upper": 0.5250087709699636
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 0.3234564546211687,
+      "bias": 0.009986990719761224,
+      "lower": -1.0127473007490517,
+      "model": "M₁",
+      "name": "facFive (5)",
+      "pvalue": 0.5700000001000001,
+      "unstandCoeff": 0.3235089104030829,
+      "upper": 0.8038746823296562
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Bootstrapping based on 100 replicates."
+    },
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Coefficient estimate is based on the median of the bootstrap distribution."
+    },
+    {
+      "cols": [
+        "pvalue"
+      ],
+      "myOrder": 23,
+      "rows": null,
+      "symbol": "*",
+      "text": "Bias corrected accelerated."
+    }
+  ],
+  "name": "modelContainer_bootstrapCoeffTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "model",
+        "title": "Model",
+        "type": "string"
+      },
+      {
+        "name": "name",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "unstandCoeff",
+        "title": "Unstandardized",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "bias",
+        "title": "Bias",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "SE",
+        "title": "Standard Error",
+        "type": "number"
+      },
+      {
+        ".footnotes": [
+          2
+        ],
+        "format": "dp:3;p:.001",
+        "name": "pvalue",
+        "title": "p",
+        "type": "pvalue"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "lower",
+        "overTitle": "95% CI*",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "upper",
+        "overTitle": "95% CI*",
+        "title": "Upper",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Bootstrap Coefficients"
+}

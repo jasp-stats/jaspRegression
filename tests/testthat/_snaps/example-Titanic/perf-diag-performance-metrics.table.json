@@ -1,0 +1,33 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "met": "Sensitivity",
+      "val": 0.5047923322683706
+    },
+    {
+      "met": "Specificity",
+      "val": 0.7900677200902935
+    }
+  ],
+  "footnotes": [],
+  "name": "perfDiag_performanceMetrics",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "met",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "val",
+        "title": "Value",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Performance metrics"
+}

@@ -25,33 +25,17 @@ test_that("Main tables results match", {
 
 
     results <- jaspTools::runAnalysis("RegressionLinearBayesian", "test.csv", options)
-    table <- results[["results"]][["basreg"]][["collection"]][["basreg_modelComparisonTable"]][["data"]]
-    jaspTools::expect_equal_tables(
-        table,
-        list("Null model", 1, 1.41415898152264, 0.585777072821738, 0, 0.5,
-             "contGamma", 0.707134072665074, 0.707134072665075, 0.414222927178262,
-             1.55940279678024e-06, 0.5),
-        label = "regressionTable"
-    )
+    snapshotTableNode <- results[["results"]][["basreg"]][["collection"]][["basreg_modelComparisonTable"]]
+    table <- snapshotTableNode[["data"]]
+    jaspTools::expect_snapshot_table(snapshotTableNode, "regression-table")
 
-    table <- results[["results"]][["basreg"]][["collection"]][["basreg_postSumContainer"]][["collection"]][["basreg_postSumContainer_postSumTable"]][["data"]]
-    jaspTools::expect_equal_tables(
-        table,
-        list(1, "Intercept", -0.477863289393241, -0.255843391953333, 0, 0,
-             1, 1, 0.0990958319270768, -0.088008039721404, 0.707134072665075,
-             "contGamma", -0.062603708459968, -0.000157637515978536, 0.585777072821738,
-             0.5, 0.414222927178262, 0.5, 0.028020423972741, 0.0693220652388757
-        ),
-        label = "posteriorSummaryTable"
-    )
+    snapshotTableNode <- results[["results"]][["basreg"]][["collection"]][["basreg_postSumContainer"]][["collection"]][["basreg_postSumContainer_postSumTable"]]
+    table <- snapshotTableNode[["data"]]
+    jaspTools::expect_snapshot_table(snapshotTableNode, "posterior-summary-table")
 
-    table <- results[["results"]][["descriptivesTable"]][["data"]]
-    jaspTools::expect_equal_tables(
-        table,
-        list("contNormal", 100, -0.18874858754, 1.05841360919316, "contGamma",
-             100, 2.03296079621, 1.53241112621044),
-        label = "descriptivesTable"
-    )
+    snapshotTableNode <- results[["results"]][["descriptivesTable"]]
+    table <- snapshotTableNode[["data"]]
+    jaspTools::expect_snapshot_table(snapshotTableNode, "descriptives-table")
 
     plot <- results[["state"]][["figures"]][[1]][["obj"]]
     jaspTools::expect_equal_plots(plot, "posteriorCoefficientsWithCRI", "RegressionLinearBayesian")
@@ -83,33 +67,13 @@ set.seed(1)
 results <- jaspTools::runAnalysis("RegressionLinearBayesian", testthat::test_path("Album Sales.csv"), options)
 
 test_that("Model Comparison - sales table results match", {
-  table <- results[["results"]][["basreg"]][["collection"]][["basreg_modelComparisonTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-                      list(1, 5.270228526968, "adverts + airplay + adverts<unicode><unicode><unicode>airplay",
-                           0.632270344815323, 0.7249054837023, 0.333333333333333,
-                           1.13847052311215, 3.03592136194222, "adverts + airplay",
-                           0.629285746598296, 0.275094508412474, 0.111111111111111, 8.35835904551863e-23,
-                           4.29802141261388e-22, "airplay", 0.358703726117256, 5.37252676576735e-23,
-                           0.111111111111111, 2.33573121426008e-24, 1.20107579948757e-23,
-                           "adverts", 0.334648067623073, 1.50134474935946e-24, 0.111111111111111,
-                           1.76804178544216e-40, 6.81869617963531e-40, "Null model", 0,
-                           3.40934808981766e-40, 0.333333333333333),
-                      label = "regressionTable")
+  table <- results[["results"]][["basreg"]][["collection"]][["basreg_modelComparisonTable"]]
+  jaspTools::expect_snapshot_table(table, "regression-table-2")
 })
 
 test_that("Posterior Summaries of Coefficients table (all models) results match", {
-  table <- results[["results"]][["basreg"]][["collection"]][["basreg_postSumContainer"]][["collection"]][["basreg_postSumContainer_postSumTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-                                 list(1, "Intercept", 185.584190973766, 193.2, 0, 0, 1, 1, 3.4881473625465,
-                                      199.210562797446, 125307915.6303, "adverts", 0.0270883689845171,
-                                      0.0533840599976063, 0, 0.444444444444444, 1, 0.555555555555556,
-                                      0.0153320338949993, 0.085090567547742, 532995013.836511,
-                                      "airplay", 1.3615828086271, 1.95222334627145, 0, 0.444444444444444,
-                                      1, 0.555555555555556, 0.306097117095416, 2.54152744076409, 5.270228526968,
-                                      "adverts<unicode><unicode><unicode><unicode><unicode><unicode><unicode><unicode><unicode>airplay",
-                                      -0.00139087184559238, -0.000322869356058448, 0.2750945162977,
-                                      0.666666666666667, 0.7249054837023, 0.333333333333333, 0.000481709014770306,
-                                      0.000426382703700553))
+  table <- results[["results"]][["basreg"]][["collection"]][["basreg_postSumContainer"]][["collection"]][["basreg_postSumContainer_postSumTable"]]
+  jaspTools::expect_snapshot_table(table, "posterior-summaries-of-coefficients-table-all-models")
 })
 
 options$effectsType <- "matchedModels"
@@ -117,19 +81,8 @@ set.seed(1)
 results <- jaspTools::runAnalysis("RegressionLinearBayesian", testthat::test_path("Album Sales.csv"), options)
 
 test_that("Posterior Summaries of Coefficients table (matched models) results match", {
-  table <- results[["results"]][["basreg"]][["collection"]][["basreg_postSumContainer"]][["collection"]][["basreg_postSumContainer_postSumTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-                                 list(1, "Intercept", 185.584190973766, 193.2, 0, 0, 1, 1, 3.4881473625465,
-                                      199.210562797446, 86178799.6466646, "adverts", 0.0270883689845171,
-                                      0.0533840599976063, 5.37252676576734e-23, 0.444444444444444,
-                                      0.275094509913426, 0.222222222222222, 0.0153320338949993, 0.085090567547742,
-                                      366560012.351291, "airplay", 1.3615828086271, 1.95222334627145,
-                                      1.50134474935946e-24, 0.444444444444444, 0.275094514796748,
-                                      0.222222222222222, 0.306097117095416, 2.54152744076409, 0.878371446338705,
-                                      "adverts<unicode><unicode><unicode><unicode><unicode><unicode><unicode><unicode><unicode>airplay",
-                                      -0.00139087184559238, -0.000322869356058448, 0.275094508412474,
-                                      0.111111111111111, 0.7249054837023, 0.333333333333333, 0.000481709014770306,
-                                      0.000426382703700553))
+  table <- results[["results"]][["basreg"]][["collection"]][["basreg_postSumContainer"]][["collection"]][["basreg_postSumContainer_postSumTable"]]
+  jaspTools::expect_snapshot_table(table, "posterior-summaries-of-coefficients-table-matched-models")
 })
 
 test_that("Coefficient plots match", {

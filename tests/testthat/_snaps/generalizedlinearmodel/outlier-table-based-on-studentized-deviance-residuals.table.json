@@ -1,0 +1,37 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "caseN": 9,
+      "residScore": 2.3258830408168394
+    },
+    {
+      "caseN": 1,
+      "residScore": -1.5576632650139428
+    },
+    {
+      "caseN": 11,
+      "residScore": -1.2399842172797304
+    }
+  ],
+  "footnotes": [],
+  "name": "diagnosticsContainer_outlierTables_studentizedResidualOutlierTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "caseN",
+        "title": "Case Number",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "residScore",
+        "title": "Residual",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Table: Top n outliers based on studentized deviance residuals"
+}

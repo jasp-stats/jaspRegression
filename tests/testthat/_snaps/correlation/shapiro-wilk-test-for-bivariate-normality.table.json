@@ -1,0 +1,83 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "W": 0.9201336227187386,
+      "p": 9.262660880280106e-09,
+      "separator": "-",
+      "var1": "contNormal",
+      "var2": "contGamma"
+    },
+    {
+      "W": 0.9750957668628359,
+      "p": 0.019763322575601486,
+      "separator": "-",
+      "var1": "contNormal",
+      "var2": "contcor1"
+    },
+    {
+      "W": 0.9742122311643304,
+      "p": 0.10846209082696111,
+      "separator": "-",
+      "var1": "contNormal",
+      "var2": "debMiss30"
+    },
+    {
+      "W": 0.930015026431291,
+      "p": 8.897512365239275e-08,
+      "separator": "-",
+      "var1": "contGamma",
+      "var2": "contcor1"
+    },
+    {
+      "W": 0.9336487255757455,
+      "p": 2.3770441781264038e-05,
+      "separator": "-",
+      "var1": "contGamma",
+      "var2": "debMiss30"
+    },
+    {
+      "W": 0.9816694611474103,
+      "p": 0.41618249752254005,
+      "separator": "-",
+      "var1": "contcor1",
+      "var2": "debMiss30"
+    }
+  ],
+  "footnotes": [],
+  "name": "assumptionsContainer_pairwiseShapiro",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "var1",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "name": "separator",
+        "title": "",
+        "type": "separator"
+      },
+      {
+        "name": "var2",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "W",
+        "title": "Shapiro-Wilk",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p",
+        "title": "p",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Shapiro-Wilk Test for Bivariate Normality"
+}

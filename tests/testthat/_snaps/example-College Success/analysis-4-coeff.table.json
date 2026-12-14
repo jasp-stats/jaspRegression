@@ -1,0 +1,155 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      ".isNewGroup": false,
+      "SE": 0.2942432383696758,
+      "model": "M₀",
+      "name": "(Intercept)",
+      "p": 0.04621816750046128,
+      "standCoeff": null,
+      "t": 2.0047244607523496,
+      "unstandCoeff": 0.5898766173706734
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 0.03549213895551538,
+      "model": "M₀",
+      "name": "hsm",
+      "p": 3.678355847719439e-06,
+      "standCoeff": 0.3544241008971582,
+      "t": 4.749407813314163,
+      "unstandCoeff": 0.16856664206655675
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 0.03755888045280739,
+      "model": "M₀",
+      "name": "hss",
+      "p": 0.3619024285522964,
+      "standCoeff": 0.07483355200442617,
+      "t": 0.9136472509458692,
+      "unstandCoeff": 0.03431556787431202
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 0.03869585443030897,
+      "model": "M₀",
+      "name": "hse",
+      "p": 0.24505989036968548,
+      "standCoeff": 0.08725723933649492,
+      "t": 1.165546677124179,
+      "unstandCoeff": 0.04510182454972756
+    },
+    {
+      ".isNewGroup": true,
+      "SE": 0.3999964311264652,
+      "model": "M₁",
+      "name": "(Intercept)",
+      "p": 0.41493207133861065,
+      "standCoeff": null,
+      "t": 0.8168041352938675,
+      "unstandCoeff": 0.3267187390468855
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 0.03926097364791225,
+      "model": "M₁",
+      "name": "hsm",
+      "p": 0.00025562792414472724,
+      "standCoeff": 0.30689419775600957,
+      "t": 3.717714207977343,
+      "unstandCoeff": 0.14596107954986742
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 0.03779841234205514,
+      "model": "M₁",
+      "name": "hss",
+      "p": 0.3432067948443336,
+      "standCoeff": 0.07830039803349033,
+      "t": 0.9499160855261732,
+      "unstandCoeff": 0.03590531989106921
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 0.03956869073743391,
+      "model": "M₁",
+      "name": "hse",
+      "p": 0.16371923233056154,
+      "standCoeff": 0.10697301150704057,
+      "t": 1.3973821278803766,
+      "unstandCoeff": 0.05529258126011594
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 0.0006856572687127415,
+      "model": "M₁",
+      "name": "satm",
+      "p": 0.17017578081165696,
+      "standCoeff": 0.10460391229639636,
+      "t": 1.3761868977174987,
+      "unstandCoeff": 0.0009435925495272411
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 0.0005918926940848617,
+      "model": "M₁",
+      "name": "satv",
+      "p": 0.4915183006794901,
+      "standCoeff": -0.04846212030989674,
+      "t": -0.6890598887956905,
+      "unstandCoeff": -0.00040784951396509645
+    }
+  ],
+  "footnotes": [],
+  "name": "modelContainer_coeffTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "model",
+        "title": "Model",
+        "type": "string"
+      },
+      {
+        "name": "name",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "unstandCoeff",
+        "title": "Unstandardized",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "SE",
+        "title": "Standard Error",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "standCoeff",
+        "title": "Standardized",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "t",
+        "title": "t",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p",
+        "title": "p",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Coefficients"
+}

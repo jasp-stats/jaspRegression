@@ -38,7 +38,6 @@ Remotes:
   jasp-stats/jaspBase,
   jasp-stats/jaspDescriptives,
   jasp-stats/jaspGraphs,
-  jasp-stats/jaspTTests,
-  vandenman/jaspTools
+  jasp-stats/jaspTTests
 LinkingTo:
   Rcpp

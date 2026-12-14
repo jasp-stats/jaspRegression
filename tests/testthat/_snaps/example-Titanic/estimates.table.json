@@ -1,0 +1,137 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      ".isNewGroup": true,
+      "est": -0.34736657950498134,
+      "model": "M₀",
+      "or": 0.7065462753950347,
+      "param": "(Intercept)",
+      "pval": 2.5465518333612714e-06,
+      "se": 0.07383917999705926,
+      "walddf": 1,
+      "waldsta": 22.131066044438597,
+      "zval": -4.704366699614157
+    },
+    {
+      ".isNewGroup": true,
+      "est": 2.033705502444377,
+      "model": "M₁",
+      "or": 7.642352712572492,
+      "param": "(Intercept)",
+      "pval": 3.4251239494315e-11,
+      "se": 0.3068804695231765,
+      "walddf": 1,
+      "waldsta": 43.91750176526881,
+      "zval": 6.627028124677663
+    },
+    {
+      ".isNewGroup": false,
+      "est": -0.038504094420468524,
+      "model": "M₁",
+      "or": 0.9622277649666957,
+      "param": "Age",
+      "pval": 4.045231408401729e-09,
+      "se": 0.006545718113767038,
+      "walddf": 1,
+      "waldsta": 34.6018428729526,
+      "zval": -5.882333114755769
+    },
+    {
+      ".isNewGroup": false,
+      "est": -1.1458201840275664,
+      "model": "M₁",
+      "or": 0.3179630226215084,
+      "param": "PClass (2nd)",
+      "pval": 1.970124573378129e-07,
+      "se": 0.22025961909491684,
+      "walddf": 1,
+      "waldsta": 27.06220432807536,
+      "zval": -5.202134593421757
+    },
+    {
+      ".isNewGroup": false,
+      "est": -2.2315042311302564,
+      "model": "M₁",
+      "or": 0.1073668041157186,
+      "param": "PClass (3rd)",
+      "pval": 1.9404161118381833e-22,
+      "se": 0.22899289337407872,
+      "walddf": 1,
+      "waldsta": 94.96234273720853,
+      "zval": -9.7448623765145
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Survived level '1' coded as class 1."
+    }
+  ],
+  "name": "estimatesTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "model",
+        "title": "Model",
+        "type": "string"
+      },
+      {
+        "name": "param",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "dp:3",
+        "name": "est",
+        "title": "Estimate",
+        "type": "number"
+      },
+      {
+        "format": "dp:3",
+        "name": "se",
+        "title": "Standard Error",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "or",
+        "title": "Odds Ratio",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "zval",
+        "title": "z",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "waldsta",
+        "overTitle": "Wald Test",
+        "title": "Wald Statistic",
+        "type": "number"
+      },
+      {
+        "name": "walddf",
+        "overTitle": "Wald Test",
+        "title": "df",
+        "type": "integer"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "pval",
+        "overTitle": "Wald Test",
+        "title": "p",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Coefficients"
+}

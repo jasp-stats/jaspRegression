@@ -1,0 +1,103 @@
+{
+  "casesAcrossColumns": false,
+  "citation": [
+    "Clyde, M. A. (2018). BAS: Bayesian Adaptive Sampling for Bayesian Model Averaging. (Version 1.5.3)[Computer software].",
+    "Clyde, M. A., Ghosh, J., & Littman, M. L. (2011). Bayesian adaptive sampling for variable selection and model averaging. Journal of Computational and Graphical Statistics, 20, 80-101.",
+    "Consonni, G., Fouskakis, D., Liseo, B., & Ntzoufras, I. (2018). Prior Distributions for Objective Bayesian Analysis. Bayesian Analysis, 13, 627-679.",
+    "Liang, F., Paulo, R., Molina, G., Clyde, M. A., & Berger, J. O. (2008). Mixtures of g Priors for Bayesian Variable Selection. Journal of the American Statistical Association, 103, 410-423."
+  ],
+  "data": [
+    {
+      "BF": 1,
+      "BFM": 5.270228526967739,
+      "Models": "adverts + airplay + adverts ✻ airplay",
+      "R2": 0.6322703448153231,
+      "postProbModel": 0.7249054837022904,
+      "priorProbModel": 0.3333333333333333
+    },
+    {
+      "BF": 1.138470523112205,
+      "BFM": 3.0359213619423686,
+      "Models": "adverts + airplay",
+      "R2": 0.6292857465982971,
+      "postProbModel": 0.2750945084124842,
+      "priorProbModel": 0.1111111111111111
+    },
+    {
+      "BF": 2.6421127240238035e-08,
+      "BFM": 5.1074187051523546e-08,
+      "Models": "airplay",
+      "R2": 0.35870372611725587,
+      "postProbModel": 6.384273340681497e-09,
+      "priorProbModel": 0.1111111111111111
+    },
+    {
+      "BF": 6.211645853930144e-09,
+      "BFM": 1.2007616397570997e-08,
+      "Models": "adverts",
+      "R2": 0.3346480676230731,
+      "postProbModel": 1.5009520474435176e-09,
+      "priorProbModel": 0.1111111111111111
+    },
+    {
+      "BF": 1.0742036782036444e-16,
+      "BFM": 1.5573922738859833e-16,
+      "Models": "Null model",
+      "R2": 0,
+      "postProbModel": 7.786961369429914e-17,
+      "priorProbModel": 0.3333333333333333
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "B denotes the best model."
+    }
+  ],
+  "name": "basreg_modelComparisonTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "Models",
+        "title": "Models",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "priorProbModel",
+        "title": "P(M)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "postProbModel",
+        "title": "P(M|data)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "BFM",
+        "title": "BF<sub>M<\/sub>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "BF",
+        "title": "\\(\\mathrm{BF}_{1\\mathrm{B}}\\)",
+        "type": "number"
+      },
+      {
+        "format": "dp:3",
+        "name": "R2",
+        "title": "R²",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Model Comparison - sales"
+}

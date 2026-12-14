@@ -1,0 +1,35 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      ".isNewGroup": true,
+      "N": 178,
+      "__treat": "0"
+    },
+    {
+      ".isNewGroup": false,
+      "N": 222,
+      "__treat": "1"
+    }
+  ],
+  "footnotes": [],
+  "name": "factorDescriptives",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "__treat",
+        "title": "treat",
+        "type": "string"
+      },
+      {
+        "name": "N",
+        "title": "N",
+        "type": "integer"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Factor Descriptives"
+}

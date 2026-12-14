@@ -19,10 +19,9 @@ test_that("CorrelationBayesian (analysis 1) results match", {
           variablePairs = list(c("Height Ratio", "Popular Vote")),
           variables = ~ `Height Ratio` + `Popular Vote`))
 
-  table <- results[["results"]][["corBayesTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-    list(6.33194472055065, 0.393092363401853, "-", "Height Ratio", "Popular Vote"
-    ))
+  snapshotTableNode <- results[["results"]][["corBayesTable"]]
+  table <- snapshotTableNode[["data"]]
+  jaspTools::expect_snapshot_table(snapshotTableNode, "analysis-1-cor-bayes")
 
   plotName <- results[["results"]][["pairsPlotCollection"]][["collection"]][["pairsPlotCollection_Height Ratio-Popular Vote"]][["collection"]][["pairsPlotCollection_Height Ratio-Popular Vote_priorPosteriorPlot"]][["data"]]
   testPlot <- results[["state"]][["figures"]][[plotName]][["obj"]]
@@ -52,10 +51,9 @@ test_that("CorrelationBayesian (analysis 2) results match", {
           variablePairs = list(c("Height Ratio", "Popular Vote")),
           variables = ~ `Height Ratio` + `Popular Vote`))
 
-  table <- results[["results"]][["corBayesTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-    list(1.35371131181883, 0.393092363401853, "-", "Height Ratio", "Popular Vote"
-    ))
+  snapshotTableNode <- results[["results"]][["corBayesTable"]]
+  table <- snapshotTableNode[["data"]]
+  jaspTools::expect_snapshot_table(snapshotTableNode, "analysis-2-cor-bayes")
 
   plotName <- results[["results"]][["pairsPlotCollection"]][["collection"]][["pairsPlotCollection_Height Ratio-Popular Vote"]][["collection"]][["pairsPlotCollection_Height Ratio-Popular Vote_priorPosteriorPlot"]][["data"]]
   testPlot <- results[["state"]][["figures"]][[plotName]][["obj"]]

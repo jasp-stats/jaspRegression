@@ -1,0 +1,110 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "Fc": 99.58687149619877,
+      "R": 0.5784877419816892,
+      "R2": 0.33464806762307336,
+      "R2c": 0.33464806762307336,
+      "RMSE": 65.99143529781243,
+      "adjR2": 0.3312877043282405,
+      "df1": 1,
+      "df2": 198,
+      "model": "M₀",
+      "p": 2.941979852165898e-19
+    },
+    {
+      "Fc": 96.44737903317899,
+      "R": 0.8152715418647437,
+      "R2": 0.6646676869745165,
+      "R2c": 0.33001961935144314,
+      "RMSE": 47.087336447547095,
+      "adjR2": 0.6595350495302489,
+      "df1": 2,
+      "df2": 196,
+      "model": "M₁",
+      "p": 6.879394910378783e-30
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "M₀ includes adverts"
+    },
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "M₁ includes adverts, airplay, attract"
+    }
+  ],
+  "name": "modelContainer_summaryTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "model",
+        "title": "Model",
+        "type": "string"
+      },
+      {
+        "format": "dp:3",
+        "name": "R",
+        "title": "R",
+        "type": "number"
+      },
+      {
+        "format": "dp:3",
+        "name": "R2",
+        "title": "R²",
+        "type": "number"
+      },
+      {
+        "format": "dp:3",
+        "name": "adjR2",
+        "title": "Adjusted R²",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "RMSE",
+        "title": "RMSE",
+        "type": "number"
+      },
+      {
+        "format": "dp:3",
+        "name": "R2c",
+        "title": "R² Change",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Fc",
+        "title": "F Change",
+        "type": "number"
+      },
+      {
+        "name": "df1",
+        "title": "df1",
+        "type": "integer"
+      },
+      {
+        "name": "df2",
+        "title": "df2",
+        "type": "integer"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p",
+        "title": "p",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Model Summary - sales"
+}

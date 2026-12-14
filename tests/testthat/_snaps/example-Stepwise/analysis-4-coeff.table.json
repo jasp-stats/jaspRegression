@@ -1,0 +1,378 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      ".isNewGroup": false,
+      "SE": 133.4215045169481,
+      "model": "M₀",
+      "name": "(Intercept)",
+      "p": 0.9643858207051899,
+      "standCoeff": null,
+      "t": -0.04847302374272696,
+      "unstandCoeff": -6.4673437562403775
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 1.4296312555578239,
+      "model": "M₀",
+      "name": "x2",
+      "p": 0.5371046503730118,
+      "standCoeff": 0.9884488489912607,
+      "t": 0.6948967260439548,
+      "unstandCoeff": 0.9934460789372404
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 2.4630998628375775,
+      "model": "M₀",
+      "name": "x1",
+      "p": 0.6024941950570153,
+      "standCoeff": 0.5770113340051232,
+      "t": 0.5801864615870579,
+      "unstandCoeff": 1.4290571939553016
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 4.337738096500062,
+      "model": "M₀",
+      "name": "gender (W)",
+      "p": 0.4955467304375938,
+      "standCoeff": null,
+      "t": -0.773575776157235,
+      "unstandCoeff": -3.3555691147668427
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 4.4843544994543185,
+      "model": "M₀",
+      "name": "x3",
+      "p": 0.9279302362355798,
+      "standCoeff": 0.1922765657134814,
+      "t": 0.09825022023902295,
+      "unstandCoeff": 0.4405888172012403
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 1.26012845498366,
+      "model": "M₀",
+      "name": "x4",
+      "p": 0.6388650268753236,
+      "standCoeff": 0.7188283162617649,
+      "t": 0.5202155667080198,
+      "unstandCoeff": 0.6555384383342262
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 0.06325861404734887,
+      "model": "M₀",
+      "name": "x2  ✻  x3",
+      "p": 0.785040661685266,
+      "standCoeff": 0.41741791878985074,
+      "t": 0.29815716506856826,
+      "unstandCoeff": 0.018861009030524248
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 0.0691775857485193,
+      "model": "M₀",
+      "name": "x3  ✻  x4",
+      "p": 0.9973173773399637,
+      "standCoeff": 0.005070130533239344,
+      "t": 0.0036493152563447256,
+      "unstandCoeff": 0.00025245081906916697
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 0.035813758970419225,
+      "model": "M₀",
+      "name": "x2  ✻  x1",
+      "p": 0.5151413360432149,
+      "standCoeff": 0.5496929219177894,
+      "t": 0.7358376323205923,
+      "unstandCoeff": 0.026353111605293657
+    },
+    {
+      ".isNewGroup": true,
+      "SE": 44.400118948822836,
+      "model": "M₁",
+      "name": "(Intercept)",
+      "p": 0.6259907580733506,
+      "standCoeff": null,
+      "t": 0.5188695415170166,
+      "unstandCoeff": 23.037869362276705
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 0.3221428520959294,
+      "model": "M₁",
+      "name": "x2",
+      "p": 0.09647515333891969,
+      "standCoeff": 0.6548901891270777,
+      "t": 2.043196259670577,
+      "unstandCoeff": 0.6582010704820148
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 0.5969128635293892,
+      "model": "M₁",
+      "name": "x1",
+      "p": 0.17522073840756114,
+      "standCoeff": 0.38050945169081013,
+      "t": 1.5787733160673503,
+      "unstandCoeff": 0.9423901009575515
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 2.7564147608548524,
+      "model": "M₁",
+      "name": "gender (W)",
+      "p": 0.36759628964332425,
+      "standCoeff": null,
+      "t": -0.9900828544606488,
+      "unstandCoeff": -2.729078994504639
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 0.556882161932983,
+      "model": "M₁",
+      "name": "x4",
+      "p": 0.510172805010105,
+      "standCoeff": 0.4327688898701417,
+      "t": 0.7087053515777377,
+      "unstandCoeff": 0.3946653683600854
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 0.01784806787208891,
+      "model": "M₁",
+      "name": "x2  ✻  x3",
+      "p": 0.2800878530639535,
+      "standCoeff": 0.47825380591022354,
+      "t": 1.2107683522937989,
+      "unstandCoeff": 0.02160987572911698
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 0.021739455251179037,
+      "model": "M₁",
+      "name": "x2  ✻  x1",
+      "p": 0.22159984345466743,
+      "standCoeff": 0.6329192003265421,
+      "t": 1.3957619982287337,
+      "unstandCoeff": 0.03034310550178979
+    },
+    {
+      ".isNewGroup": true,
+      "SE": 3.7799892038694582,
+      "model": "M₂",
+      "name": "(Intercept)",
+      "p": 7.063604217208897e-06,
+      "standCoeff": null,
+      "t": 14.386251542181382,
+      "unstandCoeff": 54.37987551359597
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 0.14731653793760563,
+      "model": "M₂",
+      "name": "x2",
+      "p": 0.020947260553829096,
+      "standCoeff": 0.4553084546824261,
+      "t": 3.106306538183975,
+      "unstandCoeff": 0.45761032497821197
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 0.5655007906373563,
+      "model": "M₂",
+      "name": "x1",
+      "p": 0.1261391538222487,
+      "standCoeff": 0.4054318416800595,
+      "t": 1.77561949392804,
+      "unstandCoeff": 1.004114227687409
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 2.4260258648230972,
+      "model": "M₂",
+      "name": "gender (W)",
+      "p": 0.4501361468003118,
+      "standCoeff": null,
+      "t": -0.8076133285403863,
+      "unstandCoeff": -1.9592908238148508
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 0.007655496636378987,
+      "model": "M₂",
+      "name": "x2  ✻  x3",
+      "p": 0.2270751315823568,
+      "standCoeff": 0.2279659787356113,
+      "t": 1.3455210703925673,
+      "unstandCoeff": 0.010300632028567354
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 0.013521483034568977,
+      "model": "M₂",
+      "name": "x2  ✻  x1",
+      "p": 0.21748044272912523,
+      "standCoeff": 0.38856392386217975,
+      "t": 1.377684920973941,
+      "unstandCoeff": 0.018628343285930646
+    },
+    {
+      ".isNewGroup": true,
+      "SE": 4.622441855714767,
+      "model": "M₃",
+      "name": "(Intercept)",
+      "p": 3.3018228737537045e-06,
+      "standCoeff": null,
+      "t": 13.225938883308915,
+      "unstandCoeff": 61.13613347533256
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 0.7553076655989015,
+      "model": "M₃",
+      "name": "x1",
+      "p": 0.7845740040217652,
+      "standCoeff": 0.08663385875811568,
+      "t": 0.28407239513071053,
+      "unstandCoeff": 0.2145620576272657
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 2.9460011622833884,
+      "model": "M₃",
+      "name": "gender (W)",
+      "p": 0.06785617585388995,
+      "standCoeff": null,
+      "t": -2.1575178538153486,
+      "unstandCoeff": -6.356050104987178
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 0.006649338042680556,
+      "model": "M₃",
+      "name": "x2  ✻  x3",
+      "p": 0.0029355228739533336,
+      "standCoeff": 0.6563478514612631,
+      "t": 4.4601502603289305,
+      "unstandCoeff": 0.02965704680207674
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 0.012434437102763594,
+      "model": "M₃",
+      "name": "x1  ✻  x2",
+      "p": 0.004233551060008733,
+      "standCoeff": 1.0793681352716997,
+      "t": 4.16155098154542,
+      "unstandCoeff": 0.05174654392997063
+    },
+    {
+      ".isNewGroup": true,
+      "SE": 2.9424158737380286,
+      "model": "M₄",
+      "name": "(Intercept)",
+      "p": 2.667569427244477e-08,
+      "standCoeff": null,
+      "t": 21.106135244732524,
+      "unstandCoeff": 62.10302737736265
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 2.677511260378498,
+      "model": "M₄",
+      "name": "gender (W)",
+      "p": 0.05101507623425157,
+      "standCoeff": null,
+      "t": -2.2931289642371055,
+      "unstandCoeff": -6.139878623244932
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 0.004648249175322193,
+      "model": "M₄",
+      "name": "x2  ✻  x3",
+      "p": 0.0002868346983256994,
+      "standCoeff": 0.6283713808349299,
+      "t": 6.108306637953171,
+      "unstandCoeff": 0.028392931292480904
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 0.0037749000323475217,
+      "model": "M₄",
+      "name": "x2  ✻  x1",
+      "p": 4.7667082175363105e-07,
+      "standCoeff": 1.1491055899358886,
+      "t": 14.593727702716716,
+      "unstandCoeff": 0.055089863177056254
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": [
+        "standCoeff"
+      ],
+      "myOrder": 30,
+      "rows": null,
+      "symbol": 0,
+      "text": "Standardized coefficients can only be computed for continuous predictors."
+    }
+  ],
+  "name": "modelContainer_coeffTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "model",
+        "title": "Model",
+        "type": "string"
+      },
+      {
+        "name": "name",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "unstandCoeff",
+        "title": "Unstandardized",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "SE",
+        "title": "Standard Error",
+        "type": "number"
+      },
+      {
+        ".footnotes": [
+          0
+        ],
+        "format": "sf:4;dp:3",
+        "name": "standCoeff",
+        "title": "Standardized",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "t",
+        "title": "t",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p",
+        "title": "p",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Coefficients"
+}

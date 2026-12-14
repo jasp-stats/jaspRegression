@@ -1,0 +1,99 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "BFincl": 1,
+      "coefficient": "Intercept",
+      "lowerCri": -0.4778632893932408,
+      "mean": -0.2558433919533333,
+      "pExcl": 0,
+      "pExclprior": 0,
+      "pIncl": 1,
+      "pInclprior": 1,
+      "sd": 0.0990958319270768,
+      "upperCri": -0.08800803972140392
+    },
+    {
+      "BFincl": 0.7071340726650744,
+      "coefficient": "contGamma",
+      "lowerCri": -0.06260370845996802,
+      "mean": -0.00015763751597854076,
+      "pExcl": 0.5857770728217383,
+      "pExclprior": 0.5,
+      "pIncl": 0.4142229271782617,
+      "pInclprior": 0.5,
+      "sd": 0.02802042397274104,
+      "upperCri": 0.06932206523887573
+    }
+  ],
+  "footnotes": [],
+  "name": "basreg_postSumContainer_postSumTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "coefficient",
+        "title": "Coefficient",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "pInclprior",
+        "title": "P(incl)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "pExclprior",
+        "title": "P(excl)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "pIncl",
+        "title": "P(incl|data)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "pExcl",
+        "title": "P(excl|data)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "BFincl",
+        "title": "BF<sub>inclusion<\/sub>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "mean",
+        "title": "Mean",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "sd",
+        "title": "SD",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "lowerCri",
+        "overTitle": "95% Credible Interval",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "upperCri",
+        "overTitle": "95% Credible Interval",
+        "title": "Upper",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Posterior Summaries of Coefficients"
+}

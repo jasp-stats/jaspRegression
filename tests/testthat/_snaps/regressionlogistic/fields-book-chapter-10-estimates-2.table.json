@@ -1,0 +1,161 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      ".isNewGroup": true,
+      "cilo": 1.3612473104687686,
+      "ciup": 2.0406121330158196,
+      "est": 0.5108256237659805,
+      "model": "M₀",
+      "or": 1.6666666666666496,
+      "param": "(Intercept)",
+      "pval": 7.573530271629741e-07,
+      "se": 0.10327955303266512,
+      "walddf": 1,
+      "waldsta": 24.463390535549866,
+      "zval": 4.946047971416155
+    },
+    {
+      ".isNewGroup": true,
+      "cilo": 2.9534129321168905,
+      "ciup": 13.150604747806419,
+      "est": 1.8297145868812035,
+      "model": "M₁",
+      "or": 6.232107679375353,
+      "param": "(Intercept)",
+      "pval": 1.5680939577811034e-06,
+      "se": 0.38100351077967365,
+      "walddf": 1,
+      "waldsta": 23.062625441410347,
+      "zval": 4.802356238494845
+    },
+    {
+      ".isNewGroup": false,
+      "cilo": 0.44055807838874406,
+      "ciup": 3.382709385753078,
+      "est": 0.19948199301208056,
+      "model": "M₁",
+      "or": 1.2207702268383451,
+      "param": "treat (1)",
+      "pval": 0.7012645216856795,
+      "se": 0.5200069985141457,
+      "walddf": 1,
+      "waldsta": 0.14715974272685328,
+      "zval": 0.38361405439172
+    },
+    {
+      ".isNewGroup": false,
+      "cilo": 0.6636332013828724,
+      "ciup": 1.2814788587281318,
+      "est": -0.08100546014743416,
+      "model": "M₁",
+      "or": 0.9221886561448367,
+      "param": "quantity",
+      "pval": 0.6294172899826291,
+      "se": 0.16787054871554824,
+      "walddf": 1,
+      "waldsta": 0.232851782418942,
+      "zval": -0.48254718154698806
+    },
+    {
+      ".isNewGroup": false,
+      "cilo": 0.22755778991234987,
+      "ciup": 0.5627412141390294,
+      "est": -1.027643231471569,
+      "model": "M₁",
+      "or": 0.3578493355898121,
+      "param": "treat (1) * quantity",
+      "pval": 8.622965583114257e-06,
+      "se": 0.23097762170924555,
+      "walddf": 1,
+      "waldsta": 19.79451757364797,
+      "zval": -4.449103007758759
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "delivered level '1' coded as class 1."
+    }
+  ],
+  "name": "estimatesTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "model",
+        "title": "Model",
+        "type": "string"
+      },
+      {
+        "name": "param",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "dp:3",
+        "name": "est",
+        "title": "Estimate",
+        "type": "number"
+      },
+      {
+        "format": "dp:3",
+        "name": "se",
+        "title": "Standard Error",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "or",
+        "title": "Odds Ratio",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "zval",
+        "title": "z",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "waldsta",
+        "overTitle": "Wald Test",
+        "title": "Wald Statistic",
+        "type": "number"
+      },
+      {
+        "name": "walddf",
+        "overTitle": "Wald Test",
+        "title": "df",
+        "type": "integer"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "pval",
+        "overTitle": "Wald Test",
+        "title": "p",
+        "type": "pvalue"
+      },
+      {
+        "format": "dp:3",
+        "name": "cilo",
+        "overTitle": "95% Confidence interval <br> (odds ratio scale)",
+        "title": "Lower bound",
+        "type": "number"
+      },
+      {
+        "format": "dp:3",
+        "name": "ciup",
+        "overTitle": "95% Confidence interval <br> (odds ratio scale)",
+        "title": "Upper bound",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Coefficients"
+}

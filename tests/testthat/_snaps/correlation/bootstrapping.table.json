@@ -1,0 +1,186 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "kendall_estimate": 0.1110654156027272,
+      "kendall_lower.ci": 0.022161903358160824,
+      "kendall_p.value": 0.10517542119581388,
+      "kendall_upper.ci": 0.204876946362671,
+      "pearson_estimate": 0.1796664774743288,
+      "pearson_lower.ci": 0.04628883146116285,
+      "pearson_p.value": 0.07669021751595534,
+      "pearson_upper.ci": 0.3498951692174535,
+      "separator": "-",
+      "spearman_estimate": 0.1958129077550627,
+      "spearman_lower.ci": 0.030882673790146125,
+      "spearman_p.value": 0.05331907782755574,
+      "spearman_upper.ci": 0.3275604636662118,
+      "variable1": "contNormal",
+      "variable2": "contcor1"
+    },
+    {
+      "kendall_estimate": -0.14051692420908424,
+      "kendall_lower.ci": -0.28269982703832613,
+      "kendall_p.value": 0.09018837314464044,
+      "kendall_upper.ci": 0.007444485423259241,
+      "pearson_estimate": -0.1524608129163816,
+      "pearson_lower.ci": -0.346661867909192,
+      "pearson_p.value": 0.21453694661111616,
+      "pearson_upper.ci": 0.05334082137868981,
+      "separator": "-",
+      "spearman_estimate": -0.20377724150766724,
+      "spearman_lower.ci": -0.3815129659815021,
+      "spearman_p.value": 0.09555909138468287,
+      "spearman_upper.ci": 0.014373621329498666,
+      "variable1": "contNormal",
+      "variable2": "debMiss30"
+    },
+    {
+      "kendall_estimate": -0.043939736473132686,
+      "kendall_lower.ci": -0.15286142474708803,
+      "kendall_p.value": 0.5962217997627195,
+      "kendall_upper.ci": 0.04753312018036208,
+      "pearson_estimate": -0.10318976102814248,
+      "pearson_lower.ci": -0.2613575191435938,
+      "pearson_p.value": 0.402374946397542,
+      "pearson_upper.ci": 0.052886106369190826,
+      "separator": "-",
+      "spearman_estimate": -0.08904399518812277,
+      "spearman_lower.ci": -0.28476607033276097,
+      "spearman_p.value": 0.47023393091090604,
+      "spearman_upper.ci": 0.09435411679118746,
+      "variable1": "contcor1",
+      "variable2": "debMiss30"
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Conditioned on variables: contcor2, contGamma."
+    },
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Confidence intervals based on 100 bootstrap replicates."
+    },
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Standard error of effect size (Fisher's z) is currently unavailable for non-parametric partial correlations."
+    }
+  ],
+  "name": "mainTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "variable1",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "name": "separator",
+        "title": "",
+        "type": "separator"
+      },
+      {
+        "name": "variable2",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "pearson_estimate",
+        "overTitle": "Pearson",
+        "title": "r",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "pearson_p.value",
+        "overTitle": "Pearson",
+        "title": "p",
+        "type": "pvalue"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "pearson_lower.ci",
+        "overTitle": "Pearson",
+        "title": "Lower 90% CI",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "pearson_upper.ci",
+        "overTitle": "Pearson",
+        "title": "Upper 90% CI",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "spearman_estimate",
+        "overTitle": "Spearman",
+        "title": "rho",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "spearman_p.value",
+        "overTitle": "Spearman",
+        "title": "p",
+        "type": "pvalue"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "spearman_lower.ci",
+        "overTitle": "Spearman",
+        "title": "Lower 90% CI",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "spearman_upper.ci",
+        "overTitle": "Spearman",
+        "title": "Upper 90% CI",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "kendall_estimate",
+        "overTitle": "Kendall",
+        "title": "tau B",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "kendall_p.value",
+        "overTitle": "Kendall",
+        "title": "p",
+        "type": "pvalue"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "kendall_lower.ci",
+        "overTitle": "Kendall",
+        "title": "Lower 90% CI",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "kendall_upper.ci",
+        "overTitle": "Kendall",
+        "title": "Upper 90% CI",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Partial Correlation Table"
+}

@@ -1,0 +1,95 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "R": 0,
+      "R2": 0,
+      "R2c": 0,
+      "RMSE": 57.31456289196364,
+      "adjR2": 0,
+      "df1": 0,
+      "df2": 53,
+      "model": "M₀",
+      "p": ""
+    },
+    {
+      "R": 0.8991237323039347,
+      "R2": 0.8084234859921577,
+      "R2c": 0.8084234859921577,
+      "RMSE": 28.18054626565417,
+      "adjR2": 0.7582486847043896,
+      "df1": 11,
+      "df2": 42,
+      "model": "M₁",
+      "p": 1.008567734985531e-11
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "M₁ includes Speed, Pressure, Nozzle, Speed:Pressure, Speed:Nozzle, Pressure:Nozzle, Speed², Pressure²"
+    }
+  ],
+  "name": "modelContainer_summaryTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "model",
+        "title": "Model",
+        "type": "string"
+      },
+      {
+        "format": "dp:3",
+        "name": "R",
+        "title": "R",
+        "type": "number"
+      },
+      {
+        "format": "dp:3",
+        "name": "R2",
+        "title": "R²",
+        "type": "number"
+      },
+      {
+        "format": "dp:3",
+        "name": "adjR2",
+        "title": "Adjusted R²",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "RMSE",
+        "title": "RMSE",
+        "type": "number"
+      },
+      {
+        "format": "dp:3",
+        "name": "R2c",
+        "title": "R² Change",
+        "type": "number"
+      },
+      {
+        "name": "df1",
+        "title": "df1",
+        "type": "integer"
+      },
+      {
+        "name": "df2",
+        "title": "df2",
+        "type": "integer"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p",
+        "title": "p",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Model Summary - Syruploss"
+}

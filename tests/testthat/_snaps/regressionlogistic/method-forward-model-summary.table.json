@@ -1,0 +1,97 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "aic": 138.0584000384307,
+      "bic": 140.6635702244188,
+      "cas": null,
+      "chi": null,
+      "ddf": null,
+      "dev": 136.0584000384307,
+      "dof": 99,
+      "fad": 0,
+      "mod": "M₀",
+      "nag": null,
+      "pvl": null,
+      "tju": 0
+    }
+  ],
+  "footnotes": [],
+  "name": "modelSummary",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "mod",
+        "title": "Model",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "dev",
+        "title": "Deviance",
+        "type": "number"
+      },
+      {
+        "name": "dof",
+        "title": "Residual df",
+        "type": "integer"
+      },
+      {
+        "format": "dp:3",
+        "name": "aic",
+        "title": "AIC",
+        "type": "number"
+      },
+      {
+        "format": "dp:3",
+        "name": "bic",
+        "title": "BIC",
+        "type": "number"
+      },
+      {
+        "format": "dp:3",
+        "name": "chi",
+        "title": "ΔΧ²",
+        "type": "number"
+      },
+      {
+        "name": "ddf",
+        "title": "df",
+        "type": "integer"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "pvl",
+        "title": "p",
+        "type": "pvalue"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "fad",
+        "title": "McFadden R²",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "nag",
+        "title": "Nagelkerke R²",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "tju",
+        "title": "Tjur R²",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "cas",
+        "title": "Cox & Snell R²",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Model Summary - contBinom"
+}
