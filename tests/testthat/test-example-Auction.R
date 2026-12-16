@@ -6,7 +6,7 @@ context("Example: Auction")
 test_that("RegressionLinearBayesian (analysis 2) results match", {
 
   # Run the R syntax of analysis 2 of the JASP example file on the data of the file
-  jaspFile <- exampleJaspFile("Auction.jasp")
+  jaspFile <- jaspTools::examplePath("Auction.jasp", source = "library")
   set.seed(1)
   results <- jaspTools::runAnalysisSyntax(jaspFile = jaspFile, jaspRegression::RegressionLinearBayesian(
           data = NULL,

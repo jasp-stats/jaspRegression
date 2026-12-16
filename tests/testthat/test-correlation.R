@@ -109,7 +109,7 @@ test_that("Pearson's partial correlation correct", {
   options$variables <- c("Exam", "Anxiety")
   options$partialOutVariables <- c("Revise")
 
-  results <- jaspTools::runAnalysis("Correlation", exampleFile("Exam Anxiety.csv"), options)
+  results <- jaspTools::runAnalysis("Correlation", jaspTools::examplePath("Exam Anxiety.csv", source = "library"), options)
   table <- results[["results"]][["mainTable"]]
   jaspTools::expect_snapshot_table(table, "pearson-s-partial-correlation-correct")
 })

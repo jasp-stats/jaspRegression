@@ -6,7 +6,7 @@ context("Example: Stepwise")
 test_that("RegressionLinear (analysis 1) results match", {
 
   # Run the R syntax of analysis 1 of the JASP example file on the data of the file
-  jaspFile <- exampleJaspFile("Stepwise.jasp")
+  jaspFile <- jaspTools::examplePath("Stepwise.jasp", source = "library")
   set.seed(1)
   results <- jaspTools::runAnalysisSyntax(jaspFile = jaspFile, jaspRegression::RegressionLinear(
           data = NULL,
@@ -34,7 +34,7 @@ test_that("RegressionLinear (analysis 1) results match", {
 test_that("RegressionLinear (analysis 2) results match", {
 
   # Run the R syntax of analysis 2 of the JASP example file on the data of the file
-  jaspFile <- exampleJaspFile("Stepwise.jasp")
+  jaspFile <- jaspTools::examplePath("Stepwise.jasp", source = "library")
   set.seed(1)
   results <- jaspTools::runAnalysisSyntax(jaspFile = jaspFile, jaspRegression::RegressionLinear(
           data = NULL,
@@ -62,7 +62,7 @@ test_that("RegressionLinear (analysis 2) results match", {
 test_that("RegressionLinear (analysis 3) results match", {
 
   # Run the R syntax of analysis 3 of the JASP example file on the data of the file
-  jaspFile <- exampleJaspFile("Stepwise.jasp")
+  jaspFile <- jaspTools::examplePath("Stepwise.jasp", source = "library")
   set.seed(1)
   results <- jaspTools::runAnalysisSyntax(jaspFile = jaspFile, jaspRegression::RegressionLinear(
           data = NULL,
@@ -90,7 +90,7 @@ test_that("RegressionLinear (analysis 3) results match", {
 test_that("RegressionLinear (analysis 4) results match", {
 
   # Run the R syntax of analysis 4 of the JASP example file on the data of the file
-  jaspFile <- exampleJaspFile("Stepwise.jasp")
+  jaspFile <- jaspTools::examplePath("Stepwise.jasp", source = "library")
   set.seed(1)
   results <- jaspTools::runAnalysisSyntax(jaspFile = jaspFile, jaspRegression::RegressionLinear(
           data = NULL,
