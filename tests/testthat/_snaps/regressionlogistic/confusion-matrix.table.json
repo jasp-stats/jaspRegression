@@ -1,0 +1,63 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "obs": "f",
+      "perCorrect": 68,
+      "pred0": 34,
+      "pred1": 16
+    },
+    {
+      "obs": "m",
+      "perCorrect": 57.99999999999999,
+      "pred0": 21,
+      "pred1": 29
+    },
+    {
+      "obs": "Overall % Correct",
+      "perCorrect": 63,
+      "pred0": "",
+      "pred1": ""
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "The cut-off value is set to 0.5"
+    }
+  ],
+  "name": "perfDiag_confusionMatrix",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "obs",
+        "title": "Observed",
+        "type": "string"
+      },
+      {
+        "name": "pred0",
+        "overTitle": "Predicted",
+        "title": "f",
+        "type": "integer"
+      },
+      {
+        "name": "pred1",
+        "overTitle": "Predicted",
+        "title": "m",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "perCorrect",
+        "title": "% Correct",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Confusion matrix"
+}

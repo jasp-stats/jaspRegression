@@ -1,0 +1,111 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "BFincl": 1,
+      "coefficient": "Intercept",
+      "lowerCri": 1279.1554223879446,
+      "mean": 1327.1562499999998,
+      "pExcl": 0,
+      "pExclprior": 0,
+      "pIncl": 1,
+      "pInclprior": 1,
+      "sd": 23.53543081408329,
+      "upperCri": 1375.157077612055
+    },
+    {
+      "BFincl": 254881834333.03723,
+      "coefficient": "Age",
+      "lowerCri": 10.733004072546064,
+      "mean": 12.560696961109029,
+      "pExcl": 3.923306124420378e-12,
+      "pExclprior": 0.5,
+      "pIncl": 0.9999999999960767,
+      "pInclprior": 0.5,
+      "sd": 0.8961416223032477,
+      "upperCri": 14.388389849671993
+    },
+    {
+      "BFincl": 186572054.28336683,
+      "coefficient": "Bidders",
+      "lowerCri": 66.99986956497126,
+      "mean": 84.6326198879855,
+      "pExcl": 5.359859445164261e-09,
+      "pExclprior": 0.5,
+      "pIncl": 0.9999999946401406,
+      "pInclprior": 0.5,
+      "sd": 8.645567085703373,
+      "upperCri": 102.26537021099973
+    }
+  ],
+  "footnotes": [],
+  "name": "basreg_postSumContainer_postSumTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "coefficient",
+        "title": "Coefficient",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "pInclprior",
+        "title": "P(incl)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "pExclprior",
+        "title": "P(excl)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "pIncl",
+        "title": "P(incl|data)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "pExcl",
+        "title": "P(excl|data)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "BFincl",
+        "title": "BF<sub>inclusion<\/sub>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "mean",
+        "title": "Mean",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "sd",
+        "title": "SD",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "lowerCri",
+        "overTitle": "95% Credible Interval",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "upperCri",
+        "overTitle": "95% Credible Interval",
+        "title": "Upper",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Posterior Summaries of Coefficients"
+}

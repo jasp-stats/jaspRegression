@@ -1,0 +1,115 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      ".isNewGroup": false,
+      "SE": 7.5365746794719914,
+      "model": "M₀",
+      "name": "(Intercept)",
+      "p": 5.967817197974504e-43,
+      "standCoeff": null,
+      "t": 17.798528312529356,
+      "unstandCoeff": 134.1399378120741
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 0.009632366215230195,
+      "model": "M₀",
+      "name": "adverts",
+      "p": 2.9419798521657514e-19,
+      "standCoeff": 0.5784877419816892,
+      "t": 9.979322196231509,
+      "unstandCoeff": 0.09612448597387717
+    },
+    {
+      ".isNewGroup": true,
+      "SE": 17.350000564935055,
+      "model": "M₁",
+      "name": "(Intercept)",
+      "p": 0.126669773576492,
+      "standCoeff": null,
+      "t": -1.533888040065216,
+      "unstandCoeff": -26.612958361678622
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 0.006923016871999331,
+      "model": "M₁",
+      "name": "adverts",
+      "p": 5.054936801236436e-26,
+      "standCoeff": 0.5108462254340734,
+      "t": 12.261247765667111,
+      "unstandCoeff": 0.0848848251534775
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 0.27777083168251504,
+      "model": "M₁",
+      "name": "airplay",
+      "p": 1.3263071705485657e-25,
+      "standCoeff": 0.511988143597586,
+      "t": 12.12303376172769,
+      "unstandCoeff": 3.3674251705103093
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 2.4378492648760104,
+      "model": "M₁",
+      "name": "attract",
+      "p": 9.492120952931723e-06,
+      "standCoeff": 0.19168342730502916,
+      "t": 4.547588468360746,
+      "unstandCoeff": 11.086335204551867
+    }
+  ],
+  "footnotes": [],
+  "name": "modelContainer_coeffTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "model",
+        "title": "Model",
+        "type": "string"
+      },
+      {
+        "name": "name",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "unstandCoeff",
+        "title": "Unstandardized",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "SE",
+        "title": "Standard Error",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "standCoeff",
+        "title": "Standardized",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "t",
+        "title": "t",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p",
+        "title": "p",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Coefficients"
+}

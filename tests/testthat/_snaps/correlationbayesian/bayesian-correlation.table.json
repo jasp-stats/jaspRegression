@@ -1,0 +1,184 @@
+{
+  "casesAcrossColumns": false,
+  "citation": [
+    "Ly, A., Marsman, M., Wagenmakers, E.-J. (2018). Analytic Posteriors for Pearson's Correlation Coefficient. Statistica Neerlandica, 72(1), 4-13.",
+    "Ly, A., Verhagen, A. J. & Wagenmakers, E.-J. (2016). Harold Jeffreys's Default Bayes Factor Hypothesis Tests: Explanation, Extension, and Application in Psychology. Journal of Mathematical Psychology, 72, 19-32.",
+    "van Doorn, J.B., Ly, A., Marsman, M. & Wagenmakers, E.-J. (2018). Bayesian Inference for Kendall's Rank Correlation Coefficient. The American Statistician, 72(4), 303-308.",
+    "van Doorn, J.B., Ly, A., Marsman, M., & Wagenmakers, E.-J. (2019). Bayesian Estimation of Kendall's tau Using a Latent Normal Approach. Statistics and Probability Letters, 145, 268-272."
+  ],
+  "data": [
+    {
+      ".isNewGroup": true,
+      "contcor1": "—",
+      "contcor2": null,
+      "itemColumn": "Pearson's r",
+      "variable": "1. contcor1"
+    },
+    {
+      ".isNewGroup": false,
+      "contcor1": "—",
+      "contcor2": null,
+      "itemColumn": "BF₁₀",
+      "variable": ""
+    },
+    {
+      ".isNewGroup": false,
+      "contcor1": "—",
+      "contcor2": null,
+      "itemColumn": "Upper 95% CI",
+      "variable": ""
+    },
+    {
+      ".isNewGroup": false,
+      "contcor1": "—",
+      "contcor2": null,
+      "itemColumn": "Lower 95% CI",
+      "variable": ""
+    },
+    {
+      ".isNewGroup": false,
+      "contcor1": "—",
+      "contcor2": null,
+      "itemColumn": "Kendall's tau",
+      "variable": ""
+    },
+    {
+      ".isNewGroup": false,
+      "contcor1": "—",
+      "contcor2": null,
+      "itemColumn": "BF₁₀",
+      "variable": ""
+    },
+    {
+      ".isNewGroup": false,
+      "contcor1": "—",
+      "contcor2": null,
+      "itemColumn": "Upper 95% CI",
+      "variable": ""
+    },
+    {
+      ".isNewGroup": false,
+      "contcor1": "—",
+      "contcor2": null,
+      "itemColumn": "Lower 95% CI",
+      "variable": ""
+    },
+    {
+      ".footnotes": {
+        "contcor1": [
+          1
+        ]
+      },
+      ".isNewGroup": true,
+      "contcor1": 0.6570100637123542,
+      "contcor2": "—",
+      "itemColumn": "Pearson's r",
+      "variable": "2. contcor2"
+    },
+    {
+      ".isNewGroup": false,
+      "contcor1": 71191291327.71347,
+      "contcor2": "—",
+      "itemColumn": "BF₁₀",
+      "variable": ""
+    },
+    {
+      ".isNewGroup": false,
+      "contcor1": 0.7534873015160977,
+      "contcor2": "—",
+      "itemColumn": "Upper 95% CI",
+      "variable": ""
+    },
+    {
+      ".isNewGroup": false,
+      "contcor1": 0.5245670688174322,
+      "contcor2": "—",
+      "itemColumn": "Lower 95% CI",
+      "variable": ""
+    },
+    {
+      ".footnotes": {
+        "contcor1": [
+          1
+        ]
+      },
+      ".isNewGroup": false,
+      "contcor1": 0.503030303030303,
+      "contcor2": "—",
+      "itemColumn": "Kendall's tau",
+      "variable": ""
+    },
+    {
+      ".isNewGroup": false,
+      "contcor1": 78878934747.80647,
+      "contcor2": "—",
+      "itemColumn": "BF₁₀",
+      "variable": ""
+    },
+    {
+      ".isNewGroup": false,
+      "contcor1": 0.6218109054527263,
+      "contcor2": "—",
+      "itemColumn": "Upper 95% CI",
+      "variable": ""
+    },
+    {
+      ".isNewGroup": false,
+      "contcor1": 0.3616808404202101,
+      "contcor2": "—",
+      "itemColumn": "Lower 95% CI",
+      "variable": ""
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "*",
+      "text": " BF₁₀  > 10, ** BF₁₀  > 30, *** BF₁₀  > 100"
+    },
+    {
+      "cols": [
+        "contcor1"
+      ],
+      "myOrder": 92,
+      "rows": [
+        "contcor2pearsonstat"
+      ],
+      "symbol": "***",
+      "text": ""
+    }
+  ],
+  "name": "corBayesTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "variable",
+        "title": "Variable",
+        "type": "string"
+      },
+      {
+        "name": "itemColumn",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "contcor1",
+        "title": "contcor1",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "contcor2",
+        "title": "contcor2",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Bayesian Correlation Table"
+}

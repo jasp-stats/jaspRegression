@@ -1,0 +1,79 @@
+{
+  "casesAcrossColumns": false,
+  "citation": [
+    "Clyde, M. A. (2018). BAS: Bayesian Adaptive Sampling for Bayesian Model Averaging. (Version 1.5.3)[Computer software].",
+    "Clyde, M. A., Ghosh, J., & Littman, M. L. (2011). Bayesian adaptive sampling for variable selection and model averaging. Journal of Computational and Graphical Statistics, 20, 80-101.",
+    "Consonni, G., Fouskakis, D., Liseo, B., & Ntzoufras, I. (2018). Prior Distributions for Objective Bayesian Analysis. Bayesian Analysis, 13, 627-679.",
+    "Liang, F., Paulo, R., Molina, G., Clyde, M. A., & Berger, J. O. (2008). Mixtures of g Priors for Bayesian Variable Selection. Journal of the American Statistical Association, 103, 410-423."
+  ],
+  "data": [
+    {
+      "BF": 1,
+      "BFM": 1.4141589815226425,
+      "Models": "Null model",
+      "R2": 0,
+      "postProbModel": 0.5857770728217383,
+      "priorProbModel": 0.5
+    },
+    {
+      "BF": 0.7071340726650746,
+      "BFM": 0.7071340726650744,
+      "Models": "contGamma",
+      "R2": 1.5594027967802404e-06,
+      "postProbModel": 0.4142229271782617,
+      "priorProbModel": 0.5
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "B denotes the best model."
+    }
+  ],
+  "name": "basreg_modelComparisonTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "Models",
+        "title": "Models",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "priorProbModel",
+        "title": "P(M)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "postProbModel",
+        "title": "P(M|data)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "BFM",
+        "title": "BF<sub>M<\/sub>",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "BF",
+        "title": "\\(\\mathrm{BF}_{1\\mathrm{B}}\\)",
+        "type": "number"
+      },
+      {
+        "format": "dp:3",
+        "name": "R2",
+        "title": "R²",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Model Comparison - contNormal"
+}

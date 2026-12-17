@@ -1,0 +1,102 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "R": 0.45229993482555453,
+      "R2": 0.20457523104320086,
+      "R2c": 0.20457523104320086,
+      "RMSE": 0.6998391292898303,
+      "adjR2": 0.19372852964833542,
+      "df1": 3,
+      "df2": 220,
+      "model": "M₀",
+      "p": 6.35876966578536e-11
+    },
+    {
+      "R": 0.459837234172532,
+      "R2": 0.21145028193144402,
+      "R2c": 0.006875050888243167,
+      "RMSE": 0.6999971951057798,
+      "adjR2": 0.19336427922344956,
+      "df1": 2,
+      "df2": 218,
+      "model": "M₁",
+      "p": 0.3882100417296652
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "M₀ includes hsm, hss, hse"
+    },
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "M₁ includes hsm, hss, hse, satm, satv"
+    }
+  ],
+  "name": "modelContainer_summaryTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "model",
+        "title": "Model",
+        "type": "string"
+      },
+      {
+        "format": "dp:3",
+        "name": "R",
+        "title": "R",
+        "type": "number"
+      },
+      {
+        "format": "dp:3",
+        "name": "R2",
+        "title": "R²",
+        "type": "number"
+      },
+      {
+        "format": "dp:3",
+        "name": "adjR2",
+        "title": "Adjusted R²",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "RMSE",
+        "title": "RMSE",
+        "type": "number"
+      },
+      {
+        "format": "dp:3",
+        "name": "R2c",
+        "title": "R² Change",
+        "type": "number"
+      },
+      {
+        "name": "df1",
+        "title": "df1",
+        "type": "integer"
+      },
+      {
+        "name": "df2",
+        "title": "df2",
+        "type": "integer"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p",
+        "title": "p",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Model Summary - gpa"
+}

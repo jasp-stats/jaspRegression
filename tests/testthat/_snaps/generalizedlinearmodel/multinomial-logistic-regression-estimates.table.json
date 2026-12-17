@@ -1,0 +1,137 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "ciLow": -0.694719007279079,
+      "ciUpp": 0.5820716030279836,
+      "est": -0.056323702125547756,
+      "param": "(Intercept) ✻ 1",
+      "pval": 0.862712942200181,
+      "se": 0.3257178755268526,
+      "testStat": -0.17292174104489502
+    },
+    {
+      "ciLow": -0.7178081038227676,
+      "ciUpp": 0.5705816279700625,
+      "est": -0.0736132379263525,
+      "param": "(Intercept) ✻ 2",
+      "pval": 0.8227818897190813,
+      "se": 0.32867688946212387,
+      "testStat": -0.2239684026668859
+    },
+    {
+      "ciLow": -0.6302955044855064,
+      "ciUpp": 0.6140949142339888,
+      "est": -0.008100295125758846,
+      "param": "(Intercept) ✻ 3",
+      "pval": 0.9796429329988741,
+      "se": 0.3174523686493957,
+      "testStat": -0.025516568549233492
+    },
+    {
+      "ciLow": -0.704151601955603,
+      "ciUpp": 0.5773821162414451,
+      "est": -0.06338474285707893,
+      "param": "(Intercept) ✻ 4",
+      "pval": 0.8462699242487404,
+      "se": 0.3269278742634107,
+      "testStat": -0.19387989782115944
+    },
+    {
+      "ciLow": -0.9303843602128126,
+      "ciUpp": 0.29749919990225066,
+      "est": -0.316442580155281,
+      "param": "contNormal ✻ 1",
+      "pval": 0.3123900590310853,
+      "se": 0.31324135795362884,
+      "testStat": -1.0102196664660292
+    },
+    {
+      "ciLow": -0.98463420118505,
+      "ciUpp": 0.25603817246867216,
+      "est": -0.3642980143581889,
+      "param": "contNormal ✻ 2",
+      "pval": 0.24972955843505773,
+      "se": 0.3165038703363908,
+      "testStat": -1.1510065073485545
+    },
+    {
+      "ciLow": -0.4393507092511324,
+      "ciUpp": 0.6811541600988489,
+      "est": 0.12090172542385821,
+      "param": "contNormal ✻ 3",
+      "pval": 0.6723261934268889,
+      "se": 0.28584833144598093,
+      "testStat": 0.42295760416816003
+    },
+    {
+      "ciLow": -0.9533827291302506,
+      "ciUpp": 0.2799418256420277,
+      "est": -0.3367204517441114,
+      "param": "contNormal ✻ 4",
+      "pval": 0.2845234642402657,
+      "se": 0.314629392300212,
+      "testStat": -1.0702129552563249
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "facFive levels: 1:1, 2:2, 3:3, 4:4, 5:5. '5' is the reference level."
+    }
+  ],
+  "name": "estimatesTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "param",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "est",
+        "title": "Estimate",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "se",
+        "title": "Standard Error",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "testStat",
+        "title": "z",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "pval",
+        "title": "p",
+        "type": "pvalue"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "ciLow",
+        "overTitle": "95 % Confidence Interval",
+        "title": "Lower Bound",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "ciUpp",
+        "overTitle": "95 % Confidence Interval",
+        "title": "Upper Bound",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Coefficients"
+}

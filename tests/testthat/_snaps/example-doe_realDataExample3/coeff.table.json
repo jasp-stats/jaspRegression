@@ -1,0 +1,198 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      ".isNewGroup": false,
+      "SE": 7.799524106442572,
+      "model": "M₀",
+      "name": "(Intercept)",
+      "p": 0.6968050405761168,
+      "standCoeff": null,
+      "t": 0.39176179390632326,
+      "unstandCoeff": 3.055555555555555
+    },
+    {
+      ".isNewGroup": true,
+      "SE": 317.7406636579726,
+      "model": "M₁",
+      "name": "(Intercept)",
+      "p": 5.356671466394893e-07,
+      "standCoeff": null,
+      "t": 5.909693705497259,
+      "unstandCoeff": 1877.7500000000423
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 4.973354136895596,
+      "model": "M₁",
+      "name": "Speed",
+      "p": 8.090134512938703e-11,
+      "standCoeff": -12.310778295447317,
+      "t": -8.60711882197081,
+      "unstandCoeff": -42.806250000000475
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 12.066189032538677,
+      "model": "M₁",
+      "name": "Pressure",
+      "p": 4.215100769104502e-09,
+      "standCoeff": 6.400142782496967,
+      "t": 7.377363840945632,
+      "unstandCoeff": 89.0166666666656
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 77.74517374545655,
+      "model": "M₁",
+      "name": "Nozzle (2)",
+      "p": 0.11035894923287655,
+      "standCoeff": null,
+      "t": 1.6310408665458598,
+      "unstandCoeff": 126.80555555554788
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 77.74517374545657,
+      "model": "M₁",
+      "name": "Nozzle (3)",
+      "p": 0.3340677023836378,
+      "standCoeff": null,
+      "t": -0.9771953493984027,
+      "unstandCoeff": -75.97222222223095
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 0.020337557465482745,
+      "model": "M₁",
+      "name": "Speed²",
+      "p": 6.502600757828518e-11,
+      "standCoeff": "",
+      "t": 8.676476200882183,
+      "unstandCoeff": 0.1764583333333348
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 0.32540091944772254,
+      "model": "M₁",
+      "name": "Pressure²",
+      "p": 9.315179352087887e-12,
+      "standCoeff": "",
+      "t": -9.301346387722505,
+      "unstandCoeff": -3.026666666666656
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 0.057523299186455594,
+      "model": "M₁",
+      "name": "Speed  ✻  Pressure",
+      "p": 0.4684827985111153,
+      "standCoeff": 0.40893861262057934,
+      "t": 0.7315876162966525,
+      "unstandCoeff": 0.04208333333333822
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 0.5752329918645555,
+      "model": "M₁",
+      "name": "Speed  ✻  Nozzle (2)",
+      "p": 0.4597781001314163,
+      "standCoeff": null,
+      "t": -0.7460744997875189,
+      "unstandCoeff": -0.4291666666666262
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 0.5752329918645552,
+      "model": "M₁",
+      "name": "Speed  ✻  Nozzle (3)",
+      "p": 0.15086349178619096,
+      "standCoeff": null,
+      "t": 1.4631752325932161,
+      "unstandCoeff": 0.8416666666667122
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 2.300931967458219,
+      "model": "M₁",
+      "name": "Pressure  ✻  Nozzle (2)",
+      "p": 0.017044060606733982,
+      "standCoeff": null,
+      "t": -2.484500518710063,
+      "unstandCoeff": -5.716666666666511
+    },
+    {
+      ".isNewGroup": false,
+      "SE": 2.3009319674582205,
+      "model": "M₁",
+      "name": "Pressure  ✻  Nozzle (3)",
+      "p": 0.3704024832164797,
+      "standCoeff": null,
+      "t": -0.9054302181887448,
+      "unstandCoeff": -2.0833333333331545
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": [
+        "standCoeff"
+      ],
+      "myOrder": 30,
+      "rows": null,
+      "symbol": 0,
+      "text": "Standardized coefficients can only be computed for continuous, linear predictors."
+    }
+  ],
+  "name": "modelContainer_coeffTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "model",
+        "title": "Model",
+        "type": "string"
+      },
+      {
+        "name": "name",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "unstandCoeff",
+        "title": "Unstandardized",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "SE",
+        "title": "Standard Error",
+        "type": "number"
+      },
+      {
+        ".footnotes": [
+          0
+        ],
+        "format": "sf:4;dp:3",
+        "name": "standCoeff",
+        "title": "Standardized",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "t",
+        "title": "t",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p",
+        "title": "p",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Coefficients"
+}

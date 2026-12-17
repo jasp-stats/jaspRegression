@@ -1,0 +1,120 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "R": 0.9942394898030036,
+      "R2": 0.9885121630837368,
+      "R2c": 0.9885121630837368,
+      "RMSE": 3.0966125300573637,
+      "adjR2": 0.9578779313070349,
+      "df1": 8,
+      "df2": 3,
+      "model": "M₀",
+      "p": 0.007914567497920575
+    },
+    {
+      "R": 0.9941179583925613,
+      "R2": 0.9882705151985942,
+      "R2c": -0.00024164788514258184,
+      "RMSE": 2.4237221375881215,
+      "adjR2": 0.9741951334369072,
+      "df1": 2,
+      "df2": 5,
+      "model": "M₁",
+      "p": 1
+    },
+    {
+      "R": 0.993525166922146,
+      "R2": 0.9870922573076781,
+      "R2c": -0.001178257890916079,
+      "RMSE": 2.321014682980682,
+      "adjR2": 0.9763358050640766,
+      "df1": 1,
+      "df2": 6,
+      "model": "M₂",
+      "p": 1
+    },
+    {
+      "R": 0.9830229671387188,
+      "R2": 0.9663341539222107,
+      "R2c": -0.020758103385467463,
+      "RMSE": 3.470356652809682,
+      "adjR2": 0.9470965275920453,
+      "df1": 1,
+      "df2": 7,
+      "model": "M₃",
+      "p": 1
+    },
+    {
+      "R": 0.9828255433365556,
+      "R2": 0.9659460486347956,
+      "R2c": -0.00038810528741506367,
+      "RMSE": 3.2648792637296786,
+      "adjR2": 0.9531758168728439,
+      "df1": 1,
+      "df2": 8,
+      "model": "M₄",
+      "p": 1
+    }
+  ],
+  "footnotes": [],
+  "name": "modelContainer_summaryTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "model",
+        "title": "Model",
+        "type": "string"
+      },
+      {
+        "format": "dp:3",
+        "name": "R",
+        "title": "R",
+        "type": "number"
+      },
+      {
+        "format": "dp:3",
+        "name": "R2",
+        "title": "R²",
+        "type": "number"
+      },
+      {
+        "format": "dp:3",
+        "name": "adjR2",
+        "title": "Adjusted R²",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "RMSE",
+        "title": "RMSE",
+        "type": "number"
+      },
+      {
+        "format": "dp:3",
+        "name": "R2c",
+        "title": "R² Change",
+        "type": "number"
+      },
+      {
+        "name": "df1",
+        "title": "df1",
+        "type": "integer"
+      },
+      {
+        "name": "df2",
+        "title": "df2",
+        "type": "integer"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p",
+        "title": "p",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Model Summary - y"
+}

@@ -1,0 +1,143 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "pearson_estimate": -0.35007855967959284,
+      "pearson_lower.ci": -0.42473051734980805,
+      "pearson_p.value": 7.322961921146042e-16,
+      "pearson_upper.ci": -0.27069802084069294,
+      "separator": "-",
+      "variable1": "Neuroticism",
+      "variable2": "Extraversion"
+    },
+    {
+      "pearson_estimate": -0.010382646757846023,
+      "pearson_lower.ci": -0.09798402382995935,
+      "pearson_p.value": 0.816857869197202,
+      "pearson_upper.ci": 0.07737839084769199,
+      "separator": "-",
+      "variable1": "Neuroticism",
+      "variable2": "Openness"
+    },
+    {
+      "pearson_estimate": -0.13432222575261205,
+      "pearson_lower.ci": -0.21942821347382643,
+      "pearson_p.value": 0.002615328256673015,
+      "pearson_upper.ci": -0.047187449396175314,
+      "separator": "-",
+      "variable1": "Neuroticism",
+      "variable2": "Agreeableness"
+    },
+    {
+      "pearson_estimate": -0.3680064362375683,
+      "pearson_lower.ci": -0.4414510879708544,
+      "pearson_p.value": 1.759021695618699e-17,
+      "pearson_upper.ci": -0.28966349244660067,
+      "separator": "-",
+      "variable1": "Neuroticism",
+      "variable2": "Conscientiousness"
+    },
+    {
+      "pearson_estimate": 0.2671308924114391,
+      "pearson_lower.ci": 0.18374449473778828,
+      "pearson_p.value": 1.2878290742846968e-09,
+      "pearson_upper.ci": 0.346700077567113,
+      "separator": "-",
+      "variable1": "Extraversion",
+      "variable2": "Openness"
+    },
+    {
+      "pearson_estimate": 0.05454734933854211,
+      "pearson_lower.ci": -0.033302533954928853,
+      "pearson_p.value": 0.22338755744227767,
+      "pearson_upper.ci": 0.14156081069839838,
+      "separator": "-",
+      "variable1": "Extraversion",
+      "variable2": "Agreeableness"
+    },
+    {
+      "pearson_estimate": 0.06459173907614224,
+      "pearson_lower.ci": -0.02323042774579052,
+      "pearson_p.value": 0.14924410310703348,
+      "pearson_upper.ci": 0.15142464427792618,
+      "separator": "-",
+      "variable1": "Extraversion",
+      "variable2": "Conscientiousness"
+    },
+    {
+      "pearson_estimate": 0.15920847348753586,
+      "pearson_lower.ci": 0.0725304901512851,
+      "pearson_p.value": 0.0003516759938699827,
+      "pearson_upper.ci": 0.24349954340759802,
+      "separator": "-",
+      "variable1": "Openness",
+      "variable2": "Agreeableness"
+    },
+    {
+      "pearson_estimate": -0.013448849567768427,
+      "pearson_lower.ci": -0.10102030018250784,
+      "pearson_p.value": 0.7641876008330463,
+      "pearson_upper.ci": 0.07432939752490476,
+      "separator": "-",
+      "variable1": "Openness",
+      "variable2": "Conscientiousness"
+    },
+    {
+      "pearson_estimate": 0.15867000117611757,
+      "pearson_lower.ci": 0.07198094675302148,
+      "pearson_p.value": 0.00036849364582426154,
+      "pearson_upper.ci": 0.2429798005224512,
+      "separator": "-",
+      "variable1": "Agreeableness",
+      "variable2": "Conscientiousness"
+    }
+  ],
+  "footnotes": [],
+  "name": "mainTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "variable1",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "name": "separator",
+        "title": "",
+        "type": "separator"
+      },
+      {
+        "name": "variable2",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "pearson_estimate",
+        "title": "Pearson's r",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "pearson_p.value",
+        "title": "p",
+        "type": "pvalue"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "pearson_lower.ci",
+        "title": "Lower 95% CI",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "pearson_upper.ci",
+        "title": "Upper 95% CI",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Pearson's Correlations"
+}

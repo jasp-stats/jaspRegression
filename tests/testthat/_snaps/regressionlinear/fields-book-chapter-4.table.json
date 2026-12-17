@@ -1,0 +1,99 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      ".isNewGroup": true,
+      "F": 5.11864406779661,
+      "MS": 10.066666666666665,
+      "SS": 20.13333333333333,
+      "cases": "Regression",
+      "df": 2,
+      "model": "M₁",
+      "p": 0.024694289538222572
+    },
+    {
+      ".isNewGroup": false,
+      "F": null,
+      "MS": 1.9666666666666663,
+      "SS": 23.599999999999994,
+      "cases": "Residual",
+      "df": 12,
+      "model": "M₁",
+      "p": null
+    },
+    {
+      ".isNewGroup": false,
+      "F": null,
+      "MS": null,
+      "SS": 43.73333333333332,
+      "cases": "Total",
+      "df": 14,
+      "model": "M₁",
+      "p": null
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "M₁ includes dummy1, dummy2"
+    },
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "The intercept model is omitted, as no meaningful information can be shown."
+    }
+  ],
+  "name": "modelContainer_anovaTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "model",
+        "title": "Model",
+        "type": "string"
+      },
+      {
+        "name": "cases",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "SS",
+        "title": "Sum of Squares",
+        "type": "number"
+      },
+      {
+        "name": "df",
+        "title": "df",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "MS",
+        "title": "Mean Square",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "F",
+        "title": "F",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p",
+        "title": "p",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "ANOVA"
+}

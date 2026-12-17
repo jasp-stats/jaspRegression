@@ -1,0 +1,80 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      ".isNewGroup": true,
+      "bias": 0.031011763862055508,
+      "est": 1.838810023145761,
+      "param": "(Intercept)",
+      "se": 0.39674189735185433
+    },
+    {
+      ".isNewGroup": false,
+      "bias": 0.004188489661743761,
+      "est": 0.1945814938569369,
+      "param": "treat (1)",
+      "se": 0.5338838556701164
+    },
+    {
+      ".isNewGroup": false,
+      "bias": -0.0015172129237359944,
+      "est": -0.08571107455151741,
+      "param": "quantity",
+      "se": 0.17333220178487319
+    },
+    {
+      ".isNewGroup": false,
+      "bias": -0.014517023566949838,
+      "est": -1.0338582089385895,
+      "param": "treat (1) * quantity",
+      "se": 0.2379173427472104
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Bootstrapping based on 1000 successful replicates."
+    },
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Coefficient estimate is based on the median of the bootstrap distribution."
+    }
+  ],
+  "name": "estimatesTableBootstrapping",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "param",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "dp:3",
+        "name": "est",
+        "title": "Estimate",
+        "type": "number"
+      },
+      {
+        "format": "dp:3",
+        "name": "bias",
+        "title": "Bias",
+        "type": "number"
+      },
+      {
+        "format": "dp:3",
+        "name": "se",
+        "title": "Standard Error",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Bootstrap Coefficients"
+}

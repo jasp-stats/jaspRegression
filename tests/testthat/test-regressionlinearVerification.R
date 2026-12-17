@@ -30,54 +30,31 @@ results <- jaspTools::runAnalysis("RegressionLinear", test_path("Regression.csv"
 # https://jasp-stats.github.io/jasp-verification-project/regression.html#linear-regression
 test_that("Main table results match R, SPSS, SAS and MiniTab", {
   # Main table
-  resultTable <- results$results$modelContainer$collection$modelContainer_summaryTable$data
+  resultTable <- results$results$modelContainer$collection$modelContainer_summaryTable
 
-  jaspTools::expect_equal_tables(
-    "test"=resultTable,
-    "ref"=list(0, 0, 11.711593246071, 0, "H<unicode>", 0.806436535963374, 0.650339886536607,
-            6.96410449545021, 0.646411121216794, "H<unicode>")
-  )
+  jaspTools::expect_snapshot_table(resultTable, "linear-regression")
 })
 
 # https://jasp-stats.github.io/jasp-verification-project/regression.html#linear-regression
 test_that("ANOVA table results match R, SPSS, SAS and MiniTab", {
   # ANOVA table
-  resultTable <- results$results$modelContainer$collection$modelContainer_anovaTable$data
+  resultTable <- results$results$modelContainer$collection$modelContainer_anovaTable
 
-  jaspTools::expect_equal_tables(
-    "test"=resultTable,
-    "ref"=list("TRUE", 165.532892294899, 8028.13859583154, 8028.13859583154,
-               "Regression", 1, "H<unicode>", 5.11889396069713e-22, "FALSE",
-               48.4987514235498, 4316.38887669593, "Residual", 89, "H<unicode>",
-               "FALSE", 12344.5274725275, "Total", 90, "H<unicode>")
-  )
+  jaspTools::expect_snapshot_table(resultTable, "anova-table-results-match-r-spss-sas-and-mini-tab")
 })
 
 # https://jasp-stats.github.io/jasp-verification-project/regression.html#linear-regression
 test_that("Coefficient table results match R, SPSS, SAS and MiniTab", {
   # Coefficient table
-  resultTable <- results$results$modelContainer$collection$modelContainer_coeffTable$data
+  resultTable <- results$results$modelContainer$collection$modelContainer_coeffTable
 
-  jaspTools::expect_equal_tables(
-    "test"=resultTable,
-    "ref"=list("FALSE", 1.22770856137111, "H<unicode>", "(Intercept)", 6.22465705469213e-34,
-               19.4143509177338, 23.8351648351648, "TRUE", 0.73003651439274,
-               "H<unicode>", "(Intercept)", 2.54923669436547e-51, 32.6492776255054,
-               23.8351648351648, "FALSE", 0.419657937490671, "H<unicode>",
-               "MeanCenteredX", 5.11889396069709e-22, 0.806436535963375, 12.8659586621013,
-               5.39930167597765)
-  )
+  jaspTools::expect_snapshot_table(resultTable, "coefficient-table-results-match-r-spss-sas-and-mini-tab")
 })
 
 # https://jasp-stats.github.io/jasp-verification-project/regression.html#linear-regression
 test_that("Descriptive table results match R, SPSS, SAS and MiniTab", {
   # Descriptives table
-  resultTable <- results$results$modelContainer$collection$modelContainer_descriptivesTable$data
+  resultTable <- results$results$modelContainer$collection$modelContainer_descriptivesTable
 
-  jaspTools::expect_equal_tables(
-    "test"=resultTable,
-    "ref"=list(91, 11.711593246071, 1.22770856137111, 23.8351648351648, "Y",
-               91, 1.74923670777544, 0.183369831659836, 1.14617087951332e-15,
-               "MeanCenteredX")
-  )
+  jaspTools::expect_snapshot_table(resultTable, "descriptive-table-results-match-r-spss-sas-and-mini-tab")
 })

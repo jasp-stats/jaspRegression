@@ -1,0 +1,57 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "est": -6.617352661936433,
+      "param": "(Intercept)",
+      "pval": 5.408165396055516e-10,
+      "se": 0.7274773993389375,
+      "testStat": -9.09629999220547
+    },
+    {
+      "est": 1.1042589460264147,
+      "param": "logOfHeight",
+      "pval": 3.3809442487303584e-07,
+      "se": 0.16808418892577293,
+      "testStat": 6.569677689994165
+    }
+  ],
+  "footnotes": [],
+  "name": "estimatesTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "param",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "est",
+        "title": "Estimate",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "se",
+        "title": "Standard Error",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "testStat",
+        "title": "t",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "pval",
+        "title": "p",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Coefficients"
+}

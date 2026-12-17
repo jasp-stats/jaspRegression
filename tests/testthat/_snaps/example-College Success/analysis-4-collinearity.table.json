@@ -1,0 +1,209 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "(Intercept)": 0.0015984529290915405,
+      ".isNewGroup": false,
+      "condIndex": 1,
+      "dimension": 1,
+      "eigenvalue": 3.9453399845121027,
+      "hse": 0.0013668428571062454,
+      "hsm": 0.0015289006257229267,
+      "hss": 0.0014380902979492184,
+      "model": "M₀",
+      "satm": null,
+      "satv": null
+    },
+    {
+      "(Intercept)": 0.6378071614148586,
+      ".isNewGroup": false,
+      "condIndex": 13.508898595825148,
+      "dimension": 2,
+      "eigenvalue": 0.021619445484106013,
+      "hse": 0.021667997775529656,
+      "hsm": 0.10183522867053485,
+      "hss": 0.35790498778229585,
+      "model": "M₀",
+      "satm": null,
+      "satv": null
+    },
+    {
+      "(Intercept)": 0.044309501668236516,
+      ".isNewGroup": false,
+      "condIndex": 14.240379012658872,
+      "dimension": 3,
+      "eigenvalue": 0.019455452545571125,
+      "hse": 0.4110037496485317,
+      "hsm": 0.6336682825059297,
+      "hss": 0.09787101326036503,
+      "model": "M₀",
+      "satm": null,
+      "satv": null
+    },
+    {
+      "(Intercept)": 0.3162848839878133,
+      ".isNewGroup": false,
+      "condIndex": 17.041605915651733,
+      "dimension": 4,
+      "eigenvalue": 0.013585117458226598,
+      "hse": 0.5659614097188325,
+      "hsm": 0.2629675881978127,
+      "hss": 0.5427859086593898,
+      "model": "M₀",
+      "satm": null,
+      "satv": null
+    },
+    {
+      "(Intercept)": 0.0003880457116507681,
+      ".isNewGroup": true,
+      "condIndex": 1,
+      "dimension": 1,
+      "eigenvalue": 5.901674698387398,
+      "hse": 0.0005815634540528559,
+      "hsm": 0.0005571855165978697,
+      "hss": 0.0006312790709664892,
+      "model": "M₁",
+      "satm": 0.0003642637013085526,
+      "satv": 0.0006674120932811483
+    },
+    {
+      "(Intercept)": 0.018513143035940812,
+      ".isNewGroup": false,
+      "condIndex": 12.467657119617217,
+      "dimension": 2,
+      "eigenvalue": 0.03796693750769907,
+      "hse": 0.07617584154704328,
+      "hsm": 0.03891803637728198,
+      "hss": 0.16239843892365574,
+      "model": "M₁",
+      "satm": 0.05307395142229114,
+      "satv": 0.18853657923505765
+    },
+    {
+      "(Intercept)": 0.0005935873315757354,
+      ".isNewGroup": false,
+      "condIndex": 16.082152327162223,
+      "dimension": 3,
+      "eigenvalue": 0.022818491200534693,
+      "hse": 0.24731662901672305,
+      "hsm": 0.3763930916569453,
+      "hss": 0.009783337179791091,
+      "model": "M₁",
+      "satm": 0.07746361355881433,
+      "satv": 0.1482989397814288
+    },
+    {
+      "(Intercept)": 0.19105682454060935,
+      ".isNewGroup": false,
+      "condIndex": 18.679719929660717,
+      "dimension": 4,
+      "eigenvalue": 0.016913541233967364,
+      "hse": 0.2679733754891659,
+      "hsm": 0.00012343453655800274,
+      "hss": 0.4084142364229266,
+      "model": "M₁",
+      "satm": 0.005530700447716264,
+      "satv": 0.3201969233959484
+    },
+    {
+      "(Intercept)": 0.2600308835346193,
+      ".isNewGroup": false,
+      "condIndex": 21.355820386874203,
+      "dimension": 5,
+      "eigenvalue": 0.012940252427980107,
+      "hse": 0.18643718509514873,
+      "hsm": 0.35908664541505253,
+      "hss": 0.4133462919887673,
+      "model": "M₁",
+      "satm": 0.03755309323798521,
+      "satv": 0.22912713032805643
+    },
+    {
+      "(Intercept)": 0.5294175158456041,
+      ".isNewGroup": false,
+      "condIndex": 27.709915720047977,
+      "dimension": 6,
+      "eigenvalue": 0.007686079242430652,
+      "hse": 0.22151540539786616,
+      "hsm": 0.22492160649756432,
+      "hss": 0.0054264164138927975,
+      "model": "M₁",
+      "satm": 0.8260143776318845,
+      "satv": 0.11317301516622764
+    }
+  ],
+  "footnotes": [],
+  "name": "modelContainer_collinearityTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "model",
+        "title": "Model",
+        "type": "string"
+      },
+      {
+        "name": "dimension",
+        "title": "Dimension",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "eigenvalue",
+        "title": "Eigenvalue",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "condIndex",
+        "title": "Condition Index",
+        "type": "number"
+      },
+      {
+        "format": "number",
+        "name": "(Intercept)",
+        "overTitle": "Variance Proportions",
+        "title": "(Intercept)",
+        "type": "number"
+      },
+      {
+        "format": "number",
+        "name": "hsm",
+        "overTitle": "Variance Proportions",
+        "title": "hsm",
+        "type": "number"
+      },
+      {
+        "format": "number",
+        "name": "hss",
+        "overTitle": "Variance Proportions",
+        "title": "hss",
+        "type": "number"
+      },
+      {
+        "format": "number",
+        "name": "hse",
+        "overTitle": "Variance Proportions",
+        "title": "hse",
+        "type": "number"
+      },
+      {
+        "format": "number",
+        "name": "satm",
+        "overTitle": "Variance Proportions",
+        "title": "satm",
+        "type": "number"
+      },
+      {
+        "format": "number",
+        "name": "satv",
+        "overTitle": "Variance Proportions",
+        "title": "satv",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Collinearity Diagnostics"
+}

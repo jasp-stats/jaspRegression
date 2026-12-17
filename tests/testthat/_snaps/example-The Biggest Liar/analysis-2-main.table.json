@@ -1,0 +1,99 @@
+{
+  "casesAcrossColumns": true,
+  "data": [
+    {
+      "Creativity_kendall_estimate": -0.30024130806517474,
+      "Creativity_kendall_p.value": 0.0012588022793468137,
+      "Creativity_spearman_estimate": -0.3732183812876781,
+      "Creativity_spearman_p.value": 0.0017204168895658659,
+      "Position_kendall_estimate": "—",
+      "Position_kendall_p.value": "—",
+      "Position_spearman_estimate": "—",
+      "Position_spearman_p.value": "—",
+      "var1": "Position"
+    },
+    {
+      "Creativity_kendall_estimate": "—",
+      "Creativity_kendall_p.value": "—",
+      "Creativity_spearman_estimate": "—",
+      "Creativity_spearman_p.value": "—",
+      "Position_kendall_estimate": "",
+      "Position_kendall_p.value": "",
+      "Position_spearman_estimate": "",
+      "Position_spearman_p.value": "",
+      "var1": "Creativity"
+    }
+  ],
+  "footnotes": [],
+  "name": "mainTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": false,
+        "name": "var1",
+        "overTitle": "Variable",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Position_spearman_estimate",
+        "overTitle": "1. Position",
+        "title": "Spearman's rho",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "Position_spearman_p.value",
+        "overTitle": "1. Position",
+        "title": "p-value",
+        "type": "pvalue"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Position_kendall_estimate",
+        "overTitle": "1. Position",
+        "title": "Kendall's Tau B",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "Position_kendall_p.value",
+        "overTitle": "1. Position",
+        "title": "p-value",
+        "type": "pvalue"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Creativity_spearman_estimate",
+        "overTitle": "2. Creativity",
+        "title": "Spearman's rho",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "Creativity_spearman_p.value",
+        "overTitle": "2. Creativity",
+        "title": "p-value",
+        "type": "pvalue"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Creativity_kendall_estimate",
+        "overTitle": "2. Creativity",
+        "title": "Kendall's Tau B",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "Creativity_kendall_p.value",
+        "overTitle": "2. Creativity",
+        "title": "p-value",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Correlation Table"
+}

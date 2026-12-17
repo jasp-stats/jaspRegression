@@ -1,0 +1,66 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "ciLow": -1.3469273134576183,
+      "ciUpp": -0.9081628741970653,
+      "est": -1.1234582849820327,
+      "param": "(Intercept)",
+      "pval": 9.358296415678608e-24,
+      "se": 0.11180717992522245,
+      "testStat": -10.048176563735986
+    }
+  ],
+  "footnotes": [],
+  "name": "estimatesTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "param",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "est",
+        "title": "Estimate",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "se",
+        "title": "Standard Error",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "testStat",
+        "title": "z",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "pval",
+        "title": "p",
+        "type": "pvalue"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "ciLow",
+        "overTitle": "95 % Confidence Interval",
+        "title": "Lower Bound",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "ciUpp",
+        "overTitle": "95 % Confidence Interval",
+        "title": "Upper Bound",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Coefficients"
+}

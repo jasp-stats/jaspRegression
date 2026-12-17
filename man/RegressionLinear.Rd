@@ -19,9 +19,11 @@ RegressionLinear(
   covariates = list(types = list(), value = list()),
   dependent = list(types = list(), value = ""),
   descriptivePlotCiLevel = 0.95,
+  descriptivePlotDataPoints = TRUE,
   descriptivePlotErrorBar = TRUE,
-  descriptivePlotErrorBarType = "ci",
   descriptivePlotHorizontalAxis = list(types = list(), value = ""),
+  descriptivePlotScaleGroupLabels = list(list(value = "1"), list(value = "2"), list(value
+    = "3")),
   descriptivePlotScaleGroupingMethod = "sd",
   descriptivePlotScaleGroups = 3,
   descriptivePlotSeparateLines = list(types = list(), value = ""),
@@ -124,18 +126,23 @@ Defaults to \code{FALSE}.}
 
 \item{dependent, }{Dependent variable.}
 
-\item{descriptivePlotErrorBar, }{Show error bars on the plot. For scatter plots the shaded band represents the confidence/prediction interval of the regression line.
+\item{descriptivePlotDataPoints, }{Show the individual observations in the scatter plot (covariate on the horizontal axis). Hiding them zooms in on the regression lines.
 Defaults to \code{TRUE}.}
 
-\item{descriptivePlotHorizontalAxis, }{Predictor to display on the horizontal axis. Scale predictors will be split into groups according to the Scale Predictor Grouping settings.}
+\item{descriptivePlotErrorBar, }{Show confidence intervals: error bars around the group means, or a shaded band around the regression line in the scatter plot.
+Defaults to \code{TRUE}.}
+
+\item{descriptivePlotHorizontalAxis, }{Predictor to display on the horizontal axis. Covariates are shown as a scatter plot with regression lines; factors as group means.}
+
+\item{descriptivePlotScaleGroupLabels, }{Labels for the groups of binned covariates, from lowest to highest. Leave a field empty to use the default label shown in grey.}
 
 \item{descriptivePlotScaleGroupingMethod, }{Standard deviation: groups are defined by equal-width intervals around the mean (e.g., Low = below mean−SD, Medium = mean±SD, High = above mean+SD). Percentile: groups are equal-frequency bins based on quantile cut-points.}
 
-\item{descriptivePlotScaleGroups, }{Number of groups to create for each scale predictor. Minimum 2, maximum 10.}
+\item{descriptivePlotScaleGroups, }{Number of groups to create for each covariate. Minimum 2, maximum 10.}
 
-\item{descriptivePlotSeparateLines, }{Predictor whose levels are shown as separate lines. Scale predictors will be binned into groups.}
+\item{descriptivePlotSeparateLines, }{Predictor whose levels are shown as separate lines. Covariates will be binned into groups.}
 
-\item{descriptivePlotSeparatePlot, }{Predictor whose levels are shown as separate plots. Scale predictors will be binned into groups.}
+\item{descriptivePlotSeparatePlot, }{Predictor whose levels are shown as separate plots. Covariates will be binned into groups.}
 
 \item{descriptives, }{Samples size, sample mean, sample standard deviation, and standard error of the mean.
 Defaults to \code{FALSE}.}

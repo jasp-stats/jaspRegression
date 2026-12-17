@@ -1,0 +1,58 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      ".isNewGroup": false,
+      "contGamma": 0.00485075592634222,
+      "contcor1": "",
+      "model": "M₀",
+      "name": "contGamma"
+    },
+    {
+      ".isNewGroup": true,
+      "contGamma": 0.004904861110178581,
+      "contcor1": 0.0011629432783864459,
+      "model": "M₁",
+      "name": "contGamma"
+    },
+    {
+      ".isNewGroup": false,
+      "contGamma": "",
+      "contcor1": 0.011250058570294265,
+      "model": "M₁",
+      "name": "contcor1"
+    }
+  ],
+  "footnotes": [],
+  "name": "modelContainer_coeffCovMatrixTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "model",
+        "title": "Model",
+        "type": "string"
+      },
+      {
+        "name": "name",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "contGamma",
+        "title": "contGamma",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "contcor1",
+        "title": "contcor1",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Coefficients Covariance Matrix"
+}

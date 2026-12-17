@@ -1,0 +1,57 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "met": "Accuracy",
+      "val": 0.59
+    },
+    {
+      "met": "AUC",
+      "val": 0.5295566502463054
+    },
+    {
+      "met": "Sensitivity",
+      "val": 0.023809523809523808
+    },
+    {
+      "met": "Specificity",
+      "val": 1
+    },
+    {
+      "met": "Precision",
+      "val": 1
+    },
+    {
+      "met": "F-measure",
+      "val": 0.046511627906976744
+    },
+    {
+      "met": "Brier score",
+      "val": 0.24221779164784749
+    },
+    {
+      "met": "H-measure",
+      "val": 0.06862651723310109
+    }
+  ],
+  "footnotes": [],
+  "name": "perfDiag_performanceMetrics",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "met",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "val",
+        "title": "Value",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Performance metrics"
+}

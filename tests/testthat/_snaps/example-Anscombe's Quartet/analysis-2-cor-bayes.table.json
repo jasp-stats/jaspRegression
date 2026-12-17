@@ -1,0 +1,268 @@
+{
+  "casesAcrossColumns": false,
+  "citation": [
+    "Ly, A., Marsman, M., Wagenmakers, E.-J. (2018). Analytic Posteriors for Pearson's Correlation Coefficient. Statistica Neerlandica, 72(1), 4-13.",
+    "Ly, A., Verhagen, A. J. & Wagenmakers, E.-J. (2016). Harold Jeffreys's Default Bayes Factor Hypothesis Tests: Explanation, Extension, and Application in Psychology. Journal of Mathematical Psychology, 72, 19-32."
+  ],
+  "data": [
+    {
+      "pearsonbf": 22.902595446774217,
+      "pearsonstat": 0.8164205163448398,
+      "separator": "-",
+      "variable1": "x1",
+      "variable2": "y1"
+    },
+    {
+      ".footnotes": {
+        "pearsonstat": [
+          0
+        ]
+      },
+      "pearsonbf": "∞",
+      "pearsonstat": 1,
+      "separator": "-",
+      "variable1": "x1",
+      "variable2": "x2"
+    },
+    {
+      "pearsonbf": 22.826821826178143,
+      "pearsonstat": 0.8162365060002428,
+      "separator": "-",
+      "variable1": "x1",
+      "variable2": "y2"
+    },
+    {
+      ".footnotes": {
+        "pearsonstat": [
+          0
+        ]
+      },
+      "pearsonbf": "∞",
+      "pearsonstat": 1,
+      "separator": "-",
+      "variable1": "x1",
+      "variable2": "x3"
+    },
+    {
+      "pearsonbf": 22.847474327718402,
+      "pearsonstat": 0.8162867394895982,
+      "separator": "-",
+      "variable1": "x1",
+      "variable2": "y3"
+    },
+    {
+      "pearsonbf": 1.1089742274400656,
+      "pearsonstat": -0.5,
+      "separator": "-",
+      "variable1": "x1",
+      "variable2": "x4"
+    },
+    {
+      "pearsonbf": 0.5502187117472789,
+      "pearsonstat": -0.314046706495578,
+      "separator": "-",
+      "variable1": "x1",
+      "variable2": "y4"
+    },
+    {
+      "pearsonbf": 22.902595446774217,
+      "pearsonstat": 0.8164205163448398,
+      "separator": "-",
+      "variable1": "y1",
+      "variable2": "x2"
+    },
+    {
+      "pearsonbf": 8.392140348883768,
+      "pearsonstat": 0.7500053969583901,
+      "separator": "-",
+      "variable1": "y1",
+      "variable2": "y2"
+    },
+    {
+      "pearsonbf": 22.902595446774217,
+      "pearsonstat": 0.8164205163448398,
+      "separator": "-",
+      "variable1": "y1",
+      "variable2": "x3"
+    },
+    {
+      "pearsonbf": 0.9540001369823561,
+      "pearsonstat": 0.46871667865948896,
+      "separator": "-",
+      "variable1": "y1",
+      "variable2": "y3"
+    },
+    {
+      "pearsonbf": 1.2943025360240108,
+      "pearsonstat": -0.5290927360060633,
+      "separator": "-",
+      "variable1": "y1",
+      "variable2": "x4"
+    },
+    {
+      "pearsonbf": 1.0505432426778414,
+      "pearsonstat": -0.48911622376569075,
+      "separator": "-",
+      "variable1": "y1",
+      "variable2": "y4"
+    },
+    {
+      "pearsonbf": 22.826821826178143,
+      "pearsonstat": 0.8162365060002428,
+      "separator": "-",
+      "variable1": "x2",
+      "variable2": "y2"
+    },
+    {
+      ".footnotes": {
+        "pearsonstat": [
+          0
+        ]
+      },
+      "pearsonbf": "∞",
+      "pearsonstat": 1,
+      "separator": "-",
+      "variable1": "x2",
+      "variable2": "x3"
+    },
+    {
+      "pearsonbf": 22.847474327718402,
+      "pearsonstat": 0.8162867394895982,
+      "separator": "-",
+      "variable1": "x2",
+      "variable2": "y3"
+    },
+    {
+      "pearsonbf": 1.1089742274400656,
+      "pearsonstat": -0.5,
+      "separator": "-",
+      "variable1": "x2",
+      "variable2": "x4"
+    },
+    {
+      "pearsonbf": 0.5502187117472789,
+      "pearsonstat": -0.314046706495578,
+      "separator": "-",
+      "variable1": "x2",
+      "variable2": "y4"
+    },
+    {
+      "pearsonbf": 22.826821826178143,
+      "pearsonstat": 0.8162365060002428,
+      "separator": "-",
+      "variable1": "y2",
+      "variable2": "x3"
+    },
+    {
+      "pearsonbf": 1.85877620560015,
+      "pearsonstat": 0.5879193271081766,
+      "separator": "-",
+      "variable1": "y2",
+      "variable2": "y3"
+    },
+    {
+      "pearsonbf": 5.76854196816879,
+      "pearsonstat": -0.7184365319176682,
+      "separator": "-",
+      "variable1": "y2",
+      "variable2": "x4"
+    },
+    {
+      "pearsonbf": 0.9964323535789923,
+      "pearsonstat": -0.47809485088409903,
+      "separator": "-",
+      "variable1": "y2",
+      "variable2": "y4"
+    },
+    {
+      "pearsonbf": 22.847474327718402,
+      "pearsonstat": 0.8162867394895982,
+      "separator": "-",
+      "variable1": "x3",
+      "variable2": "y3"
+    },
+    {
+      "pearsonbf": 1.1089742274400656,
+      "pearsonstat": -0.5,
+      "separator": "-",
+      "variable1": "x3",
+      "variable2": "x4"
+    },
+    {
+      "pearsonbf": 0.5502187117472789,
+      "pearsonstat": -0.314046706495578,
+      "separator": "-",
+      "variable1": "x3",
+      "variable2": "y4"
+    },
+    {
+      "pearsonbf": 0.5999726715959031,
+      "pearsonstat": -0.3446610009742328,
+      "separator": "-",
+      "variable1": "y3",
+      "variable2": "x4"
+    },
+    {
+      "pearsonbf": 0.4058399690487051,
+      "pearsonstat": -0.15547178709691936,
+      "separator": "-",
+      "variable1": "y3",
+      "variable2": "y4"
+    },
+    {
+      "pearsonbf": 22.94429568487107,
+      "pearsonstat": 0.8165214368885028,
+      "separator": "-",
+      "variable1": "x4",
+      "variable2": "y4"
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": [
+        "pearsonstat"
+      ],
+      "myOrder": 23,
+      "rows": [
+        "x1-x2"
+      ],
+      "symbol": 0,
+      "text": "Posterior is too peaked"
+    }
+  ],
+  "name": "corBayesTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "variable1",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "name": "separator",
+        "title": "",
+        "type": "separator"
+      },
+      {
+        "name": "variable2",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "pearsonstat",
+        "title": "Pearson's r",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "pearsonbf",
+        "title": "BF₁₀",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Bayesian Pearson Correlations"
+}

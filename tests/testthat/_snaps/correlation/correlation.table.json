@@ -1,0 +1,1097 @@
+{
+  "casesAcrossColumns": true,
+  "citation": [
+    "Sellke, T., Bayarri, M. J., & Berger, J. O. (2001). Calibration of p Values for Testing Precise Null Hypotheses. The American Statistician, 55(1), p. 62-71."
+  ],
+  "data": [
+    {
+      "contGamma_covariance": -0.0960185736017089,
+      "contGamma_kendall_effect.size": -0.02667299035264636,
+      "contGamma_kendall_estimate": -0.02666666666666667,
+      "contGamma_kendall_lower.ci": -0.15041383947394035,
+      "contGamma_kendall_p.value": 0.6942371927577873,
+      "contGamma_kendall_se.effect.size": 0.06778194018686672,
+      "contGamma_kendall_upper.ci": 0.09708050614060701,
+      "contGamma_kendall_vsmpr": 1,
+      "contGamma_pearson_effect.size": -0.05926969132713866,
+      "contGamma_pearson_estimate": -0.05920038595056425,
+      "contGamma_pearson_lower.ci": -0.2526803295904773,
+      "contGamma_pearson_p.value": 0.5584976876235339,
+      "contGamma_pearson_se.effect.size": 0.1015346165133619,
+      "contGamma_pearson_upper.ci": 0.13883207503933787,
+      "contGamma_pearson_vsmpr": 1,
+      "contGamma_sample.size": 100,
+      "contGamma_spearman_effect.size": -0.03419273711586386,
+      "contGamma_spearman_estimate": -0.03417941794179418,
+      "contGamma_spearman_lower.ci": -0.2290597528375008,
+      "contGamma_spearman_p.value": 0.7352609422370604,
+      "contGamma_spearman_se.effect.size": 0.10128786308658302,
+      "contGamma_spearman_upper.ci": 0.16333524386602474,
+      "contGamma_spearman_vsmpr": 1,
+      "contNormal_covariance": "—",
+      "contNormal_kendall_effect.size": "—",
+      "contNormal_kendall_estimate": "—",
+      "contNormal_kendall_lower.ci": "—",
+      "contNormal_kendall_p.value": "—",
+      "contNormal_kendall_se.effect.size": "—",
+      "contNormal_kendall_upper.ci": "—",
+      "contNormal_kendall_vsmpr": "—",
+      "contNormal_pearson_effect.size": "—",
+      "contNormal_pearson_estimate": "—",
+      "contNormal_pearson_lower.ci": "—",
+      "contNormal_pearson_p.value": "—",
+      "contNormal_pearson_se.effect.size": "—",
+      "contNormal_pearson_upper.ci": "—",
+      "contNormal_pearson_vsmpr": "—",
+      "contNormal_sample.size": "—",
+      "contNormal_spearman_effect.size": "—",
+      "contNormal_spearman_estimate": "—",
+      "contNormal_spearman_lower.ci": "—",
+      "contNormal_spearman_p.value": "—",
+      "contNormal_spearman_se.effect.size": "—",
+      "contNormal_spearman_upper.ci": "—",
+      "contNormal_spearman_vsmpr": "—",
+      "contcor1_covariance": 0.17245614334618975,
+      "contcor1_kendall_effect.size": 0.09605188009420783,
+      "contcor1_kendall_estimate": 0.09575757575757576,
+      "contcor1_kendall_lower.ci": -0.037373139070618316,
+      "contcor1_kendall_p.value": 0.1580597127843899,
+      "contcor1_kendall_se.effect.size": 0.0671525377474683,
+      "contcor1_kendall_upper.ci": 0.22888829058576984,
+      "contcor1_kendall_vsmpr": 1.2616508533895163,
+      "contcor1_pearson_effect.size": 0.16244591532518027,
+      "contcor1_pearson_estimate": 0.16103192791031917,
+      "contcor1_pearson_lower.ci": -0.03654199812317018,
+      "contcor1_pearson_p.value": 0.10947931742905885,
+      "contcor1_pearson_se.effect.size": 0.1015346165133619,
+      "contcor1_pearson_upper.ci": 0.3464906878325826,
+      "contcor1_pearson_vsmpr": 1.519093342631471,
+      "contcor1_sample.size": 100,
+      "contcor1_spearman_effect.size": 0.1438217843536435,
+      "contcor1_spearman_estimate": 0.14283828382838284,
+      "contcor1_spearman_lower.ci": -0.055126463390286866,
+      "contcor1_spearman_p.value": 0.15605591742952776,
+      "contcor1_spearman_se.effect.size": 0.10215699805974278,
+      "contcor1_spearman_upper.ci": 0.3299979696168978,
+      "contcor1_spearman_vsmpr": 1.2690738463444522,
+      "debMiss30_covariance": -4.542341116410729,
+      "debMiss30_kendall_effect.size": -0.14299572748693676,
+      "debMiss30_kendall_estimate": -0.14202898550724638,
+      "debMiss30_kendall_lower.ci": -0.30275349856622535,
+      "debMiss30_kendall_p.value": 0.0820536231540238,
+      "debMiss30_kendall_se.effect.size": 0.07989023755593279,
+      "debMiss30_kendall_upper.ci": 0.018695527551732594,
+      "debMiss30_kendall_vsmpr": 1.7930869050848037,
+      "debMiss30_pearson_effect.size": -0.16526837030072208,
+      "debMiss30_pearson_estimate": -0.16377993672864338,
+      "debMiss30_pearson_lower.ci": -0.3839769767494107,
+      "debMiss30_pearson_p.value": 0.1754887959185328,
+      "debMiss30_pearson_se.effect.size": 0.12216944435630522,
+      "debMiss30_pearson_upper.ci": 0.07404358033552833,
+      "debMiss30_pearson_vsmpr": 1.204652902179533,
+      "debMiss30_sample.size": 70,
+      "debMiss30_spearman_effect.size": -0.20820618230455726,
+      "debMiss30_spearman_estimate": -0.20524888461201993,
+      "debMiss30_spearman_lower.ci": -0.41996859540404313,
+      "debMiss30_spearman_p.value": 0.08831434924459607,
+      "debMiss30_spearman_se.effect.size": 0.12321776562239972,
+      "debMiss30_spearman_upper.ci": 0.03123136835628744,
+      "debMiss30_spearman_vsmpr": 1.71644871351761,
+      "var1": "contNormal"
+    },
+    {
+      "contGamma_covariance": "—",
+      "contGamma_kendall_effect.size": "—",
+      "contGamma_kendall_estimate": "—",
+      "contGamma_kendall_lower.ci": "—",
+      "contGamma_kendall_p.value": "—",
+      "contGamma_kendall_se.effect.size": "—",
+      "contGamma_kendall_upper.ci": "—",
+      "contGamma_kendall_vsmpr": "—",
+      "contGamma_pearson_effect.size": "—",
+      "contGamma_pearson_estimate": "—",
+      "contGamma_pearson_lower.ci": "—",
+      "contGamma_pearson_p.value": "—",
+      "contGamma_pearson_se.effect.size": "—",
+      "contGamma_pearson_upper.ci": "—",
+      "contGamma_pearson_vsmpr": "—",
+      "contGamma_sample.size": "—",
+      "contGamma_spearman_effect.size": "—",
+      "contGamma_spearman_estimate": "—",
+      "contGamma_spearman_lower.ci": "—",
+      "contGamma_spearman_p.value": "—",
+      "contGamma_spearman_se.effect.size": "—",
+      "contGamma_spearman_upper.ci": "—",
+      "contGamma_spearman_vsmpr": "—",
+      "contNormal_covariance": "",
+      "contNormal_kendall_effect.size": "",
+      "contNormal_kendall_estimate": "",
+      "contNormal_kendall_lower.ci": "",
+      "contNormal_kendall_p.value": "",
+      "contNormal_kendall_se.effect.size": "",
+      "contNormal_kendall_upper.ci": "",
+      "contNormal_kendall_vsmpr": "",
+      "contNormal_pearson_effect.size": "",
+      "contNormal_pearson_estimate": "",
+      "contNormal_pearson_lower.ci": "",
+      "contNormal_pearson_p.value": "",
+      "contNormal_pearson_se.effect.size": "",
+      "contNormal_pearson_upper.ci": "",
+      "contNormal_pearson_vsmpr": "",
+      "contNormal_sample.size": "",
+      "contNormal_spearman_effect.size": "",
+      "contNormal_spearman_estimate": "",
+      "contNormal_spearman_lower.ci": "",
+      "contNormal_spearman_p.value": "",
+      "contNormal_spearman_se.effect.size": "",
+      "contNormal_spearman_upper.ci": "",
+      "contNormal_spearman_vsmpr": "",
+      "contcor1_covariance": -0.24274726334594232,
+      "contcor1_kendall_effect.size": -0.12919895977801013,
+      "contcor1_kendall_estimate": -0.12848484848484848,
+      "contcor1_kendall_lower.ci": -0.2656951911090864,
+      "contcor1_kendall_p.value": 0.05821408978557293,
+      "contcor1_kendall_se.effect.size": 0.06660693840894732,
+      "contcor1_kendall_upper.ci": 0.008725494139389445,
+      "contcor1_kendall_vsmpr": 2.222310028337367,
+      "contcor1_pearson_effect.size": -0.15785348223231888,
+      "contcor1_pearson_estimate": -0.15655530337467405,
+      "contcor1_pearson_lower.ci": -0.3424431908881674,
+      "contcor1_pearson_p.value": 0.1198322265492652,
+      "contcor1_pearson_se.effect.size": 0.1015346165133619,
+      "contcor1_pearson_upper.ci": 0.04112749709926398,
+      "contcor1_pearson_vsmpr": 1.4469567929139433,
+      "contcor1_sample.size": 100,
+      "contcor1_spearman_effect.size": -0.18586137009763215,
+      "contcor1_spearman_estimate": -0.18375037503750374,
+      "contcor1_spearman_lower.ci": -0.3669254548717998,
+      "contcor1_spearman_p.value": 0.06732795185229416,
+      "contcor1_spearman_se.effect.size": 0.10248833121890676,
+      "contcor1_spearman_upper.ci": 0.013142064768621417,
+      "contcor1_spearman_vsmpr": 2.0250662179179475,
+      "debMiss30_covariance": 6.828421480868289,
+      "debMiss30_kendall_effect.size": 0.15061096556909576,
+      "debMiss30_kendall_estimate": 0.1494824016563147,
+      "debMiss30_kendall_lower.ci": -0.022039444469011266,
+      "debMiss30_kendall_p.value": 0.0672280148907629,
+      "debMiss30_kendall_se.effect.size": 0.07969794874349494,
+      "debMiss30_kendall_upper.ci": 0.3210042477816407,
+      "debMiss30_kendall_vsmpr": 2.026960648489692,
+      "debMiss30_pearson_effect.size": 0.17351913485006398,
+      "debMiss30_pearson_estimate": 0.17179836652854374,
+      "debMiss30_pearson_lower.ci": -0.0658332206699671,
+      "debMiss30_pearson_p.value": 0.1550016059692735,
+      "debMiss30_pearson_se.effect.size": 0.12216944435630522,
+      "debMiss30_pearson_upper.ci": 0.39098888887007965,
+      "debMiss30_pearson_vsmpr": 1.2730601033495434,
+      "debMiss30_sample.size": 70,
+      "debMiss30_spearman_effect.size": 0.21438792313624827,
+      "debMiss30_spearman_estimate": 0.2111626279415624,
+      "debMiss30_spearman_lower.ci": -0.025054543340620447,
+      "debMiss30_spearman_p.value": 0.0793767652827101,
+      "debMiss30_spearman_se.effect.size": 0.12327518917723052,
+      "debMiss30_spearman_upper.ci": 0.4250467918408878,
+      "debMiss30_spearman_vsmpr": 1.829290644672513,
+      "var1": "contGamma"
+    },
+    {
+      "contGamma_covariance": "",
+      "contGamma_kendall_effect.size": "",
+      "contGamma_kendall_estimate": "",
+      "contGamma_kendall_lower.ci": "",
+      "contGamma_kendall_p.value": "",
+      "contGamma_kendall_se.effect.size": "",
+      "contGamma_kendall_upper.ci": "",
+      "contGamma_kendall_vsmpr": "",
+      "contGamma_pearson_effect.size": "",
+      "contGamma_pearson_estimate": "",
+      "contGamma_pearson_lower.ci": "",
+      "contGamma_pearson_p.value": "",
+      "contGamma_pearson_se.effect.size": "",
+      "contGamma_pearson_upper.ci": "",
+      "contGamma_pearson_vsmpr": "",
+      "contGamma_sample.size": "",
+      "contGamma_spearman_effect.size": "",
+      "contGamma_spearman_estimate": "",
+      "contGamma_spearman_lower.ci": "",
+      "contGamma_spearman_p.value": "",
+      "contGamma_spearman_se.effect.size": "",
+      "contGamma_spearman_upper.ci": "",
+      "contGamma_spearman_vsmpr": "",
+      "contNormal_covariance": "",
+      "contNormal_kendall_effect.size": "",
+      "contNormal_kendall_estimate": "",
+      "contNormal_kendall_lower.ci": "",
+      "contNormal_kendall_p.value": "",
+      "contNormal_kendall_se.effect.size": "",
+      "contNormal_kendall_upper.ci": "",
+      "contNormal_kendall_vsmpr": "",
+      "contNormal_pearson_effect.size": "",
+      "contNormal_pearson_estimate": "",
+      "contNormal_pearson_lower.ci": "",
+      "contNormal_pearson_p.value": "",
+      "contNormal_pearson_se.effect.size": "",
+      "contNormal_pearson_upper.ci": "",
+      "contNormal_pearson_vsmpr": "",
+      "contNormal_sample.size": "",
+      "contNormal_spearman_effect.size": "",
+      "contNormal_spearman_estimate": "",
+      "contNormal_spearman_lower.ci": "",
+      "contNormal_spearman_p.value": "",
+      "contNormal_spearman_se.effect.size": "",
+      "contNormal_spearman_upper.ci": "",
+      "contNormal_spearman_vsmpr": "",
+      "contcor1_covariance": "—",
+      "contcor1_kendall_effect.size": "—",
+      "contcor1_kendall_estimate": "—",
+      "contcor1_kendall_lower.ci": "—",
+      "contcor1_kendall_p.value": "—",
+      "contcor1_kendall_se.effect.size": "—",
+      "contcor1_kendall_upper.ci": "—",
+      "contcor1_kendall_vsmpr": "—",
+      "contcor1_pearson_effect.size": "—",
+      "contcor1_pearson_estimate": "—",
+      "contcor1_pearson_lower.ci": "—",
+      "contcor1_pearson_p.value": "—",
+      "contcor1_pearson_se.effect.size": "—",
+      "contcor1_pearson_upper.ci": "—",
+      "contcor1_pearson_vsmpr": "—",
+      "contcor1_sample.size": "—",
+      "contcor1_spearman_effect.size": "—",
+      "contcor1_spearman_estimate": "—",
+      "contcor1_spearman_lower.ci": "—",
+      "contcor1_spearman_p.value": "—",
+      "contcor1_spearman_se.effect.size": "—",
+      "contcor1_spearman_upper.ci": "—",
+      "contcor1_spearman_vsmpr": "—",
+      "debMiss30_covariance": -2.1490057567036946,
+      "debMiss30_kendall_effect.size": -0.058451570593472044,
+      "debMiss30_kendall_estimate": -0.058385093167701865,
+      "debMiss30_kendall_lower.ci": -0.22615189497929444,
+      "debMiss30_kendall_p.value": 0.47471915268239895,
+      "debMiss30_kendall_se.effect.size": 0.08137545870121828,
+      "debMiss30_kendall_upper.ci": 0.10938170864389073,
+      "debMiss30_kendall_vsmpr": 1,
+      "debMiss30_pearson_effect.size": -0.09067024151813974,
+      "debMiss30_pearson_estimate": -0.09042258639775783,
+      "debMiss30_pearson_lower.ci": -0.3186267584634252,
+      "debMiss30_pearson_p.value": 0.45661350819980084,
+      "debMiss30_pearson_se.effect.size": 0.12216944435630522,
+      "debMiss30_pearson_upper.ci": 0.14768938555622557,
+      "debMiss30_pearson_vsmpr": 1,
+      "debMiss30_sample.size": 70,
+      "debMiss30_spearman_effect.size": -0.10297816746397573,
+      "debMiss30_spearman_estimate": -0.10261569416498993,
+      "debMiss30_spearman_lower.ci": -0.3296413951471429,
+      "debMiss30_spearman_p.value": 0.39706723173829955,
+      "debMiss30_spearman_se.effect.size": 0.12223614150612089,
+      "debMiss30_spearman_upper.ci": 0.1356286075174749,
+      "debMiss30_spearman_vsmpr": 1,
+      "var1": "contcor1"
+    },
+    {
+      "contGamma_covariance": "",
+      "contGamma_kendall_effect.size": "",
+      "contGamma_kendall_estimate": "",
+      "contGamma_kendall_lower.ci": "",
+      "contGamma_kendall_p.value": "",
+      "contGamma_kendall_se.effect.size": "",
+      "contGamma_kendall_upper.ci": "",
+      "contGamma_kendall_vsmpr": "",
+      "contGamma_pearson_effect.size": "",
+      "contGamma_pearson_estimate": "",
+      "contGamma_pearson_lower.ci": "",
+      "contGamma_pearson_p.value": "",
+      "contGamma_pearson_se.effect.size": "",
+      "contGamma_pearson_upper.ci": "",
+      "contGamma_pearson_vsmpr": "",
+      "contGamma_sample.size": "",
+      "contGamma_spearman_effect.size": "",
+      "contGamma_spearman_estimate": "",
+      "contGamma_spearman_lower.ci": "",
+      "contGamma_spearman_p.value": "",
+      "contGamma_spearman_se.effect.size": "",
+      "contGamma_spearman_upper.ci": "",
+      "contGamma_spearman_vsmpr": "",
+      "contNormal_covariance": "",
+      "contNormal_kendall_effect.size": "",
+      "contNormal_kendall_estimate": "",
+      "contNormal_kendall_lower.ci": "",
+      "contNormal_kendall_p.value": "",
+      "contNormal_kendall_se.effect.size": "",
+      "contNormal_kendall_upper.ci": "",
+      "contNormal_kendall_vsmpr": "",
+      "contNormal_pearson_effect.size": "",
+      "contNormal_pearson_estimate": "",
+      "contNormal_pearson_lower.ci": "",
+      "contNormal_pearson_p.value": "",
+      "contNormal_pearson_se.effect.size": "",
+      "contNormal_pearson_upper.ci": "",
+      "contNormal_pearson_vsmpr": "",
+      "contNormal_sample.size": "",
+      "contNormal_spearman_effect.size": "",
+      "contNormal_spearman_estimate": "",
+      "contNormal_spearman_lower.ci": "",
+      "contNormal_spearman_p.value": "",
+      "contNormal_spearman_se.effect.size": "",
+      "contNormal_spearman_upper.ci": "",
+      "contNormal_spearman_vsmpr": "",
+      "contcor1_covariance": "",
+      "contcor1_kendall_effect.size": "",
+      "contcor1_kendall_estimate": "",
+      "contcor1_kendall_lower.ci": "",
+      "contcor1_kendall_p.value": "",
+      "contcor1_kendall_se.effect.size": "",
+      "contcor1_kendall_upper.ci": "",
+      "contcor1_kendall_vsmpr": "",
+      "contcor1_pearson_effect.size": "",
+      "contcor1_pearson_estimate": "",
+      "contcor1_pearson_lower.ci": "",
+      "contcor1_pearson_p.value": "",
+      "contcor1_pearson_se.effect.size": "",
+      "contcor1_pearson_upper.ci": "",
+      "contcor1_pearson_vsmpr": "",
+      "contcor1_sample.size": "",
+      "contcor1_spearman_effect.size": "",
+      "contcor1_spearman_estimate": "",
+      "contcor1_spearman_lower.ci": "",
+      "contcor1_spearman_p.value": "",
+      "contcor1_spearman_se.effect.size": "",
+      "contcor1_spearman_upper.ci": "",
+      "contcor1_spearman_vsmpr": "",
+      "debMiss30_covariance": "—",
+      "debMiss30_kendall_effect.size": "—",
+      "debMiss30_kendall_estimate": "—",
+      "debMiss30_kendall_lower.ci": "—",
+      "debMiss30_kendall_p.value": "—",
+      "debMiss30_kendall_se.effect.size": "—",
+      "debMiss30_kendall_upper.ci": "—",
+      "debMiss30_kendall_vsmpr": "—",
+      "debMiss30_pearson_effect.size": "—",
+      "debMiss30_pearson_estimate": "—",
+      "debMiss30_pearson_lower.ci": "—",
+      "debMiss30_pearson_p.value": "—",
+      "debMiss30_pearson_se.effect.size": "—",
+      "debMiss30_pearson_upper.ci": "—",
+      "debMiss30_pearson_vsmpr": "—",
+      "debMiss30_sample.size": "—",
+      "debMiss30_spearman_effect.size": "—",
+      "debMiss30_spearman_estimate": "—",
+      "debMiss30_spearman_lower.ci": "—",
+      "debMiss30_spearman_p.value": "—",
+      "debMiss30_spearman_se.effect.size": "—",
+      "debMiss30_spearman_upper.ci": "—",
+      "debMiss30_spearman_vsmpr": "—",
+      "var1": "debMiss30"
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "*",
+      "text": "p < .05, ** p < .01, *** p < .001"
+    },
+    {
+      "cols": [
+        "contNormal_pearson_vsmpr"
+      ],
+      "myOrder": 190,
+      "rows": null,
+      "symbol": "†",
+      "text": "Vovk-Sellke Maximum <em>p<\/em>-Ratio: Based on the <em>p<\/em>-value, the maximum possible odds in favor of H₁ over H₀ equals 1/(-e <em>p<\/em> log(<em>p<\/em>)) for <em>p<\/em> ≤ .37 (Sellke, Bayarri, & Berger, 2001)."
+    }
+  ],
+  "name": "mainTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": false,
+        "name": "var1",
+        "overTitle": "Variable",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "name": "contNormal_sample.size",
+        "overTitle": "1. contNormal",
+        "title": "n",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "contNormal_pearson_estimate",
+        "overTitle": "1. contNormal",
+        "title": "Pearson's r",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "contNormal_pearson_p.value",
+        "overTitle": "1. contNormal",
+        "title": "p-value",
+        "type": "pvalue"
+      },
+      {
+        ".footnotes": [
+          1
+        ],
+        "format": "sf:4;dp:3",
+        "name": "contNormal_pearson_vsmpr",
+        "overTitle": "1. contNormal",
+        "title": "VS-MPR",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "contNormal_pearson_lower.ci",
+        "overTitle": "1. contNormal",
+        "title": "Lower 95% CI",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "contNormal_pearson_upper.ci",
+        "overTitle": "1. contNormal",
+        "title": "Upper 95% CI",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "contNormal_pearson_effect.size",
+        "overTitle": "1. contNormal",
+        "title": "Effect size (Fisher's z)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "contNormal_pearson_se.effect.size",
+        "overTitle": "1. contNormal",
+        "title": "SE Effect size",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "contNormal_spearman_estimate",
+        "overTitle": "1. contNormal",
+        "title": "Spearman's rho",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "contNormal_spearman_p.value",
+        "overTitle": "1. contNormal",
+        "title": "p-value",
+        "type": "pvalue"
+      },
+      {
+        ".footnotes": [
+          1
+        ],
+        "format": "sf:4;dp:3",
+        "name": "contNormal_spearman_vsmpr",
+        "overTitle": "1. contNormal",
+        "title": "VS-MPR",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "contNormal_spearman_lower.ci",
+        "overTitle": "1. contNormal",
+        "title": "Lower 95% CI",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "contNormal_spearman_upper.ci",
+        "overTitle": "1. contNormal",
+        "title": "Upper 95% CI",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "contNormal_spearman_effect.size",
+        "overTitle": "1. contNormal",
+        "title": "Effect size (Fisher's z)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "contNormal_spearman_se.effect.size",
+        "overTitle": "1. contNormal",
+        "title": "SE Effect size",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "contNormal_kendall_estimate",
+        "overTitle": "1. contNormal",
+        "title": "Kendall's Tau B",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "contNormal_kendall_p.value",
+        "overTitle": "1. contNormal",
+        "title": "p-value",
+        "type": "pvalue"
+      },
+      {
+        ".footnotes": [
+          1
+        ],
+        "format": "sf:4;dp:3",
+        "name": "contNormal_kendall_vsmpr",
+        "overTitle": "1. contNormal",
+        "title": "VS-MPR",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "contNormal_kendall_lower.ci",
+        "overTitle": "1. contNormal",
+        "title": "Lower 95% CI",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "contNormal_kendall_upper.ci",
+        "overTitle": "1. contNormal",
+        "title": "Upper 95% CI",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "contNormal_kendall_effect.size",
+        "overTitle": "1. contNormal",
+        "title": "Effect size (Fisher's z)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "contNormal_kendall_se.effect.size",
+        "overTitle": "1. contNormal",
+        "title": "SE Effect size",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "contNormal_covariance",
+        "overTitle": "1. contNormal",
+        "title": "Covariance",
+        "type": "number"
+      },
+      {
+        "name": "contGamma_sample.size",
+        "overTitle": "2. contGamma",
+        "title": "n",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "contGamma_pearson_estimate",
+        "overTitle": "2. contGamma",
+        "title": "Pearson's r",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "contGamma_pearson_p.value",
+        "overTitle": "2. contGamma",
+        "title": "p-value",
+        "type": "pvalue"
+      },
+      {
+        ".footnotes": [
+          1
+        ],
+        "format": "sf:4;dp:3",
+        "name": "contGamma_pearson_vsmpr",
+        "overTitle": "2. contGamma",
+        "title": "VS-MPR",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "contGamma_pearson_lower.ci",
+        "overTitle": "2. contGamma",
+        "title": "Lower 95% CI",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "contGamma_pearson_upper.ci",
+        "overTitle": "2. contGamma",
+        "title": "Upper 95% CI",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "contGamma_pearson_effect.size",
+        "overTitle": "2. contGamma",
+        "title": "Effect size (Fisher's z)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "contGamma_pearson_se.effect.size",
+        "overTitle": "2. contGamma",
+        "title": "SE Effect size",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "contGamma_spearman_estimate",
+        "overTitle": "2. contGamma",
+        "title": "Spearman's rho",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "contGamma_spearman_p.value",
+        "overTitle": "2. contGamma",
+        "title": "p-value",
+        "type": "pvalue"
+      },
+      {
+        ".footnotes": [
+          1
+        ],
+        "format": "sf:4;dp:3",
+        "name": "contGamma_spearman_vsmpr",
+        "overTitle": "2. contGamma",
+        "title": "VS-MPR",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "contGamma_spearman_lower.ci",
+        "overTitle": "2. contGamma",
+        "title": "Lower 95% CI",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "contGamma_spearman_upper.ci",
+        "overTitle": "2. contGamma",
+        "title": "Upper 95% CI",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "contGamma_spearman_effect.size",
+        "overTitle": "2. contGamma",
+        "title": "Effect size (Fisher's z)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "contGamma_spearman_se.effect.size",
+        "overTitle": "2. contGamma",
+        "title": "SE Effect size",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "contGamma_kendall_estimate",
+        "overTitle": "2. contGamma",
+        "title": "Kendall's Tau B",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "contGamma_kendall_p.value",
+        "overTitle": "2. contGamma",
+        "title": "p-value",
+        "type": "pvalue"
+      },
+      {
+        ".footnotes": [
+          1
+        ],
+        "format": "sf:4;dp:3",
+        "name": "contGamma_kendall_vsmpr",
+        "overTitle": "2. contGamma",
+        "title": "VS-MPR",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "contGamma_kendall_lower.ci",
+        "overTitle": "2. contGamma",
+        "title": "Lower 95% CI",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "contGamma_kendall_upper.ci",
+        "overTitle": "2. contGamma",
+        "title": "Upper 95% CI",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "contGamma_kendall_effect.size",
+        "overTitle": "2. contGamma",
+        "title": "Effect size (Fisher's z)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "contGamma_kendall_se.effect.size",
+        "overTitle": "2. contGamma",
+        "title": "SE Effect size",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "contGamma_covariance",
+        "overTitle": "2. contGamma",
+        "title": "Covariance",
+        "type": "number"
+      },
+      {
+        "name": "contcor1_sample.size",
+        "overTitle": "3. contcor1",
+        "title": "n",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "contcor1_pearson_estimate",
+        "overTitle": "3. contcor1",
+        "title": "Pearson's r",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "contcor1_pearson_p.value",
+        "overTitle": "3. contcor1",
+        "title": "p-value",
+        "type": "pvalue"
+      },
+      {
+        ".footnotes": [
+          1
+        ],
+        "format": "sf:4;dp:3",
+        "name": "contcor1_pearson_vsmpr",
+        "overTitle": "3. contcor1",
+        "title": "VS-MPR",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "contcor1_pearson_lower.ci",
+        "overTitle": "3. contcor1",
+        "title": "Lower 95% CI",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "contcor1_pearson_upper.ci",
+        "overTitle": "3. contcor1",
+        "title": "Upper 95% CI",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "contcor1_pearson_effect.size",
+        "overTitle": "3. contcor1",
+        "title": "Effect size (Fisher's z)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "contcor1_pearson_se.effect.size",
+        "overTitle": "3. contcor1",
+        "title": "SE Effect size",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "contcor1_spearman_estimate",
+        "overTitle": "3. contcor1",
+        "title": "Spearman's rho",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "contcor1_spearman_p.value",
+        "overTitle": "3. contcor1",
+        "title": "p-value",
+        "type": "pvalue"
+      },
+      {
+        ".footnotes": [
+          1
+        ],
+        "format": "sf:4;dp:3",
+        "name": "contcor1_spearman_vsmpr",
+        "overTitle": "3. contcor1",
+        "title": "VS-MPR",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "contcor1_spearman_lower.ci",
+        "overTitle": "3. contcor1",
+        "title": "Lower 95% CI",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "contcor1_spearman_upper.ci",
+        "overTitle": "3. contcor1",
+        "title": "Upper 95% CI",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "contcor1_spearman_effect.size",
+        "overTitle": "3. contcor1",
+        "title": "Effect size (Fisher's z)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "contcor1_spearman_se.effect.size",
+        "overTitle": "3. contcor1",
+        "title": "SE Effect size",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "contcor1_kendall_estimate",
+        "overTitle": "3. contcor1",
+        "title": "Kendall's Tau B",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "contcor1_kendall_p.value",
+        "overTitle": "3. contcor1",
+        "title": "p-value",
+        "type": "pvalue"
+      },
+      {
+        ".footnotes": [
+          1
+        ],
+        "format": "sf:4;dp:3",
+        "name": "contcor1_kendall_vsmpr",
+        "overTitle": "3. contcor1",
+        "title": "VS-MPR",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "contcor1_kendall_lower.ci",
+        "overTitle": "3. contcor1",
+        "title": "Lower 95% CI",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "contcor1_kendall_upper.ci",
+        "overTitle": "3. contcor1",
+        "title": "Upper 95% CI",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "contcor1_kendall_effect.size",
+        "overTitle": "3. contcor1",
+        "title": "Effect size (Fisher's z)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "contcor1_kendall_se.effect.size",
+        "overTitle": "3. contcor1",
+        "title": "SE Effect size",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "contcor1_covariance",
+        "overTitle": "3. contcor1",
+        "title": "Covariance",
+        "type": "number"
+      },
+      {
+        "name": "debMiss30_sample.size",
+        "overTitle": "4. debMiss30",
+        "title": "n",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "debMiss30_pearson_estimate",
+        "overTitle": "4. debMiss30",
+        "title": "Pearson's r",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "debMiss30_pearson_p.value",
+        "overTitle": "4. debMiss30",
+        "title": "p-value",
+        "type": "pvalue"
+      },
+      {
+        ".footnotes": [
+          1
+        ],
+        "format": "sf:4;dp:3",
+        "name": "debMiss30_pearson_vsmpr",
+        "overTitle": "4. debMiss30",
+        "title": "VS-MPR",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "debMiss30_pearson_lower.ci",
+        "overTitle": "4. debMiss30",
+        "title": "Lower 95% CI",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "debMiss30_pearson_upper.ci",
+        "overTitle": "4. debMiss30",
+        "title": "Upper 95% CI",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "debMiss30_pearson_effect.size",
+        "overTitle": "4. debMiss30",
+        "title": "Effect size (Fisher's z)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "debMiss30_pearson_se.effect.size",
+        "overTitle": "4. debMiss30",
+        "title": "SE Effect size",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "debMiss30_spearman_estimate",
+        "overTitle": "4. debMiss30",
+        "title": "Spearman's rho",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "debMiss30_spearman_p.value",
+        "overTitle": "4. debMiss30",
+        "title": "p-value",
+        "type": "pvalue"
+      },
+      {
+        ".footnotes": [
+          1
+        ],
+        "format": "sf:4;dp:3",
+        "name": "debMiss30_spearman_vsmpr",
+        "overTitle": "4. debMiss30",
+        "title": "VS-MPR",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "debMiss30_spearman_lower.ci",
+        "overTitle": "4. debMiss30",
+        "title": "Lower 95% CI",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "debMiss30_spearman_upper.ci",
+        "overTitle": "4. debMiss30",
+        "title": "Upper 95% CI",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "debMiss30_spearman_effect.size",
+        "overTitle": "4. debMiss30",
+        "title": "Effect size (Fisher's z)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "debMiss30_spearman_se.effect.size",
+        "overTitle": "4. debMiss30",
+        "title": "SE Effect size",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "debMiss30_kendall_estimate",
+        "overTitle": "4. debMiss30",
+        "title": "Kendall's Tau B",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "debMiss30_kendall_p.value",
+        "overTitle": "4. debMiss30",
+        "title": "p-value",
+        "type": "pvalue"
+      },
+      {
+        ".footnotes": [
+          1
+        ],
+        "format": "sf:4;dp:3",
+        "name": "debMiss30_kendall_vsmpr",
+        "overTitle": "4. debMiss30",
+        "title": "VS-MPR",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "debMiss30_kendall_lower.ci",
+        "overTitle": "4. debMiss30",
+        "title": "Lower 95% CI",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "debMiss30_kendall_upper.ci",
+        "overTitle": "4. debMiss30",
+        "title": "Upper 95% CI",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "debMiss30_kendall_effect.size",
+        "overTitle": "4. debMiss30",
+        "title": "Effect size (Fisher's z)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "debMiss30_kendall_se.effect.size",
+        "overTitle": "4. debMiss30",
+        "title": "SE Effect size",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "debMiss30_covariance",
+        "overTitle": "4. debMiss30",
+        "title": "Covariance",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Correlation Table"
+}

@@ -1,0 +1,58 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "Nozzle": "1",
+      "Pressure": 1,
+      "Speed": 40,
+      "desi": 0,
+      "fit": 535.5067
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "One or more input parameters for continuous predictors are outside of the design space. Extrapolation beyond the design space might not be valid."
+    }
+  ],
+  "name": "modelContainer_responseOptimizer_optimizationPlotTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "format": "sf:4;dp:3",
+        "name": "desi",
+        "title": "Desirability",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Speed",
+        "title": "Speed",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Pressure",
+        "title": "Pressure",
+        "type": "number"
+      },
+      {
+        "name": "Nozzle",
+        "title": "Nozzle",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "fit",
+        "title": "Syruploss fit",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Optimization Plot Summary (Manual Predictor Values)"
+}

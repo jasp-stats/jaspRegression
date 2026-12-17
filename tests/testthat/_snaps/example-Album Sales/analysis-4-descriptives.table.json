@@ -1,0 +1,70 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "N": 200,
+      "SD": 80.698956672563,
+      "SE": 5.706277949784869,
+      "mean": 193.2,
+      "var": "sales"
+    },
+    {
+      "N": 200,
+      "SD": 485.6552079610166,
+      "SE": 34.34100908677978,
+      "mean": 614.412255,
+      "var": "adverts"
+    },
+    {
+      "N": 200,
+      "SD": 12.269584897943338,
+      "SE": 0.8675906683679787,
+      "mean": 27.5,
+      "var": "airplay"
+    },
+    {
+      "N": 200,
+      "SD": 1.3952899952534137,
+      "SE": 0.09866190173654345,
+      "mean": 6.77,
+      "var": "attract"
+    }
+  ],
+  "footnotes": [],
+  "name": "modelContainer_descriptivesTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "var",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "name": "N",
+        "title": "N",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "mean",
+        "title": "Mean",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "SD",
+        "title": "SD",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "SE",
+        "title": "SE",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Descriptives"
+}

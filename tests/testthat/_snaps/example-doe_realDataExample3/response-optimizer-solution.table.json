@@ -1,0 +1,50 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "Nozzle": "1",
+      "Pressure": 15,
+      "Speed": 120,
+      "desi": 0,
+      "fit": 12
+    }
+  ],
+  "footnotes": [],
+  "name": "modelContainer_responseOptimizer_solutionTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "format": "sf:4;dp:3",
+        "name": "desi",
+        "title": "Desirability",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Speed",
+        "title": "Speed",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Pressure",
+        "title": "Pressure",
+        "type": "number"
+      },
+      {
+        "name": "Nozzle",
+        "title": "Nozzle",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "fit",
+        "title": "Syruploss fit",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Response Optimizer Solution"
+}

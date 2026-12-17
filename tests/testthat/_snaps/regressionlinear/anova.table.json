@@ -1,0 +1,120 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      ".isNewGroup": true,
+      "F": 2.9316908506260426,
+      "MS": 0.019371031706345687,
+      "SS": 0.019371031706345687,
+      "cases": "Regression",
+      "df": 1,
+      "model": "M₁",
+      "p": 0.09001915058102111,
+      "vovksellke": 1.6973144551018295
+    },
+    {
+      ".isNewGroup": false,
+      "F": null,
+      "MS": 0.006607460572525625,
+      "SS": 0.6475311361075112,
+      "cases": "Residual",
+      "df": 98,
+      "model": "M₁",
+      "p": null,
+      "vovksellke": null
+    },
+    {
+      ".isNewGroup": false,
+      "F": null,
+      "MS": null,
+      "SS": 0.6669021678138569,
+      "cases": "Total",
+      "df": 99,
+      "model": "M₁",
+      "p": null,
+      "vovksellke": null
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "M₁ includes contGamma"
+    },
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "The intercept model is omitted, as no meaningful information can be shown."
+    },
+    {
+      "cols": [
+        "vovksellke"
+      ],
+      "myOrder": 25,
+      "rows": null,
+      "symbol": "*",
+      "text": "Vovk-Sellke Maximum <em>p<\/em>-Ratio: Based on the <em>p<\/em>-value, the maximum\n        possible odds in favor of H₁ over H₀ equals 1/(-e <em>p<\/em> log(<em>p<\/em>)) for <em>p<\/em> ≤ .37 (Sellke, Bayarri, & Berger, 2001)."
+    }
+  ],
+  "name": "modelContainer_anovaTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "model",
+        "title": "Model",
+        "type": "string"
+      },
+      {
+        "name": "cases",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "SS",
+        "title": "Sum of Squares",
+        "type": "number"
+      },
+      {
+        "name": "df",
+        "title": "df",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "MS",
+        "title": "Mean Square",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "F",
+        "title": "F",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p",
+        "title": "p",
+        "type": "pvalue"
+      },
+      {
+        ".footnotes": [
+          2
+        ],
+        "format": "sf:4;dp:3",
+        "name": "vovksellke",
+        "title": "VS-MPR",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "ANOVA"
+}
