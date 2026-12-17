@@ -6,7 +6,7 @@ context("Example: College Success")
 test_that("Correlation (analysis 2) results match", {
 
   # Run the R syntax of analysis 2 of the JASP example file on the data of the file
-  jaspFile <- exampleJaspFile("College Success.jasp")
+  jaspFile <- jaspTools::examplePath("College Success.jasp", source = "library")
   set.seed(1)
   results <- jaspTools::runAnalysisSyntax(jaspFile = jaspFile, jaspRegression::Correlation(
           data = NULL,
@@ -31,7 +31,7 @@ test_that("Correlation (analysis 2) results match", {
 test_that("RegressionLinear (analysis 3) results match", {
 
   # Run the R syntax of analysis 3 of the JASP example file on the data of the file
-  jaspFile <- exampleJaspFile("College Success.jasp")
+  jaspFile <- jaspTools::examplePath("College Success.jasp", source = "library")
   set.seed(1)
   results <- jaspTools::runAnalysisSyntax(jaspFile = jaspFile, jaspRegression::RegressionLinear(
           data = NULL,
@@ -95,7 +95,7 @@ test_that("RegressionLinear (analysis 3) results match", {
 test_that("RegressionLinear (analysis 4) results match", {
 
   # Run the R syntax of analysis 4 of the JASP example file on the data of the file
-  jaspFile <- exampleJaspFile("College Success.jasp")
+  jaspFile <- jaspTools::examplePath("College Success.jasp", source = "library")
   set.seed(1)
   results <- jaspTools::runAnalysisSyntax(jaspFile = jaspFile, jaspRegression::RegressionLinear(
           data = NULL,

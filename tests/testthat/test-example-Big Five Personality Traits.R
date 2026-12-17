@@ -6,7 +6,7 @@ context("Example: Big Five Personality Traits")
 test_that("Correlation results match", {
 
   # Run the R syntax of analysis 1 of the JASP example file on the data of the file
-  jaspFile <- exampleJaspFile("Big Five Personality Traits.jasp")
+  jaspFile <- jaspTools::examplePath("Big Five Personality Traits.jasp", source = "library")
   set.seed(1)
   results <- jaspTools::runAnalysisSyntax(jaspFile = jaspFile, jaspRegression::Correlation(
           data = NULL,

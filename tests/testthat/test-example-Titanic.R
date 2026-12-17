@@ -6,7 +6,7 @@ context("Example: Titanic")
 test_that("RegressionLogistic results match", {
 
   # Run the R syntax of analysis 1 of the JASP example file on the data of the file
-  jaspFile <- exampleJaspFile("Titanic.jasp")
+  jaspFile <- jaspTools::examplePath("Titanic.jasp", source = "library")
   set.seed(1)
   results <- jaspTools::runAnalysisSyntax(jaspFile = jaspFile, jaspRegression::RegressionLogistic(
           data = NULL,

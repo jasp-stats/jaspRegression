@@ -6,7 +6,7 @@ context("Example: Fidgeting and Fat Gain")
 test_that("RegressionLinear (analysis 2) results match", {
 
   # Run the R syntax of analysis 2 of the JASP example file on the data of the file
-  jaspFile <- exampleJaspFile("Fidgeting and Fat Gain.jasp")
+  jaspFile <- jaspTools::examplePath("Fidgeting and Fat Gain.jasp", source = "library")
   set.seed(1)
   results <- jaspTools::runAnalysisSyntax(jaspFile = jaspFile, jaspRegression::RegressionLinear(
           data = NULL,

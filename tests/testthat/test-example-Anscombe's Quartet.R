@@ -6,7 +6,7 @@ context("Example: Anscombe's Quartet")
 test_that("CorrelationBayesian (analysis 2) results match", {
 
   # Run the R syntax of analysis 2 of the JASP example file on the data of the file
-  jaspFile <- exampleJaspFile("Anscombe's Quartet.jasp")
+  jaspFile <- jaspTools::examplePath("Anscombe's Quartet.jasp", source = "library")
   set.seed(1)
   results <- jaspTools::runAnalysisSyntax(jaspFile = jaspFile, jaspRegression::CorrelationBayesian(
           data = NULL,
@@ -29,11 +29,11 @@ test_that("CorrelationBayesian (analysis 2) results match", {
   testPlot <- results[["state"]][["figures"]][[plotName]][["obj"]]
   jaspTools::expect_equal_plots(testPlot, "analysis-2_figure-2_scatterplot")
 
-  plotName <- results[["results"]][["pairsPlotCollection"]][["collection"]][["pairsPlotCollection_y2-x2"]][["collection"]][["pairsPlotCollection_y2-x2_scatterPlot"]][["data"]]
+  plotName <- results[["results"]][["pairsPlotCollection"]][["collection"]][["pairsPlotCollection_x2-y2"]][["collection"]][["pairsPlotCollection_x2-y2_scatterPlot"]][["data"]]
   testPlot <- results[["state"]][["figures"]][[plotName]][["obj"]]
   jaspTools::expect_equal_plots(testPlot, "analysis-2_figure-3_scatterplot")
 
-  plotName <- results[["results"]][["pairsPlotCollection"]][["collection"]][["pairsPlotCollection_y3-x3"]][["collection"]][["pairsPlotCollection_y3-x3_scatterPlot"]][["data"]]
+  plotName <- results[["results"]][["pairsPlotCollection"]][["collection"]][["pairsPlotCollection_x3-y3"]][["collection"]][["pairsPlotCollection_x3-y3_scatterPlot"]][["data"]]
   testPlot <- results[["state"]][["figures"]][[plotName]][["obj"]]
   jaspTools::expect_equal_plots(testPlot, "analysis-2_figure-4_scatterplot")
 

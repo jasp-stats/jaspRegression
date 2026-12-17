@@ -6,7 +6,7 @@ context("Example: The Biggest Liar")
 test_that("Correlation (analysis 2) results match", {
 
   # Run the R syntax of analysis 2 of the JASP example file on the data of the file
-  jaspFile <- exampleJaspFile("The Biggest Liar.jasp")
+  jaspFile <- jaspTools::examplePath("The Biggest Liar.jasp", source = "library")
   set.seed(1)
   results <- jaspTools::runAnalysisSyntax(jaspFile = jaspFile, jaspRegression::Correlation(
           data = NULL,
