@@ -6,7 +6,7 @@ context("Example: doe_realDataExample3")
 test_that("RegressionLinear results match", {
 
   # Run the R syntax of analysis 1 of the JASP example file on the data of the file
-  jaspFile <- exampleJaspFile("doe_realDataExample3.jasp")
+  jaspFile <- jaspTools::examplePath("doe_realDataExample3.jasp", source = "library")
   set.seed(1)
   results <- jaspTools::runAnalysisSyntax(jaspFile = jaspFile, jaspRegression::RegressionLinear(
           data = NULL,

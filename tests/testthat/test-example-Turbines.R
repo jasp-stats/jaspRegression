@@ -6,7 +6,7 @@ context("Example: Turbines")
 test_that("GeneralizedLinearModel results match", {
 
   # Run the R syntax of analysis 1 of the JASP example file on the data of the file
-  jaspFile <- exampleJaspFile("Turbines.jasp")
+  jaspFile <- jaspTools::examplePath("Turbines.jasp", source = "library")
   set.seed(1)
   results <- jaspTools::runAnalysisSyntax(jaspFile = jaspFile, jaspRegression::GeneralizedLinearModel(
           data = NULL,

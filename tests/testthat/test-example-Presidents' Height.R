@@ -6,7 +6,7 @@ context("Example: Presidents' Height")
 test_that("CorrelationBayesian (analysis 1) results match", {
 
   # Run the R syntax of analysis 1 of the JASP example file on the data of the file
-  jaspFile <- exampleJaspFile("Presidents' Height.jasp")
+  jaspFile <- jaspTools::examplePath("Presidents' Height.jasp", source = "library")
   set.seed(1)
   results <- jaspTools::runAnalysisSyntax(jaspFile = jaspFile, jaspRegression::CorrelationBayesian(
           data = NULL,
@@ -36,7 +36,7 @@ test_that("CorrelationBayesian (analysis 1) results match", {
 test_that("CorrelationBayesian (analysis 2) results match", {
 
   # Run the R syntax of analysis 2 of the JASP example file on the data of the file
-  jaspFile <- exampleJaspFile("Presidents' Height.jasp")
+  jaspFile <- jaspTools::examplePath("Presidents' Height.jasp", source = "library")
   set.seed(1)
   results <- jaspTools::runAnalysisSyntax(jaspFile = jaspFile, jaspRegression::CorrelationBayesian(
           data = NULL,
