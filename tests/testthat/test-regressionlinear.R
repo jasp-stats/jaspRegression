@@ -778,6 +778,27 @@ test_that("VIF is correct when the model contains factors", {
                tolerance = 1e-10)
 })
 
+test_that("Durbin-Watson exact p-value converges for N in [60, 99] near DW = 2", {
+  set.seed(1)
+  x <- rnorm(60)
+  y <- 1 + 0.5 * x + rnorm(60)
+  df <- data.frame(x = x, y = y)
+  expectedP <- lmtest::dwtest(lm(y ~ x, data = df), alternative = "two.sided", iterations = 500)$p.value
+
+  options <- initOptsLinReg()
+  options$dependent <- "y"
+  options$covariates <- "x"
+  options$modelTerms <- list(
+    list(components = NULL, name = "model0", title = "Model 0"),
+    list(components = "x", name = "model1", title = "Model 1")
+  )
+  options$residualDurbinWatson <- TRUE
+
+  results <- jaspTools::runAnalysis("RegressionLinear", df, options)
+  summaryRows <- results[["results"]][["modelContainer"]][["collection"]][["modelContainer_summaryTable"]][["data"]]
+  expect_equal(summaryRows[[2]][["DW_p"]], expectedP, tolerance = 1e-4)
+})
+
 test_that("Standardized coefficients use the WLS weights", {
   # https://github.com/jasp-stats/jasp-issues/issues/4727
   # with one predictor the standardized coefficient equals the weighted correlation, which is R:
