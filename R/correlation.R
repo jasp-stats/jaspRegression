@@ -418,8 +418,14 @@ CorrelationInternal <- function(jaspResults, dataset, options){
 }
 
 .corrCalculateBootstrapCI <- function(results, dataset, options) {
-  alpha <- 1-options[["ciLevel"]]
-  ciLevel <- c(alpha/2, 1-alpha/2)
+  alpha <- 1 - options[["ciLevel"]]
+  alternative <- options[["alternative"]]
+  ciLevel <- switch(
+    alternative,
+    twoSided = c(alpha / 2, 1 - alpha / 2),
+    greater  = alpha,
+    less     = 1 - alpha
+  )
 
   tests <- .corrGetTests(options)[["usedTests"]]
 
@@ -456,8 +462,14 @@ CorrelationInternal <- function(jaspResults, dataset, options){
   # replace CIs in the results list with the bootstrapped ones
   for(name in names(results)) {
     for(test in tests){
-      ci <- quantile(bootstraps[,name,test], probs = ciLevel, na.rm = TRUE)
-      ci[is.na(ci)] <- NaN
+      ci <- quantile(bootstraps[, name, test], probs = ciLevel, na.rm = TRUE)
+      if (anyNA(ci)) {
+        ci <- c(NaN, NaN)
+      } else if (alternative == "greater") {
+        ci <- c(unname(ci), 1)
+      } else if (alternative == "less") {
+        ci <- c(-1, unname(ci))
+      }
       results[[name]][["res"]][[test]][c("lower.ci", "upper.ci")] <- ci
     }
   }

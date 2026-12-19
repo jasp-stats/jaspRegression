@@ -27,6 +27,7 @@
 * Generalized Linear Model: added the Brant test for the proportional odds (parallel lines) assumption in ordinal logistic regression, with an omnibus test and a test per predictor. The test is not available for models with weights or an offset.
 
 ## Fixed
+* Correlation: bootstrapped confidence intervals now respect one-sided alternatives (`greater` and `less`) instead of always computing two-sided intervals.
 * Logistic Regression: `Wald Statistic` now uses the robust standard errors when "Robust standard errors" is enabled, and fixed a `ReferenceError: False is not defined` typo (`visible: false`) in `RegressionLogistic.qml`.
 * Linear Regression: increased `lmtest::dwtest()` exact p-value iterations from the default 15 to 100 so Durbin-Watson p-values remain accurate for `N` in `[60, 99]` near `DW ≈ 2`.
 * Linear Regression: fixed VIF and Tolerance when a model contains factors; `.linregGetVIFAndTolerance()` previously reported `GVIF^(1/(2*Df))` (i.e., `sqrt(VIF)` for 1-df predictors) instead of `GVIF` matching the help documentation, Logistic Regression, and Generalized Linear Model.
