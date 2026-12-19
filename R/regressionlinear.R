@@ -1474,7 +1474,7 @@ RegressionLinearInternal <- function(jaspResults, dataset = NULL, options) {
   }
 
   VIF <- if (is.matrix(result)) {
-    result[, 3L]
+    result[, 1L]
   } else {
     result
   }
