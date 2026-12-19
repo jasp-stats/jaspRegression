@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: jaspRegression 0.95.0\n"
-"POT-Creation-Date: 2026-12-12 02:45\n"
+"POT-Creation-Date: 2026-12-19 02:44\n"
 "PO-Revision-Date: 2026-06-04 12:01+0000\n"
 "Last-Translator: Mert Şişmanoğlu <me@mertsismanoglu.com>\n"
 "Language-Team: Turkish <https://hosted.weblate.org/projects/jasp/"
@@ -760,6 +760,33 @@ msgstr "deneniyor + %s"
 msgid "F test assumes 'quasi%s' family"
 msgstr "F testi 'quasi%s' ailesini varsayar"
 
+msgid "Predictions under BMA"
+msgstr "BMA Altında Tahminler"
+
+msgid "Cumulative Probability"
+msgstr "Kümülatif Olasılık"
+
+msgid "Model Search Order"
+msgstr "Model Arama Sırası"
+
+msgid "Log(P(data|M))"
+msgstr "Log(P(veri|M))"
+
+msgid "Model Dimension"
+msgstr "Model Boyutu"
+
+msgid "Marginal Inclusion Probability"
+msgstr "Marjinal Dahil Etme Olasılığı"
+
+msgid ""
+"Prior\n"
+"Inclusion\n"
+"Probabilities"
+msgstr ""
+"Önsel\n"
+"Dahil Etme\n"
+"Olasılıkları"
+
 msgid ""
 "Stepwise procedures are not supported for models containing factors with "
 "more than 2 levels; retry the analysis using dummy variables"
@@ -1257,41 +1284,14 @@ msgstr "Örnekleme yöntemi MCMC olduğunda Sonsal Log Odds gösterilemez."
 msgid "Residuals vs Fitted"
 msgstr "Artıklar - Uydurulanlar"
 
-msgid "Predictions under BMA"
-msgstr "BMA Altında Tahminler"
-
 msgid "Model Probabilities"
 msgstr "Model Olasılıkları"
-
-msgid "Cumulative Probability"
-msgstr "Kümülatif Olasılık"
-
-msgid "Model Search Order"
-msgstr "Model Arama Sırası"
 
 msgid "Log(P(data|M)) vs. Model Size"
 msgstr "Log(P(veri|M)) - Model Boyutu"
 
-msgid "Log(P(data|M))"
-msgstr "Log(P(veri|M))"
-
-msgid "Model Dimension"
-msgstr "Model Boyutu"
-
 msgid "Inclusion Probabilities"
 msgstr "Dahil Etme Olasılıkları"
-
-msgid "Marginal Inclusion Probability"
-msgstr "Marjinal Dahil Etme Olasılığı"
-
-msgid ""
-"Prior\n"
-"Inclusion\n"
-"Probabilities"
-msgstr ""
-"Önsel\n"
-"Dahil Etme\n"
-"Olasılıkları"
 
 msgid "Q-Q Plot"
 msgstr "Q-Q Grafiği"

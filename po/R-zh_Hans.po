@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: jaspRegression 0.15\n"
-"POT-Creation-Date: 2026-12-12 02:45\n"
+"POT-Creation-Date: 2026-12-19 02:44\n"
 "PO-Revision-Date: 2026-11-01 08:51+0000\n"
 "Last-Translator: Shun Wang <shuonwang@gmail.com>\n"
 "Language-Team: Chinese (Simplified Han script) <https://hosted.weblate.org/"
@@ -721,6 +721,33 @@ msgstr "尝试 + %s"
 msgid "F test assumes 'quasi%s' family"
 msgstr "F 检验假定 'quasi%s' 族"
 
+msgid "Predictions under BMA"
+msgstr "BMA 下的预测"
+
+msgid "Cumulative Probability"
+msgstr "累积概率"
+
+msgid "Model Search Order"
+msgstr "模型搜索顺序"
+
+msgid "Log(P(data|M))"
+msgstr "Log(P(data|M))"
+
+msgid "Model Dimension"
+msgstr "模型维度"
+
+msgid "Marginal Inclusion Probability"
+msgstr "边际包含概率"
+
+msgid ""
+"Prior\n"
+"Inclusion\n"
+"Probabilities"
+msgstr ""
+"先验\n"
+"包含\n"
+"概率"
+
 msgid ""
 "Stepwise procedures are not supported for models containing factors with "
 "more than 2 levels; retry the analysis using dummy variables"
@@ -1197,41 +1224,14 @@ msgstr "当抽样方法为 MCMC 时，无法显示后验对数优势。"
 msgid "Residuals vs Fitted"
 msgstr "残差-拟合值"
 
-msgid "Predictions under BMA"
-msgstr "BMA 下的预测"
-
 msgid "Model Probabilities"
 msgstr "模型概率"
-
-msgid "Cumulative Probability"
-msgstr "累积概率"
-
-msgid "Model Search Order"
-msgstr "模型搜索顺序"
 
 msgid "Log(P(data|M)) vs. Model Size"
 msgstr "Log(P(data|M)) 与模型大小"
 
-msgid "Log(P(data|M))"
-msgstr "Log(P(data|M))"
-
-msgid "Model Dimension"
-msgstr "模型维度"
-
 msgid "Inclusion Probabilities"
 msgstr "包含概率"
-
-msgid "Marginal Inclusion Probability"
-msgstr "边际包含概率"
-
-msgid ""
-"Prior\n"
-"Inclusion\n"
-"Probabilities"
-msgstr ""
-"先验\n"
-"包含\n"
-"概率"
 
 msgid "Q-Q Plot"
 msgstr "Q-Q 图"

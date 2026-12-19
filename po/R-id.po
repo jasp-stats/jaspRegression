@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: jaspRegression 0.95.5\n"
-"POT-Creation-Date: 2026-12-12 02:45\n"
+"POT-Creation-Date: 2026-12-19 02:44\n"
 "PO-Revision-Date: 2026-08-24 01:51+0000\n"
 "Last-Translator: Zahid Rizky Fakhri <zahidrizkyfakhri@gmail.com>\n"
 "Language-Team: Indonesian <https://hosted.weblate.org/projects/jasp/"
@@ -760,6 +760,33 @@ msgstr "mencoba + %s"
 msgid "F test assumes 'quasi%s' family"
 msgstr "Uji F mengasumsikan keluarga 'quasi%s'"
 
+msgid "Predictions under BMA"
+msgstr "Prediksi di bawah BMA"
+
+msgid "Cumulative Probability"
+msgstr "Probabilitas Kumulatif"
+
+msgid "Model Search Order"
+msgstr "Urutan Pencarian Model"
+
+msgid "Log(P(data|M))"
+msgstr "Log(P(data|M))"
+
+msgid "Model Dimension"
+msgstr "Dimensi Model"
+
+msgid "Marginal Inclusion Probability"
+msgstr "Probabilitas Inklusi Margin"
+
+msgid ""
+"Prior\n"
+"Inclusion\n"
+"Probabilities"
+msgstr ""
+"Probabilitas\n"
+"Inklusi\n"
+"Priori"
+
 msgid ""
 "Stepwise procedures are not supported for models containing factors with "
 "more than 2 levels; retry the analysis using dummy variables"
@@ -1263,41 +1290,14 @@ msgstr ""
 msgid "Residuals vs Fitted"
 msgstr "Residu vs Disesuaikan"
 
-msgid "Predictions under BMA"
-msgstr "Prediksi di bawah BMA"
-
 msgid "Model Probabilities"
 msgstr "Probabilitas Model"
-
-msgid "Cumulative Probability"
-msgstr "Probabilitas Kumulatif"
-
-msgid "Model Search Order"
-msgstr "Urutan Pencarian Model"
 
 msgid "Log(P(data|M)) vs. Model Size"
 msgstr "Log(P(data|M)) vs. Ukuran Model"
 
-msgid "Log(P(data|M))"
-msgstr "Log(P(data|M))"
-
-msgid "Model Dimension"
-msgstr "Dimensi Model"
-
 msgid "Inclusion Probabilities"
 msgstr "Probabilitaas Inklusi"
-
-msgid "Marginal Inclusion Probability"
-msgstr "Probabilitas Inklusi Margin"
-
-msgid ""
-"Prior\n"
-"Inclusion\n"
-"Probabilities"
-msgstr ""
-"Probabilitas\n"
-"Inklusi\n"
-"Priori"
 
 msgid "Q-Q Plot"
 msgstr "Plot Q-Q"

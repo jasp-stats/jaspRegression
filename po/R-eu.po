@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: jaspRegression 0.95.0\n"
-"POT-Creation-Date: 2026-12-12 02:45\n"
+"POT-Creation-Date: 2026-12-19 02:44\n"
 "PO-Revision-Date: 2025-12-23 10:37+0000\n"
 "Last-Translator: Jose Ramon Rueda <joseramon.rueda@ehu.eus>\n"
 "Language-Team: Basque <https://hosted.weblate.org/projects/jasp/"
@@ -767,6 +767,33 @@ msgstr "+ %s saiatzen"
 msgid "F test assumes 'quasi%s' family"
 msgstr "F probak 'quasi%s' familia suposatzen du"
 
+msgid "Predictions under BMA"
+msgstr "BMA peko iragarpenak"
+
+msgid "Cumulative Probability"
+msgstr "Probabilitate Metatua"
+
+msgid "Model Search Order"
+msgstr "Ereduaren Bilaketa Ordena"
+
+msgid "Log(P(data|M))"
+msgstr "Log(P(datuak|M))"
+
+msgid "Model Dimension"
+msgstr "Ereduaren Dimentsioa"
+
+msgid "Marginal Inclusion Probability"
+msgstr "Inklusio Marjinalaren Probabilitatea"
+
+msgid ""
+"Prior\n"
+"Inclusion\n"
+"Probabilities"
+msgstr ""
+"Aurrekoa\n"
+"Inklusioa\n"
+"Probabilitateak"
+
 msgid ""
 "Stepwise procedures are not supported for models containing factors with "
 "more than 2 levels; retry the analysis using dummy variables"
@@ -1282,41 +1309,14 @@ msgstr "Ezin dira Atzeko Log Odd-ak bistaratu laginketa-metodoa MCMC denean."
 msgid "Residuals vs Fitted"
 msgstr "Hondarrak vs. Egokituak"
 
-msgid "Predictions under BMA"
-msgstr "BMA peko iragarpenak"
-
 msgid "Model Probabilities"
 msgstr "Ereduaren probabilitateak"
-
-msgid "Cumulative Probability"
-msgstr "Probabilitate Metatua"
-
-msgid "Model Search Order"
-msgstr "Ereduaren Bilaketa Ordena"
 
 msgid "Log(P(data|M)) vs. Model Size"
 msgstr "Log(P(datuak|M)) vs. Ereduaren Tamaina"
 
-msgid "Log(P(data|M))"
-msgstr "Log(P(datuak|M))"
-
-msgid "Model Dimension"
-msgstr "Ereduaren Dimentsioa"
-
 msgid "Inclusion Probabilities"
 msgstr "Inklusio Probabilitateak"
-
-msgid "Marginal Inclusion Probability"
-msgstr "Inklusio Marjinalaren Probabilitatea"
-
-msgid ""
-"Prior\n"
-"Inclusion\n"
-"Probabilities"
-msgstr ""
-"Aurrekoa\n"
-"Inklusioa\n"
-"Probabilitateak"
 
 msgid "Q-Q Plot"
 msgstr "Q-Q Grafikoa"

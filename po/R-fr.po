@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: jaspRegression 0.17.2\n"
-"POT-Creation-Date: 2026-12-12 02:45\n"
+"POT-Creation-Date: 2026-12-19 02:44\n"
 "PO-Revision-Date: 2024-07-11 15:09+0000\n"
 "Last-Translator: Florent Michelot <internet@florent.michelot.info>\n"
 "Language-Team: French <https://hosted.weblate.org/projects/jasp/"
@@ -789,6 +789,32 @@ msgstr "essai + %s"
 msgid "F test assumes 'quasi%s' family"
 msgstr "Le test F assume une famille 'quasi%s'"
 
+msgid "Predictions under BMA"
+msgstr "Prédictions sous BMA"
+
+msgid "Cumulative Probability"
+msgstr "Probabilité cumulative"
+
+msgid "Model Search Order"
+msgstr "Ordre de recherche du modèle"
+
+msgid "Log(P(data|M))"
+msgstr "Log(P(données|M))"
+
+msgid "Model Dimension"
+msgstr "Dimension du modèle"
+
+msgid "Marginal Inclusion Probability"
+msgstr "Probabilité d'inclusion marginale"
+
+msgid ""
+"Prior\n"
+"Inclusion\n"
+"Probabilities"
+msgstr ""
+"Probabilités d'inclusion\n"
+"a priori"
+
 #, fuzzy
 msgid ""
 "Stepwise procedures are not supported for models containing factors with "
@@ -1322,40 +1348,14 @@ msgstr ""
 msgid "Residuals vs Fitted"
 msgstr "Résidus vs valeurs ajustées"
 
-msgid "Predictions under BMA"
-msgstr "Prédictions sous BMA"
-
 msgid "Model Probabilities"
 msgstr "Probabilités du modèle"
-
-msgid "Cumulative Probability"
-msgstr "Probabilité cumulative"
-
-msgid "Model Search Order"
-msgstr "Ordre de recherche du modèle"
 
 msgid "Log(P(data|M)) vs. Model Size"
 msgstr "Log(P(données|M)) vs taille du modèle"
 
-msgid "Log(P(data|M))"
-msgstr "Log(P(données|M))"
-
-msgid "Model Dimension"
-msgstr "Dimension du modèle"
-
 msgid "Inclusion Probabilities"
 msgstr "Probabilités d'inclusion"
-
-msgid "Marginal Inclusion Probability"
-msgstr "Probabilité d'inclusion marginale"
-
-msgid ""
-"Prior\n"
-"Inclusion\n"
-"Probabilities"
-msgstr ""
-"Probabilités d'inclusion\n"
-"a priori"
 
 msgid "Q-Q Plot"
 msgstr "Diagramme Q-Q"

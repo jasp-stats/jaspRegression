@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: jaspRegression 0.17.0\n"
-"POT-Creation-Date: 2026-12-12 02:45\n"
+"POT-Creation-Date: 2026-12-19 02:44\n"
 "PO-Revision-Date: 2024-06-30 10:01+0000\n"
 "Last-Translator: Marco Capozzi <giammarcous@yahoo.com>\n"
 "Language-Team: Italian <https://hosted.weblate.org/projects/jasp/"
@@ -725,6 +725,30 @@ msgstr ""
 msgid "F test assumes 'quasi%s' family"
 msgstr ""
 
+msgid "Predictions under BMA"
+msgstr ""
+
+msgid "Cumulative Probability"
+msgstr ""
+
+msgid "Model Search Order"
+msgstr ""
+
+msgid "Log(P(data|M))"
+msgstr ""
+
+msgid "Model Dimension"
+msgstr ""
+
+msgid "Marginal Inclusion Probability"
+msgstr ""
+
+msgid ""
+"Prior\n"
+"Inclusion\n"
+"Probabilities"
+msgstr ""
+
 msgid ""
 "Stepwise procedures are not supported for models containing factors with "
 "more than 2 levels; retry the analysis using dummy variables"
@@ -1191,37 +1215,13 @@ msgstr ""
 msgid "Residuals vs Fitted"
 msgstr ""
 
-msgid "Predictions under BMA"
-msgstr ""
-
 msgid "Model Probabilities"
-msgstr ""
-
-msgid "Cumulative Probability"
-msgstr ""
-
-msgid "Model Search Order"
 msgstr ""
 
 msgid "Log(P(data|M)) vs. Model Size"
 msgstr ""
 
-msgid "Log(P(data|M))"
-msgstr ""
-
-msgid "Model Dimension"
-msgstr ""
-
 msgid "Inclusion Probabilities"
-msgstr ""
-
-msgid "Marginal Inclusion Probability"
-msgstr ""
-
-msgid ""
-"Prior\n"
-"Inclusion\n"
-"Probabilities"
 msgstr ""
 
 msgid "Q-Q Plot"

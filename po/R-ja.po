@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: jaspRegression 0.0.0\n"
-"POT-Creation-Date: 2026-12-12 02:45\n"
+"POT-Creation-Date: 2026-12-19 02:44\n"
 "PO-Revision-Date: 2026-11-16 06:38+0000\n"
 "Last-Translator: Koji Kosugi <kosugitti@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Japanese <https://hosted.weblate.org/projects/jasp/"
@@ -742,6 +742,33 @@ msgstr "試行回数 + %s"
 msgid "F test assumes 'quasi%s' family"
 msgstr "F検定は「準%s」ファミリーを想定しています"
 
+msgid "Predictions under BMA"
+msgstr "BMAの下での予測"
+
+msgid "Cumulative Probability"
+msgstr "累積確率"
+
+msgid "Model Search Order"
+msgstr "モデルの検索順序"
+
+msgid "Log(P(data|M))"
+msgstr "Log(P(data|M))"
+
+msgid "Model Dimension"
+msgstr "モデルの次元"
+
+msgid "Marginal Inclusion Probability"
+msgstr "周辺包含確率"
+
+msgid ""
+"Prior\n"
+"Inclusion\n"
+"Probabilities"
+msgstr ""
+"事前分布\n"
+"包含\n"
+"確率"
+
 msgid ""
 "Stepwise procedures are not supported for models containing factors with "
 "more than 2 levels; retry the analysis using dummy variables"
@@ -1234,41 +1261,14 @@ msgstr "サンプリング方法がMCMCの場合、事後対数オッズを表�
 msgid "Residuals vs Fitted"
 msgstr "残差対適合"
 
-msgid "Predictions under BMA"
-msgstr "BMAの下での予測"
-
 msgid "Model Probabilities"
 msgstr "モデルの確率"
-
-msgid "Cumulative Probability"
-msgstr "累積確率"
-
-msgid "Model Search Order"
-msgstr "モデルの検索順序"
 
 msgid "Log(P(data|M)) vs. Model Size"
 msgstr "Log(P(data|M))とモデルサイズの関係"
 
-msgid "Log(P(data|M))"
-msgstr "Log(P(data|M))"
-
-msgid "Model Dimension"
-msgstr "モデルの次元"
-
 msgid "Inclusion Probabilities"
 msgstr "包含確率"
-
-msgid "Marginal Inclusion Probability"
-msgstr "周辺包含確率"
-
-msgid ""
-"Prior\n"
-"Inclusion\n"
-"Probabilities"
-msgstr ""
-"事前分布\n"
-"包含\n"
-"確率"
 
 msgid "Q-Q Plot"
 msgstr "Q-Qプロット"

@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: jaspRegression 0.15\n"
-"POT-Creation-Date: 2026-12-12 02:45\n"
+"POT-Creation-Date: 2026-12-19 02:44\n"
 "PO-Revision-Date: 2025-04-14 23:01+0000\n"
 "Last-Translator: MikeWinny <winny63@gmail.com>\n"
 "Language-Team: Russian <https://hosted.weblate.org/projects/jasp/"
@@ -836,6 +836,40 @@ msgid "F test assumes 'quasi%s' family"
 msgstr "F-критерий предполагает наличие семейства \"квази%s\""
 
 #, fuzzy
+msgid "Predictions under BMA"
+msgstr "Прогнозы по BMA"
+
+#, fuzzy
+msgid "Cumulative Probability"
+msgstr "Накопленная вероятность"
+
+#, fuzzy
+msgid "Model Search Order"
+msgstr "Порядок поиска модели"
+
+#, fuzzy
+msgid "Log(P(data|M))"
+msgstr "Log(P(data|M))"
+
+#, fuzzy
+msgid "Model Dimension"
+msgstr "Model Dimension"
+
+#, fuzzy
+msgid "Marginal Inclusion Probability"
+msgstr "Маржинальная вероятность включения"
+
+#, fuzzy
+msgid ""
+"Prior\n"
+"Inclusion\n"
+"Probabilities"
+msgstr ""
+"Приор\n"
+"Включение\n"
+"Вероятности"
+
+#, fuzzy
 msgid ""
 "Stepwise procedures are not supported for models containing factors with "
 "more than 2 levels; retry the analysis using dummy variables"
@@ -1405,50 +1439,16 @@ msgid "Residuals vs Fitted"
 msgstr "Остатки vs. подогнанные значения"
 
 #, fuzzy
-msgid "Predictions under BMA"
-msgstr "Прогнозы по BMA"
-
-#, fuzzy
 msgid "Model Probabilities"
 msgstr "Модель вероятностей"
-
-#, fuzzy
-msgid "Cumulative Probability"
-msgstr "Накопленная вероятность"
-
-#, fuzzy
-msgid "Model Search Order"
-msgstr "Порядок поиска модели"
 
 #, fuzzy
 msgid "Log(P(data|M)) vs. Model Size"
 msgstr "Log(P(data|M)) vs. Model Size"
 
 #, fuzzy
-msgid "Log(P(data|M))"
-msgstr "Log(P(data|M))"
-
-#, fuzzy
-msgid "Model Dimension"
-msgstr "Model Dimension"
-
-#, fuzzy
 msgid "Inclusion Probabilities"
 msgstr "Вероятности включения"
-
-#, fuzzy
-msgid "Marginal Inclusion Probability"
-msgstr "Маржинальная вероятность включения"
-
-#, fuzzy
-msgid ""
-"Prior\n"
-"Inclusion\n"
-"Probabilities"
-msgstr ""
-"Приор\n"
-"Включение\n"
-"Вероятности"
 
 msgid "Q-Q Plot"
 msgstr "График Q-Q"

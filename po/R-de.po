@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: R 3.6.1\n"
 "Report-Msgid-Bugs-To: github.com/jasp-stats/jasp-issues/issues\n"
-"POT-Creation-Date: 2026-12-12 02:45\n"
+"POT-Creation-Date: 2026-12-19 02:44\n"
 "PO-Revision-Date: 2026-10-14 02:51+0000\n"
 "Last-Translator: Johannes Keyser "
 "<jokeyser@users.noreply.hosted.weblate.org>\n"
@@ -778,6 +778,33 @@ msgstr "probiere + %s"
 msgid "F test assumes 'quasi%s' family"
 msgstr "F-Test setzt 'quasi%s' Familie voraus"
 
+msgid "Predictions under BMA"
+msgstr "Vorhersagen unter BMA"
+
+msgid "Cumulative Probability"
+msgstr "Kumulative Wahrscheinlichkeit"
+
+msgid "Model Search Order"
+msgstr "Modell-Suchreihenfolge"
+
+msgid "Log(P(data|M))"
+msgstr "Log(P(Daten|M))"
+
+msgid "Model Dimension"
+msgstr "Modell-Dimension"
+
+msgid "Marginal Inclusion Probability"
+msgstr "Marginale Inklusionswahrscheinlichkeit"
+
+msgid ""
+"Prior\n"
+"Inclusion\n"
+"Probabilities"
+msgstr ""
+"Prior\n"
+"Inklusion\n"
+"Wahrscheinlichkeiten"
+
 msgid ""
 "Stepwise procedures are not supported for models containing factors with "
 "more than 2 levels; retry the analysis using dummy variables"
@@ -1293,41 +1320,14 @@ msgstr "Kann Posterior-Log-Chancen bei MCMC-Stichproben nicht anzeigen."
 msgid "Residuals vs Fitted"
 msgstr "Residuen vs Anpassung"
 
-msgid "Predictions under BMA"
-msgstr "Vorhersagen unter BMA"
-
 msgid "Model Probabilities"
 msgstr "Modellwahrscheinlichkeiten"
-
-msgid "Cumulative Probability"
-msgstr "Kumulative Wahrscheinlichkeit"
-
-msgid "Model Search Order"
-msgstr "Modell-Suchreihenfolge"
 
 msgid "Log(P(data|M)) vs. Model Size"
 msgstr "Log(P(Daten|M)) vs. Modellgröße"
 
-msgid "Log(P(data|M))"
-msgstr "Log(P(Daten|M))"
-
-msgid "Model Dimension"
-msgstr "Modell-Dimension"
-
 msgid "Inclusion Probabilities"
 msgstr "Inklusionswahrscheinlichkeiten"
-
-msgid "Marginal Inclusion Probability"
-msgstr "Marginale Inklusionswahrscheinlichkeit"
-
-msgid ""
-"Prior\n"
-"Inclusion\n"
-"Probabilities"
-msgstr ""
-"Prior\n"
-"Inklusion\n"
-"Wahrscheinlichkeiten"
 
 msgid "Q-Q Plot"
 msgstr "Q-Q-Diagramm"

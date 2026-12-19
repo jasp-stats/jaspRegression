@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: JASP 0.9.2\n"
-"POT-Creation-Date: 2026-12-12 02:45\n"
+"POT-Creation-Date: 2026-12-19 02:44\n"
 "PO-Revision-Date: 2026-09-26 15:24+0000\n"
 "Last-Translator: ecadrian <ecadrian@hotmail.com>\n"
 "Language-Team: Spanish <https://hosted.weblate.org/projects/jasp/"
@@ -780,6 +780,33 @@ msgstr "Intentando + %s"
 msgid "F test assumes 'quasi%s' family"
 msgstr "El contraste F asume una familia 'quasi%s'"
 
+msgid "Predictions under BMA"
+msgstr "Predicciones bajo BMA"
+
+msgid "Cumulative Probability"
+msgstr "Probabilidad Acumulada"
+
+msgid "Model Search Order"
+msgstr "Orden de Búsqueda de Modelos"
+
+msgid "Log(P(data|M))"
+msgstr "Log(P(datos|M))"
+
+msgid "Model Dimension"
+msgstr "Dimensión del Modelo"
+
+msgid "Marginal Inclusion Probability"
+msgstr "Probabilidad de Inclusión Marginal"
+
+msgid ""
+"Prior\n"
+"Inclusion\n"
+"Probabilities"
+msgstr ""
+"Probabilidades\n"
+"de Inclusión\n"
+"Previas"
+
 msgid ""
 "Stepwise procedures are not supported for models containing factors with "
 "more than 2 levels; retry the analysis using dummy variables"
@@ -1298,41 +1325,14 @@ msgstr ""
 msgid "Residuals vs Fitted"
 msgstr "Errores vs. Ajustado"
 
-msgid "Predictions under BMA"
-msgstr "Predicciones bajo BMA"
-
 msgid "Model Probabilities"
 msgstr "Probabilidades del Modelo"
-
-msgid "Cumulative Probability"
-msgstr "Probabilidad Acumulada"
-
-msgid "Model Search Order"
-msgstr "Orden de Búsqueda de Modelos"
 
 msgid "Log(P(data|M)) vs. Model Size"
 msgstr "Log(P(datos|M)) vs. Dimensión del Modelo"
 
-msgid "Log(P(data|M))"
-msgstr "Log(P(datos|M))"
-
-msgid "Model Dimension"
-msgstr "Dimensión del Modelo"
-
 msgid "Inclusion Probabilities"
 msgstr "Probabilidades de Inclusión"
-
-msgid "Marginal Inclusion Probability"
-msgstr "Probabilidad de Inclusión Marginal"
-
-msgid ""
-"Prior\n"
-"Inclusion\n"
-"Probabilities"
-msgstr ""
-"Probabilidades\n"
-"de Inclusión\n"
-"Previas"
 
 msgid "Q-Q Plot"
 msgstr "Gráfico Q-Q"

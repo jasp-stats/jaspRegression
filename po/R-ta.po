@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: jaspRegression 0.19.2\n"
-"POT-Creation-Date: 2026-12-12 02:45\n"
+"POT-Creation-Date: 2026-12-19 02:44\n"
 "PO-Revision-Date: 2026-03-22 14:09+0000\n"
 "Last-Translator: தமிழ்நேரம் <tamilneram247@gmail.com>\n"
 "Language-Team: Tamil <https://hosted.weblate.org/projects/jasp/"
@@ -756,6 +756,33 @@ msgstr "முயற்சி + %s"
 msgid "F test assumes 'quasi%s' family"
 msgstr "எஃப் சோதனை 'அரை%s' குடும்பத்தை ஏற்றுக்கொள்கிறது"
 
+msgid "Predictions under BMA"
+msgstr "பி.எம்.ஏ இன் கீழ் கணிப்புகள்"
+
+msgid "Cumulative Probability"
+msgstr "ஒட்டுமொத்த நிகழ்தகவு"
+
+msgid "Model Search Order"
+msgstr "மாதிரி தேடல் வரிசை"
+
+msgid "Log(P(data|M))"
+msgstr "பதிவு (பி (தரவு | மீ))"
+
+msgid "Model Dimension"
+msgstr "மாதிரி பரிமாணம்"
+
+msgid "Marginal Inclusion Probability"
+msgstr "விளிம்பு சேர்க்கை நிகழ்தகவு"
+
+msgid ""
+"Prior\n"
+"Inclusion\n"
+"Probabilities"
+msgstr ""
+"முன்\n"
+" சேர்த்தல்\n"
+" நிகழ்தகவுகள்"
+
 msgid ""
 "Stepwise procedures are not supported for models containing factors with "
 "more than 2 levels; retry the analysis using dummy variables"
@@ -1259,41 +1286,14 @@ msgstr ""
 msgid "Residuals vs Fitted"
 msgstr "எச்சங்கள் Vs பொருத்தப்பட்டவை"
 
-msgid "Predictions under BMA"
-msgstr "பி.எம்.ஏ இன் கீழ் கணிப்புகள்"
-
 msgid "Model Probabilities"
 msgstr "மாதிரி நிகழ்தகவுகள்"
-
-msgid "Cumulative Probability"
-msgstr "ஒட்டுமொத்த நிகழ்தகவு"
-
-msgid "Model Search Order"
-msgstr "மாதிரி தேடல் வரிசை"
 
 msgid "Log(P(data|M)) vs. Model Size"
 msgstr "பதிவு (பி (தரவு | மீ)) எதிராக மாதிரி அளவு"
 
-msgid "Log(P(data|M))"
-msgstr "பதிவு (பி (தரவு | மீ))"
-
-msgid "Model Dimension"
-msgstr "மாதிரி பரிமாணம்"
-
 msgid "Inclusion Probabilities"
 msgstr "சேர்த்தல் நிகழ்தகவுகள்"
-
-msgid "Marginal Inclusion Probability"
-msgstr "விளிம்பு சேர்க்கை நிகழ்தகவு"
-
-msgid ""
-"Prior\n"
-"Inclusion\n"
-"Probabilities"
-msgstr ""
-"முன்\n"
-" சேர்த்தல்\n"
-" நிகழ்தகவுகள்"
 
 msgid "Q-Q Plot"
 msgstr "Q-Q சூழ்ச்சி"
