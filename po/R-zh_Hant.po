@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: jaspRegression 0.17.0\n"
 "POT-Creation-Date: 2026-12-19 02:44\n"
-"PO-Revision-Date: 2026-12-03 04:51+0000\n"
+"PO-Revision-Date: 2026-12-20 09:10+0000\n"
 "Last-Translator: 陳正昌 <chencc99@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Chinese (Traditional Han script) <https://hosted.weblate.org/"
 "projects/jasp/jaspregression-r/zh_Hant/>\n"
@@ -11,7 +11,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 2026.12.1.dev0\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 msgid ""
 "For all tests, the alternative hypothesis specifies that the %s is positive."
@@ -250,7 +250,7 @@ msgstr "計算Durbin-Watson統計量"
 msgid ""
 "Brant test failed: An underlying binary model exhibits perfect or near-"
 "perfect prediction."
-msgstr ""
+msgstr "Brant 檢定失敗：某個底層二元模型出現完美或近乎完美的預測。"
 
 msgid "Kendall's Tau"
 msgstr "Kendall's Tau"
@@ -690,19 +690,19 @@ msgid "Ratio"
 msgstr "比率"
 
 msgid "Brant Test for Proportional Odds Assumption"
-msgstr ""
+msgstr "比例勝算假設的 Brant 檢定"
 
 msgid "H0: The proportional odds (parallel lines) assumption holds."
-msgstr ""
+msgstr "H0：比例勝算（平行線）假設成立。"
 
 msgid "The Brant test requires at least one predictor in the model."
-msgstr ""
+msgstr "Brant 檢定要求模型中至少有一個預測變項。"
 
 msgid "The Brant test does not support offset terms."
-msgstr ""
+msgstr "Brant 檢定不支援偏移項。"
 
 msgid "The Brant test does not support weighted models."
-msgstr ""
+msgstr "Brant 檢定不支援加權模型。"
 
 msgid ""
 "Negative Χ² statistics are computational artifacts. They indicate the "
@@ -710,6 +710,8 @@ msgid ""
 "conditioned, often due to small samples or sparse data. Test results might "
 "be misleading."
 msgstr ""
+"負的 Χ² 統計量為計算上的假象。它們表示估計的共變異數矩陣非半正定或病態，通常"
+"肇因於小樣本或稀疏資料。檢定結果可能具誤導性。"
 
 msgid "ROC curve of %s mostly lying under the diagonal. Switching scores."
 msgstr "%s 之 ROC 曲線大部分落於對角線下方。將切換分數。"
@@ -942,7 +944,7 @@ msgid "Cannot plot residuals versus an interaction with a factor."
 msgstr "無法繪製殘差與因子交互作用的圖形。"
 
 msgid "Residuals vs. Predicted"
-msgstr "殘差 vs. 預測值"
+msgstr "殘差對預測值"
 
 msgid "Predicted Values"
 msgstr "預測值"
@@ -954,7 +956,7 @@ msgid "Standardized %s"
 msgstr "標準化 %s"
 
 msgid "Q-Q Plot Standardized Residuals"
-msgstr "標準化殘差的常態 Q-Q圖"
+msgstr "標準化殘差的 Q-Q 圖"
 
 msgid "Partial plots are not supported for models containing interaction terms"
 msgstr "含有交互作用項的模型不支援偏迴歸圖"
@@ -1077,36 +1079,34 @@ msgid "Descriptives Plots"
 msgstr "描述性統計圖"
 
 msgid "The group labels for covariates must be unique."
-msgstr ""
+msgstr "共變項的組別標籤必須唯一。"
 
-#, fuzzy
 msgid "Plotting not possible: fewer than 2 complete observations."
-msgstr "無法繪圖：觀察值低於3個"
+msgstr "無法繪圖：完整觀測值少於 2 筆。"
 
 msgid "All"
-msgstr ""
+msgstr "全部"
 
-#, fuzzy
 msgid "Low"
-msgstr "下界"
+msgstr "低"
 
 msgid "High"
-msgstr ""
+msgstr "高"
 
 msgid "Medium"
-msgstr ""
+msgstr "中"
 
 msgid "Med-Low"
-msgstr ""
+msgstr "中低"
 
 msgid "Med-High"
-msgstr ""
+msgstr "中高"
 
 msgid "Very Low"
-msgstr ""
+msgstr "極低"
 
 msgid "Very High"
-msgstr ""
+msgstr "極高"
 
 msgid "G%d"
 msgstr ""
