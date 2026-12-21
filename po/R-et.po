@@ -2,235 +2,241 @@ msgid ""
 msgstr ""
 "Project-Id-Version: jaspRegression 0.95.5\n"
 "POT-Creation-Date: 2026-12-19 02:44\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: Automatically generated\n"
-"Language-Team: none\n"
+"PO-Revision-Date: 2026-12-22 09:51+0000\n"
+"Last-Translator: Rauno Salupere <rauno.salupere@gmail.com>\n"
+"Language-Team: Estonian <https://hosted.weblate.org/projects/jasp/"
+"jaspregression-r/et/>\n"
 "Language: et\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 msgid ""
 "For all tests, the alternative hypothesis specifies that the %s is positive."
-msgstr ""
+msgstr "Kõigi testide puhul väidab alternatiivne hüpotees, et %s on positiivne."
 
 msgid ""
 "For all tests, the alternative hypothesis specifies that the %s is negative."
-msgstr ""
+msgstr "Kõigi testide puhul väidab alternatiivne hüpotees, et %s on negatiivne."
 
 msgid "Scatterplot"
-msgstr ""
+msgstr "Hajuvusdiagramm"
 
 msgid "Prior and Posterior"
-msgstr ""
+msgstr "Eel- ja järeljaotus"
 
 msgid "Bayes Factor Robustness Check"
-msgstr ""
+msgstr "Bayesi faktori robustsuse kontroll"
 
 msgid "Sequential Analysis"
-msgstr ""
+msgstr "Sekventsiaalanalüüs"
 
 msgid "Bayesian Pearson Correlations"
-msgstr ""
+msgstr "Bayesi Pearsoni korrelatsioonid"
 
 msgid "Bayesian Kendall's Tau Correlations"
-msgstr ""
+msgstr "Bayesi Kendalli tau korrelatsioonid"
 
 msgid "Bayesian Spearman Correlations"
-msgstr ""
+msgstr "Bayesi Spearmani korrelatsioonid"
 
 msgid "Bayesian Correlation Table"
-msgstr ""
+msgstr "Bayesi korrelatsioonitabel"
 
 msgid "Pearson Correlations"
-msgstr ""
+msgstr "Pearsoni korrelatsioonid"
 
 msgid "Kendall's Tau Correlations"
-msgstr ""
+msgstr "Kendalli tau korrelatsioonid"
 
 msgid "Spearman Correlations"
-msgstr ""
+msgstr "Spearmani korrelatsioonid"
 
 msgid "Correlation Table"
-msgstr ""
+msgstr "Korrelatsioonitabel"
 
 msgid "Pearson's r"
-msgstr ""
+msgstr "Pearsoni r"
 
 msgid "Spearman's rho"
-msgstr ""
+msgstr "Spearmani rho"
 
 msgid "Kendall's tau B"
-msgstr ""
+msgstr "Kendalli tau B"
 
 msgid "Pearson"
-msgstr ""
+msgstr "Pearson"
 
 msgid "Spearman"
-msgstr ""
+msgstr "Spearman"
 
 msgid "Kendall"
-msgstr ""
+msgstr "Kendall"
 
 msgid "Density"
-msgstr ""
+msgstr "Tihedus"
 
 msgid "Plotting not possible: Number of observations is < 3"
-msgstr ""
+msgstr "Graafiku joonistamine pole võimalik: vaatluste arv on < 3"
 
 msgid "Plotting not possible: Infinite value(s)"
-msgstr ""
+msgstr "Graafiku joonistamine pole võimalik: lõpmatu(d) väärtus(ed)"
 
 msgid "rho"
-msgstr ""
+msgstr "rho"
 
 msgid "tau"
-msgstr ""
+msgstr "tau"
 
 msgid "rho[s]"
-msgstr ""
+msgstr "rho[s]"
 
 msgid "Pearson's"
-msgstr ""
+msgstr "Pearsoni"
 
 msgid "Spearman's"
-msgstr ""
+msgstr "Spearmani"
 
 msgid "Kendall's"
-msgstr ""
+msgstr "Kendalli"
 
 msgid "Kendall's tau"
-msgstr ""
+msgstr "Kendalli tau"
 
 msgid "n"
-msgstr ""
+msgstr "n"
 
 msgid "Upper %s%% CI"
-msgstr ""
+msgstr "Ülemine %s%% CI"
 
 msgid "Lower %s%% CI"
-msgstr ""
+msgstr "Alumine %s%% CI"
 
 msgid "Ranks of %s"
-msgstr ""
+msgstr "Tunnuse %s astakud"
 
 msgid ""
 "The full model could not be fitted to the data, with the following error "
 "message: '%s'"
-msgstr ""
+msgstr "Täismudelit ei õnnestunud andmetele sobitada, veateade: '%s'"
 
 msgid ""
 "The null model could not be fitted to the data, with the following error "
 "message: '%s'"
-msgstr ""
+msgstr "Nullmudelit ei õnnestunud andmetele sobitada, veateade: '%s'"
 
 msgid ""
 "Could not find valid starting values. Check feasibility of the model to fit "
 "the data."
 msgstr ""
+"Sobivaid algväärtusi ei leitud. Kontrollige, kas mudelit on võimalik "
+"andmetele sobitada."
 
 msgid "Plotting is not possible: %s"
-msgstr ""
+msgstr "Graafiku joonistamine pole võimalik: %s"
 
 msgid "Q-Q Plots"
-msgstr ""
+msgstr "Q-Q graafikud"
 
 msgid "Q-Q plot: Standardized %1s residuals"
-msgstr ""
+msgstr "Q-Q graafik: standarditud %1s jäägid"
 
 msgid "There are no predictors to test for multicollinearity"
-msgstr ""
+msgstr "Multikollineaarsuse testimiseks pole prediktoreid"
 
 msgid "P-values correspond to test of null hypothesis against %s."
-msgstr ""
+msgstr "P-väärtused vastavad nullhüpoteesi testile alternatiivi %s vastu."
 
 msgid "Results are averaged over the levels of: %s."
-msgstr ""
+msgstr "Tulemused on keskmistatud üle järgmiste tasemete: %s."
 
 msgid "P-values are not adjusted."
-msgstr ""
+msgstr "P-väärtusi pole korrigeeritud."
 
 msgid "Holm"
-msgstr ""
+msgstr "Holm"
 
 msgid "Homel"
-msgstr ""
+msgstr "Homel"
 
 msgid "Hochberg"
-msgstr ""
+msgstr "Hochberg"
 
 msgid "Multivariate-t"
-msgstr ""
+msgstr "Mitmemõõtmeline t"
 
 msgid "Tukey"
-msgstr ""
+msgstr "Tukey"
 
 msgid "Benjamini-Hochberg"
-msgstr ""
+msgstr "Benjamini-Hochberg"
 
 msgid "Benjamini-Yekutieli"
-msgstr ""
+msgstr "Benjamini-Yekutieli"
 
 msgid "Scheffé"
-msgstr ""
+msgstr "Scheffé"
 
 msgid "Sidak"
-msgstr ""
+msgstr "Sidak"
 
 msgid "Dunnett"
-msgstr ""
+msgstr "Dunnett"
 
 msgid "Bonferroni"
-msgstr ""
+msgstr "Bonferroni"
 
 msgid "P-values are adjusted using %s adjustment."
-msgstr ""
+msgstr "P-väärtused on korrigeeritud meetodiga %s."
 
 msgid "Predicted"
-msgstr ""
+msgstr "Prognoositud"
 
 msgid "(Intercept)"
-msgstr ""
+msgstr "(Vabaliige)"
 
 msgid "Influential Cases"
-msgstr ""
+msgstr "Mõjukad vaatlused"
 
 msgid "Std. Residual"
-msgstr ""
+msgstr "Standarditud jääk"
 
 msgid "Predicted Value"
-msgstr ""
+msgstr "Prognoositud väärtus"
 
 msgid "Residual"
-msgstr ""
+msgstr "Jääk"
 
 msgid "DFBETAS_%1s"
-msgstr ""
+msgstr "DFBETAS_%1s"
 
 msgid "DFBETAS:Intercept"
-msgstr ""
+msgstr "DFBETAS:Vabaliige"
 
 msgid "DFBETAS:%1s"
-msgstr ""
+msgstr "DFBETAS:%1s"
 
 msgid "Mahalanobis distance cannot be computed for the intercept only model."
-msgstr ""
+msgstr "Ainult vabaliikmega mudeli jaoks ei saa Mahalanobise kaugust arvutada."
 
 msgid "No influential cases found."
-msgstr ""
+msgstr "Mõjukaid vaatlusi ei leitud."
 
 msgid ""
 "Potentially influential case, according to the selected influence measure."
-msgstr ""
+msgstr "Valitud mõjumõõdu järgi potentsiaalselt mõjukas vaatlus."
 
 msgid ""
 "Influence measures could not be computed for some cases due to extreme "
 "values, try another measure."
 msgstr ""
+"Mõne vaatluse jaoks ei saanud äärmuslike väärtuste tõttu mõjumõõte arvutada, "
+"proovige teist mõõtu."
 
 msgid "VS-MPR%s"
-msgstr ""
+msgstr "VS-MPR%s"
 
 msgid ""
 "Vovk-Sellke Maximum <em>p</em>-Ratio: Based on the <em>p</em>-value,\n"
@@ -238,210 +244,235 @@ msgid ""
 "  1/(-e <em>p</em> log(<em>p</em>)) for <em>p</em> %3$s .37\n"
 "  (Sellke, Bayarri, & Berger, 2001)."
 msgstr ""
+"Vovk-Sellke maksimaalne <em>p</em>-suhe: <em>p</em>-väärtuse põhjal on\n"
+"  suurimad võimalikud šansid H%1$s kasuks võrreldes H%2$s-ga\n"
+"  1/(-e <em>p</em> log(<em>p</em>)), kui <em>p</em> %3$s 0,37\n"
+"  (Sellke, Bayarri ja Berger, 2001)."
 
 msgid "Computing Durbin-Watson Statistics"
-msgstr ""
+msgstr "Durbin-Watsoni statistikute arvutamine"
 
 msgid ""
 "Brant test failed: An underlying binary model exhibits perfect or near-"
 "perfect prediction."
 msgstr ""
+"Branti test ebaõnnestus: vähemalt üks aluseks olev binaarne mudel prognoosib "
+"täiuslikult või peaaegu täiuslikult."
 
 msgid "Kendall's Tau"
-msgstr ""
+msgstr "Kendalli tau"
 
 msgid "Partial Correlation Table"
-msgstr ""
+msgstr "Osakorrelatsioonide tabel"
 
 msgid "%s Correlations"
-msgstr ""
+msgstr "%s korrelatsioonid"
 
 msgid "%s Partial Correlations"
-msgstr ""
+msgstr "%s osakorrelatsioonid"
 
 msgid "All tests one-tailed, for positive correlation."
-msgstr ""
+msgstr "Kõik testid on ühepoolsed, positiivse korrelatsiooni suhtes."
 
 msgid ", one-tailed"
-msgstr ""
+msgstr ", ühepoolne"
 
 msgid "All tests one-tailed, for negative correlation."
-msgstr ""
+msgstr "Kõik testid on ühepoolsed, negatiivse korrelatsiooni suhtes."
 
 msgid "p < .05, ** p < .01, *** p < .001%s"
-msgstr ""
+msgstr "p < .05, ** p < .01, *** p < .001%s"
 
 msgid "Conditioned on variables: %s."
-msgstr ""
+msgstr "Tingimustatud tunnustega: %s."
 
 msgid ""
 "Standard error of effect size (Fisher's z) is currently unavailable for non-"
 "parametric partial correlations."
 msgstr ""
+"Efekti suuruse (Fisheri z) standardviga pole mitteparameetriliste "
+"osakorrelatsioonide jaoks praegu saadaval."
 
 msgid ""
 "Analytic confidence intervals for partial correlations are not yet "
 "available, but can be obtained using bootstrapping instead."
 msgstr ""
+"Osakorrelatsioonide analüütilised usaldusvahemikud pole veel saadaval, kuid "
+"neid saab selle asemel leida bootstrapi abil."
 
 msgid "Confidence intervals based on %i bootstrap replicates."
-msgstr ""
+msgstr "Usaldusvahemikud põhinevad %i bootstrap-kordusel."
 
 msgid "p"
-msgstr ""
+msgstr "p"
 
 msgid "VS-MPR"
-msgstr ""
+msgstr "VS-MPR"
 
 msgid "Effect size (Fisher's z)"
-msgstr ""
+msgstr "Efekti suurus (Fisheri z)"
 
 msgid "SE Effect size"
-msgstr ""
+msgstr "Efekti suuruse SE"
 
 msgid "Covariance"
-msgstr ""
+msgstr "Kovariatsioon"
 
 msgid "r"
-msgstr ""
+msgstr "r"
 
 msgid "tau B"
-msgstr ""
+msgstr "tau B"
 
 msgid "Variable"
-msgstr ""
+msgstr "Tunnus"
 
 msgid "Kendall's Tau B"
-msgstr ""
+msgstr "Kendalli tau B"
 
 msgid "p-value"
-msgstr ""
+msgstr "p-väärtus"
 
 msgid "Number of observations is < %s."
-msgstr ""
+msgstr "Vaatluste arv on < %s."
 
 msgid "Bootstrapping"
-msgstr ""
+msgstr "Bootstrap"
 
 msgid ""
 "Partial correlation cannot be computed: covariance matrix is computationally "
 "singular."
 msgstr ""
+"Osakorrelatsiooni ei saa arvutada: kovariatsioonimaatriks on arvutuslikult "
+"singulaarne."
 
 msgid "Assumption checks"
-msgstr ""
+msgstr "Eelduste kontroll"
 
 msgid "Shapiro-Wilk Test for Multivariate Normality"
-msgstr ""
+msgstr "Shapiro-Wilki mitmemõõtmelise normaalsuse test"
 
 msgid "Shapiro-Wilk"
-msgstr ""
+msgstr "Shapiro-Wilk"
 
 msgid "Variables"
-msgstr ""
+msgstr "Tunnused"
 
 msgid "Shapiro-Wilk Test for Bivariate Normality"
-msgstr ""
+msgstr "Shapiro-Wilki kahemõõtmelise normaalsuse test"
 
 msgid "Scatter Plots"
-msgstr ""
+msgstr "Hajuvusdiagrammid"
 
 msgid "Correlation plot"
-msgstr ""
+msgstr "Korrelatsioonigraafik"
 
 msgid "Correlation undefined: %s"
-msgstr ""
+msgstr "Korrelatsioon on määramata: %s"
 
 msgid "%1$s%% CI: [%2$s, %3$s]"
-msgstr ""
+msgstr "%1$s%% CI: [%2$s, %3$s]"
 
 msgid ""
 "Plotting not possible:\n"
 " Number of observations is < 3"
 msgstr ""
+"Graafiku joonistamine pole võimalik:\n"
+" vaatluste arv on < 3"
 
 msgid ""
 "Plotting not possible:\n"
 " Number of observations is < 2"
 msgstr ""
+"Graafiku joonistamine pole võimalik:\n"
+" vaatluste arv on < 2"
 
 msgid "Plotting not possible: %s"
-msgstr ""
+msgstr "Graafiku joonistamine pole võimalik: %s"
 
 msgid "Partial Pearson's r"
-msgstr ""
+msgstr "Pearsoni osakorrelatsioon r"
 
 msgid "Partial Spearman's rho"
-msgstr ""
+msgstr "Spearmani osakorrelatsioon rho"
 
 msgid "Partial Kendall's tau B"
-msgstr ""
+msgstr "Kendalli osakorrelatsioon tau B"
 
 msgid "%s heatmap"
-msgstr ""
+msgstr "%s soojuskaart"
 
 msgid "Heatmaps"
-msgstr ""
+msgstr "Soojuskaardid"
 
 msgid "%1$d%% CI: [%2$d, %3$d]"
-msgstr ""
+msgstr "%1$d%% CI: [%2$d, %3$d]"
 
 msgid ""
 "Vovk-Sellke Maximum <em>p</em>-Ratio: Based on the <em>p</em>-value, the "
 "maximum possible odds in favor of H%1$s over H%2$s equals 1/(-e <em>p</em> "
 "log(<em>p</em>)) for <em>p</em> %3$s .37 (Sellke, Bayarri, & Berger, 2001)."
 msgstr ""
+"Vovk-Sellke maksimaalne <em>p</em>-suhe: <em>p</em>-väärtuse põhjal on "
+"suurimad võimalikud šansid H%1$s kasuks võrreldes H%2$s-ga 1/(-e <em>p</em> "
+"log(<em>p</em>)), kui <em>p</em> %3$s 0,37 (Sellke, Bayarri ja Berger, 2001)."
 
 msgid ""
 "Effect size (Fisher's z): For large correlation coeffiecients (> 0.9) and "
 "small sample sizes (< 10), approximation by Fisher's z transformation "
 "becomes less accurate"
 msgstr ""
+"Efekti suurus (Fisheri z): suurte korrelatsioonikordajate (> 0,9) ja "
+"väikeste valimi mahtude (< 10) korral muutub Fisheri z-teisendusel põhinev "
+"lähend ebatäpsemaks"
 
 msgid ""
 "Sellke, T., Bayarri, M. J., & Berger, J. O. (2001). Calibration of p Values "
 "for Testing Precise Null Hypotheses. The American Statistician, 55(1), p. "
 "62-71."
 msgstr ""
+"Sellke, T., Bayarri, M. J., & Berger, J. O. (2001). Calibration of p Values "
+"for Testing Precise Null Hypotheses. The American Statistician, 55(1), p. 62-"
+"71."
 
 msgid "Posterior is too peaked"
-msgstr ""
+msgstr "Järeljaotus on liiga terava tipuga"
 
 msgid "Bayesian Correlation Matrix Plot"
-msgstr ""
+msgstr "Bayesi korrelatsioonimaatriksi graafik"
 
 msgid "Could not compute the posteriors"
-msgstr ""
+msgstr "Järeljaotusi ei õnnestunud arvutada"
 
 msgid "Prior"
-msgstr ""
+msgstr "Eeljaotus"
 
 msgid "Posterior"
-msgstr ""
+msgstr "Järeljaotus"
 
 msgid "%s%% CI:"
-msgstr ""
+msgstr "%s%% CI:"
 
 msgid "Bayesian Correlation Pairwise Plots"
-msgstr ""
+msgstr "Bayesi korrelatsiooni paarikaupa graafikud"
 
 msgid "max %s"
-msgstr ""
+msgstr "max %s"
 
 msgid "%1$s at kappa==%2$s"
-msgstr ""
+msgstr "%1$s, kui kappa==%2$s"
 
 msgid "user prior"
-msgstr ""
+msgstr "kasutaja eeljaotus"
 
 msgid "Stretched beta prior width"
-msgstr ""
+msgstr "Venitatud beetaeeljaotuse laius"
 
 msgid "Linearity Test"
-msgstr ""
+msgstr "Lineaarsuse test"
 
 msgid "Pair"
-msgstr ""
+msgstr "Paar"
 
 msgid ""
 "For each pair A - B, tests if A is better predicted as a linear function of "
@@ -452,235 +483,259 @@ msgid ""
 "with alpha = 1 and beta = 1. Note that since only two models are considered "
 "the model prior is equivalent to a uniform model prior."
 msgstr ""
+"Iga paari A - B puhul testitakse, kas A on paremini prognoositav B lineaarse "
+"funktsioonina, st l := A ~ 1 + B, või B ruutfunktsioonina, st q := A ~ 1 + B "
+"+ B^2.\n"
+"    Kasutatakse Bayesi regressiooni vaikeseadeid, st JZS-eeljaotust, mille "
+"alfa on 0,354, ning mudelite eeljaotusena beetabinoomjaotust parameetritega "
+"alfa = 1 ja beeta = 1. Pange tähele, et kuna vaadeldakse ainult kahte "
+"mudelit, on mudelite eeljaotus samaväärne mudelite ühtlase eeljaotusega."
 
 msgid ""
 "Evidence shown in favor of a linear model (l) against a quadratic model (q)."
-msgstr ""
+msgstr "Näidatud on tõendus lineaarse mudeli (l) kasuks ruutmudeli (q) vastu."
 
 msgid ""
 "Evidence shown in favor of a quadratic model (q) against a linear model (l)."
-msgstr ""
+msgstr "Näidatud on tõendus ruutmudeli (q) kasuks lineaarse mudeli (l) vastu."
 
 msgid ""
 "The Bernoulli family requires the dependent variable to be a factor with 2 "
 "levels."
 msgstr ""
+"Bernoulli jaotuspere nõuab, et sõltuv tunnus oleks kahe tasemega faktor."
 
 msgid ""
 "The Binomial family requires the weights variable (i.e. total number of "
 "trials) to be non-zero."
 msgstr ""
+"Binoomjaotuse pere nõuab, et kaalude tunnus (st katsete koguarv) oleks "
+"nullist erinev."
 
 msgid ""
 "The Binomial family requires the dependent variable (i.e. proportion of "
 "successes) to be between 0 and 1 (inclusive)."
 msgstr ""
+"Binoomjaotuse pere nõuab, et sõltuv tunnus (st õnnestumiste osakaal) oleks "
+"vahemikus 0 kuni 1 (kaasa arvatud)."
 
 msgid ""
 "The Binomial family requires the weights variable (i.e. total number of "
 "trials) to be an integer."
 msgstr ""
+"Binoomjaotuse pere nõuab, et kaalude tunnus (st katsete koguarv) oleks "
+"täisarv."
 
 msgid ""
 "The Gamma family and the Inverse Gaussian family require the dependent "
 "variable to be positive."
 msgstr ""
+"Gammajaotuse pere ja pöördnormaaljaotuse pere nõuavad, et sõltuv tunnus "
+"oleks positiivne."
 
 msgid "The Poisson family requires the dependent variable to be an integer."
-msgstr ""
+msgstr "Poissoni jaotuse pere nõuab, et sõltuv tunnus oleks täisarv."
 
 msgid ""
 "The Gaussian family with the log link requires the dependent variable to be "
 "positive."
 msgstr ""
+"Logaritmilise seosefunktsiooniga normaaljaotuse pere nõuab, et sõltuv tunnus "
+"oleks positiivne."
 
 msgid ""
 "The Gaussian family requires the dependent variable to be a numerical "
 "variable."
-msgstr ""
+msgstr "Normaaljaotuse pere nõuab, et sõltuv tunnus oleks arvuline tunnus."
 
 msgid ""
 "Multinomial logistic regression requires the dependent variable to be a "
 "factor with at least 3 levels."
 msgstr ""
+"Multinomiaalne logistiline regressioon nõuab, et sõltuv tunnus oleks "
+"vähemalt 3 tasemega faktor."
 
 msgid ""
 "Ordinal logistic regression requires the dependent variable to be a factor "
 "with at least 3 levels."
 msgstr ""
+"Ordinaalne logistiline regressioon nõuab, et sõltuv tunnus oleks vähemalt 3 "
+"tasemega faktor."
 
 msgid ""
 "Firth logistic regression requires the dependent variable to be a factor "
 "with 2 levels."
 msgstr ""
+"Firthi logistiline regressioon nõuab, et sõltuv tunnus oleks kahe tasemega "
+"faktor."
 
 msgid "Model Summary"
-msgstr ""
+msgstr "Mudeli kokkuvõte"
 
 msgid "Model Summary - %s"
-msgstr ""
+msgstr "Mudeli kokkuvõte – %s"
 
 msgid "Model"
-msgstr ""
+msgstr "Mudel"
 
 msgid "Deviance"
-msgstr ""
+msgstr "Hälbimus"
 
 msgid "Residual df"
-msgstr ""
+msgstr "Jääkide df"
 
 msgid "AIC"
-msgstr ""
+msgstr "AIC"
 
 msgid "BIC"
-msgstr ""
+msgstr "BIC"
 
 msgid "F"
-msgstr ""
+msgstr "F"
 
 msgid "df"
-msgstr ""
+msgstr "df"
 
 msgid "Null model contains nuisance parameters: %s."
-msgstr ""
+msgstr "Nullmudel sisaldab segavaid parameetreid: %s."
 
 msgid "The F-test uses df and the residual df of %s as its degrees of freedom."
-msgstr ""
+msgstr "F-test kasutab vabadusastmetena df-i ja jääkide df-i %s."
 
 msgid "Model Fit"
-msgstr ""
+msgstr "Mudeli sobitusaste"
 
 msgid "Statistic"
-msgstr ""
+msgstr "Statistik"
 
 msgid "Coefficients"
-msgstr ""
+msgstr "Kordajad"
 
 msgid "Estimate"
-msgstr ""
+msgstr "Hinnang"
 
 msgid "Standard Error"
-msgstr ""
+msgstr "Standardviga"
 
 msgid "Lower Bound"
-msgstr ""
+msgstr "Alumine piir"
 
 msgid "Upper Bound"
-msgstr ""
+msgstr "Ülemine piir"
 
 msgid "%1$s level '%2$s' coded as class 1."
-msgstr ""
+msgstr "Tunnuse %1$s tase '%2$s' on kodeeritud klassiks 1."
 
 msgid "%1$s levels: %2$s. '%3$s' is the reference level."
-msgstr ""
+msgstr "Tunnuse %1$s tasemed: %2$s. '%3$s' on võrdlustase."
 
 msgid "%1$s levels: %2$s. Linear predictors: %3$s."
-msgstr ""
+msgstr "Tunnuse %1$s tasemed: %2$s. Lineaarsed prediktorid: %3$s."
 
 msgid "Diagnostics"
-msgstr ""
+msgstr "Diagnostika"
 
 msgid "Residuals vs. Fitted Plots"
-msgstr ""
+msgstr "Jääkide ja sobitatud väärtuste graafikud"
 
 msgid "Standardized %1s residuals vs. fitted values"
-msgstr ""
+msgstr "Standarditud %1s jäägid vs sobitatud väärtused"
 
 msgid "Standardized %1s residual"
-msgstr ""
+msgstr "Standarditud %1s jääk"
 
 msgid "%1s Residuals vs. Predictor Plots"
-msgstr ""
+msgstr "%1s jääkide ja prediktorite graafikud"
 
 msgid "Standardized %1$s residuals vs. %2$s"
-msgstr ""
+msgstr "Standarditud %1$s jäägid vs %2$s"
 
 msgid "Partial Residual Plots"
-msgstr ""
+msgstr "Osajääkide graafikud"
 
 msgid "Partial residual plot for %1s"
-msgstr ""
+msgstr "Osajääkide graafik: %1s"
 
 msgid "Partial residual for %1s"
-msgstr ""
+msgstr "Osajääk: %1s"
 
 msgid "Plot: Working responses vs. linear predictor"
-msgstr ""
+msgstr "Graafik: töövastused vs lineaarne prediktor"
 
 msgid "Working responses, z"
-msgstr ""
+msgstr "Töövastused, z"
 
 msgid "Outliers Tables"
-msgstr ""
+msgstr "Erindite tabelid"
 
 msgid "Table: Top n outliers based on %1s residuals"
-msgstr ""
+msgstr "Tabel: n suurimat erindit %1s jääkide põhjal"
 
 msgid "Case Number"
-msgstr ""
+msgstr "Vaatluse number"
 
 msgid "Multicollinearity Diagnostics"
-msgstr ""
+msgstr "Multikollineaarsuse diagnostika"
 
 msgid "Tolerance"
-msgstr ""
+msgstr "Tolerants"
 
 msgid "VIF"
-msgstr ""
+msgstr "VIF"
 
 msgid "Estimated Marginal Means and Contrast Analysis"
-msgstr ""
+msgstr "Hinnatud marginaalsed keskmised ja kontrastianalüüs"
 
 msgid "Estimated Marginal Means"
-msgstr ""
+msgstr "Hinnatud marginaalsed keskmised"
 
 msgid "SE"
-msgstr ""
+msgstr "SE"
 
 msgid "Lower"
-msgstr ""
+msgstr "Alumine"
 
 msgid "%s%% CI"
-msgstr ""
+msgstr "%s%% CI"
 
 msgid "Upper"
-msgstr ""
+msgstr "Ülemine"
 
 msgid "t"
-msgstr ""
+msgstr "t"
 
 msgid "z"
-msgstr ""
+msgstr "z"
 
 msgid "Results are on the response scale."
-msgstr ""
+msgstr "Tulemused on vastuse skaalal."
 
 msgid "Results are not on the response scale and might be misleading."
-msgstr ""
+msgstr "Tulemused ei ole vastuse skaalal ja võivad olla eksitavad."
 
 msgid "Contrasts"
-msgstr ""
+msgstr "Kontrastid"
 
 msgid "Odds Ratio"
-msgstr ""
+msgstr "Šansside suhe"
 
 msgid "Ratio"
-msgstr ""
+msgstr "Suhe"
 
 msgid "Brant Test for Proportional Odds Assumption"
-msgstr ""
+msgstr "Branti test proportsionaalsete šansside eelduse kontrollimiseks"
 
 msgid "H0: The proportional odds (parallel lines) assumption holds."
-msgstr ""
+msgstr "H0: proportsionaalsete šansside (paralleelsete joonte) eeldus kehtib."
 
 msgid "The Brant test requires at least one predictor in the model."
-msgstr ""
+msgstr "Branti test nõuab, et mudelis oleks vähemalt üks prediktor."
 
 msgid "The Brant test does not support offset terms."
-msgstr ""
+msgstr "Branti test ei toeta nihkeliikmeid."
 
 msgid "The Brant test does not support weighted models."
-msgstr ""
+msgstr "Branti test ei toeta kaalutud mudeleid."
 
 msgid ""
 "Negative Χ² statistics are computational artifacts. They indicate the "
@@ -688,274 +743,299 @@ msgid ""
 "conditioned, often due to small samples or sparse data. Test results might "
 "be misleading."
 msgstr ""
+"Negatiivsed Χ²-statistikud on arvutuslikud artefaktid. Need näitavad, et "
+"hinnatud kovariatsioonimaatriks ei ole positiivselt poolmääratud või on "
+"halvasti konditsioneeritud, sageli väikeste valimite või hõredate andmete "
+"tõttu. Testi tulemused võivad olla eksitavad."
 
 msgid "ROC curve of %s mostly lying under the diagonal. Switching scores."
-msgstr ""
+msgstr "Tunnuse %s ROC-kõver asub enamasti diagonaali all. Skoorid vahetatakse."
 
 msgid "trying + %s"
-msgstr ""
+msgstr "proovitakse + %s"
 
 msgid "F test assumes 'quasi%s' family"
-msgstr ""
+msgstr "F-test eeldab jaotusperet 'quasi%s'"
 
 msgid "Predictions under BMA"
-msgstr ""
+msgstr "Prognoosid BMA korral"
 
 msgid "Cumulative Probability"
-msgstr ""
+msgstr "Kumulatiivne tõenäosus"
 
 msgid "Model Search Order"
-msgstr ""
+msgstr "Mudelite otsingujärjestus"
 
 msgid "Log(P(data|M))"
-msgstr ""
+msgstr "Log(P(andmed|M))"
 
 msgid "Model Dimension"
-msgstr ""
+msgstr "Mudeli dimensioon"
 
 msgid "Marginal Inclusion Probability"
-msgstr ""
+msgstr "Marginaalne kaasamistõenäosus"
 
 msgid ""
 "Prior\n"
 "Inclusion\n"
 "Probabilities"
 msgstr ""
+"Kaasamise\n"
+"eel-\n"
+"tõenäosused"
 
 msgid ""
 "Stepwise procedures are not supported for models containing factors with "
 "more than 2 levels; retry the analysis using dummy variables"
 msgstr ""
+"Sammuviisilised protseduurid ei ole toetatud mudelite puhul, mis sisaldavad "
+"rohkem kui 2 tasemega faktoreid; korrake analüüsi fiktiivsete tunnustega"
 
 msgid ""
 "Stepwise procedures are not supported for interactions containing more than "
 "1 factor"
 msgstr ""
+"Sammuviisilised protseduurid ei ole toetatud interaktsioonide puhul, mis "
+"sisaldavad rohkem kui 1 faktorit"
 
 msgid ""
 "Error in Stepping Method Criteria: Entry p-value needs to be smaller than "
 "removal p-value"
 msgstr ""
+"Viga sammuviisilise meetodi kriteeriumides: kaasamise p-väärtus peab olema "
+"väiksem kui eemaldamise p-väärtus"
 
 msgid ""
 "Error in Stepping Method Criteria: Entry F-value needs to be larger than "
 "removal F-value"
 msgstr ""
+"Viga sammuviisilise meetodi kriteeriumides: kaasamise F-väärtus peab olema "
+"suurem kui eemaldamise F-väärtus"
 
 msgid "R"
-msgstr ""
+msgstr "R"
 
 msgid "R%s"
-msgstr ""
+msgstr "R%s"
 
 msgid "Adjusted R%s"
-msgstr ""
+msgstr "Korrigeeritud R%s"
 
 msgid "RMSE"
-msgstr ""
+msgstr "RMSE"
 
 msgid "R%s Change"
-msgstr ""
+msgstr "R%s muutus"
 
 msgid "F Change"
-msgstr ""
+msgstr "F muutus"
 
 msgid "df1"
-msgstr ""
+msgstr "df1"
 
 msgid "df2"
-msgstr ""
+msgstr "df2"
 
 msgid "Autocorrelation"
-msgstr ""
+msgstr "Autokorrelatsioon"
 
 msgid "Durbin-Watson"
-msgstr ""
+msgstr "Durbin-Watson"
 
 msgid "p-value for Durbin-Watson test is unavailable for weighted regression."
 msgstr ""
+"Kaalutud regressiooni puhul pole Durbin-Watsoni testi p-väärtus saadaval."
 
 msgid "No covariate could be entered in the model"
-msgstr ""
+msgstr "Ühtegi kovariaati ei saanud mudelisse kaasata"
 
 msgid "ANOVA"
-msgstr ""
+msgstr "ANOVA"
 
 msgid "Sum of Squares"
-msgstr ""
+msgstr "Ruutude summa"
 
 msgid "Mean Square"
-msgstr ""
+msgstr "Keskmine ruut"
 
 msgid "Regression"
-msgstr ""
+msgstr "Regressioon"
 
 msgid "Total"
-msgstr ""
+msgstr "Kokku"
 
 msgid "Unstandardized"
-msgstr ""
+msgstr "Standardimata"
 
 msgid "Standardized"
-msgstr ""
+msgstr "Standarditud"
 
 msgid "%.0f%% CI"
-msgstr ""
+msgstr "%.0f%% CI"
 
 msgid "Collinearity Statistics"
-msgstr ""
+msgstr "Kollineaarsuse statistikud"
 
 msgid ""
 "Standardized coefficients can only be computed for continuous, linear "
 "predictors."
 msgstr ""
+"Standarditud kordajaid saab arvutada ainult pidevate lineaarsete "
+"prediktorite jaoks."
 
 msgid ""
 "Standardized coefficients can only be computed for continuous predictors."
 msgstr ""
+"Standarditud kordajaid saab arvutada ainult pidevate prediktorite jaoks."
 
 msgid ""
 "Missing coefficients are undefined because of singularities. Check the data "
 "for anything out of order!"
 msgstr ""
+"Puuduvad kordajad on singulaarsuste tõttu määramata. Kontrollige, kas "
+"andmetes on midagi korrast ära!"
 
 msgid "Bootstrap Coefficients"
-msgstr ""
+msgstr "Bootstrap-kordajad"
 
 msgid "Bias"
-msgstr ""
+msgstr "Nihe"
 
 msgid "%s%% CI*"
-msgstr ""
+msgstr "%s%% CI*"
 
 msgid "Bootstrapping based on %i replicates."
-msgstr ""
+msgstr "Bootstrap põhineb %i kordusel."
 
 msgid ""
 "Coefficient estimate is based on the median of the bootstrap distribution."
-msgstr ""
+msgstr "Kordaja hinnang põhineb bootstrap-jaotuse mediaanil."
 
 msgid "Bias corrected accelerated."
-msgstr ""
+msgstr "Nihke suhtes korrigeeritud ja kiirendatud."
 
 msgid "Some bootstrap results could not be computed."
-msgstr ""
+msgstr "Mõnda bootstrapi tulemust ei õnnestunud arvutada."
 
 msgid "expecting both arguments to be data.frames"
-msgstr ""
+msgstr "mõlemad argumendid peavad olema data.frame'id"
 
 msgid "Regression Equations"
-msgstr ""
+msgstr "Regressioonivõrrandid"
 
 msgid "Equation"
-msgstr ""
+msgstr "Võrrand"
 
 msgid "Part And Partial Correlations"
-msgstr ""
+msgstr "Semiosa- ja osakorrelatsioonid"
 
 msgid "Partial"
-msgstr ""
+msgstr "Osa-"
 
 msgid "Part"
-msgstr ""
+msgstr "Semiosa-"
 
 msgid "Coefficients Covariance Matrix"
-msgstr ""
+msgstr "Kordajate kovariatsioonimaatriks"
 
 msgid "Collinearity Diagnostics"
-msgstr ""
+msgstr "Kollineaarsuse diagnostika"
 
 msgid "Dimension"
-msgstr ""
+msgstr "Dimensioon"
 
 msgid "Eigenvalue"
-msgstr ""
+msgstr "Omaväärtus"
 
 msgid "Condition Index"
-msgstr ""
+msgstr "Konditsiooniindeks"
 
 msgid "Variance Proportions"
-msgstr ""
+msgstr "Dispersiooni osakaalud"
 
 msgid ""
 "Some collinearity diagnostics could not be computed. This is expected if the "
 "model contains singularities."
 msgstr ""
+"Mõnda kollineaarsuse diagnostikut ei õnnestunud arvutada. See on "
+"ootuspärane, kui mudel sisaldab singulaarsusi."
 
 msgid "Residuals Statistics"
-msgstr ""
+msgstr "Jääkide statistikud"
 
 msgid "Minimum"
-msgstr ""
+msgstr "Miinimum"
 
 msgid "Maximum"
-msgstr ""
+msgstr "Maksimum"
 
 msgid "Mean"
-msgstr ""
+msgstr "Keskmine"
 
 msgid "SD"
-msgstr ""
+msgstr "SD"
 
 msgid "N"
-msgstr ""
+msgstr "N"
 
 msgid "Residuals vs. Dependent"
-msgstr ""
+msgstr "Jäägid vs sõltuv tunnus"
 
 msgid "Residuals"
-msgstr ""
+msgstr "Jäägid"
 
 msgid "Residuals vs. Covariates"
-msgstr ""
+msgstr "Jäägid vs kovariaadid"
 
 msgid "Residuals vs. %s"
-msgstr ""
+msgstr "Jäägid vs %s"
 
 msgid "Cannot plot residuals versus an interaction with a factor."
-msgstr ""
+msgstr "Jääke ei saa joonistada faktorit sisaldava interaktsiooni suhtes."
 
 msgid "Residuals vs. Predicted"
-msgstr ""
+msgstr "Jäägid vs prognoositud väärtused"
 
 msgid "Predicted Values"
-msgstr ""
+msgstr "Prognoositud väärtused"
 
 msgid "Residuals Histogram"
-msgstr ""
+msgstr "Jääkide histogramm"
 
 msgid "Standardized %s"
-msgstr ""
+msgstr "Standarditud %s"
 
 msgid "Q-Q Plot Standardized Residuals"
-msgstr ""
+msgstr "Standarditud jääkide Q-Q graafik"
 
 msgid "Partial plots are not supported for models containing interaction terms"
 msgstr ""
+"Osagraafikud ei ole toetatud mudelite puhul, mis sisaldavad "
+"interaktsiooniliikmeid"
 
 msgid "%1$s vs. %2$s"
-msgstr ""
+msgstr "%1$s vs %2$s"
 
 msgid "Partial plots are not supported for factors"
-msgstr ""
+msgstr "Osagraafikud ei ole faktorite puhul toetatud"
 
 msgid "Residuals %s"
-msgstr ""
+msgstr "Jäägid %s"
 
 msgid "Descriptives"
-msgstr ""
+msgstr "Kirjeldav statistika"
 
 msgid "M%s"
-msgstr ""
+msgstr "M%s"
 
 msgid "Std. Predicted Value"
-msgstr ""
+msgstr "Standarditud prognoositud väärtus"
 
 msgid "Standardized Residuals"
-msgstr ""
+msgstr "Standarditud jäägid"
 
 msgid "%1$s includes %2$s"
-msgstr ""
+msgstr "%1$s sisaldab: %2$s"
 
 msgid ""
 "Vovk-Sellke Maximum <em>p</em>-Ratio: Based on the <em>p</em>-value, the "
@@ -963,139 +1043,151 @@ msgid ""
 "        possible odds in favor of H%1$s over H%2$s equals 1/(-e <em>p</em> "
 "log(<em>p</em>)) for <em>p</em> %3$s .37 (Sellke, Bayarri, & Berger, 2001)."
 msgstr ""
+"Vovk-Sellke maksimaalne <em>p</em>-suhe: <em>p</em>-väärtuse põhjal on "
+"suurimad\n"
+"        võimalikud šansid H%1$s kasuks võrreldes H%2$s-ga 1/(-e <em>p</em> "
+"log(<em>p</em>)), kui <em>p</em> %3$s 0,37 (Sellke, Bayarri ja Berger, 2001)."
 
 msgid ""
 "The intercept model is omitted, as no meaningful information can be shown."
 msgstr ""
+"Vabaliikmega mudel jäetakse välja, sest sellest ei saa näidata sisukat "
+"teavet."
 
 msgid ""
 "There is only an intercept model, no meaningful information can be shown."
-msgstr ""
+msgstr "On ainult vabaliikmega mudel, sisukat teavet ei saa näidata."
 
 msgid "Marginal Effects Plots"
-msgstr ""
+msgstr "Marginaalsete efektide graafikud"
 
 msgid "Marginal effect of %1$s on %2$s"
-msgstr ""
+msgstr "Tunnuse %1$s marginaalne efekt tunnusele %2$s"
 
 msgid "Response Optimizer"
-msgstr ""
+msgstr "Vastuse optimeerija"
 
 msgid "Response Optimizer Settings"
-msgstr ""
+msgstr "Vastuse optimeerija seaded"
 
 msgid "Response"
-msgstr ""
+msgstr "Vastus"
 
 msgid "Goal"
-msgstr ""
+msgstr "Eesmärk"
 
 msgid "Target"
-msgstr ""
+msgstr "Sihtväärtus"
 
 msgid "Weight"
-msgstr ""
+msgstr "Kaal"
 
 msgid "lower and upper bounds and target are"
-msgstr ""
+msgstr "alumine ja ülemine piir ning sihtväärtus on"
 
 msgid "lower and upper bounds are"
-msgstr ""
+msgstr "alumine ja ülemine piir on"
 
 msgid "target is"
-msgstr ""
+msgstr "sihtväärtus on"
 
 msgid "The %s estimated from data."
-msgstr ""
+msgstr "%s andmete põhjal hinnatud."
 
 msgid "Response Optimizer Solution"
-msgstr ""
+msgstr "Vastuse optimeerija lahendus"
 
 msgid "Desirability"
-msgstr ""
+msgstr "Soovitavus"
 
 msgid "%s fit"
-msgstr ""
+msgstr "%s sobitus"
 
 msgid "Optimization Plot"
-msgstr ""
+msgstr "Optimeerimisgraafik"
 
 msgid ""
 "Enter values for all predictors to create an optimization plot with manual "
 "input parameters."
 msgstr ""
+"Käsitsi sisestatud parameetritega optimeerimisgraafiku loomiseks sisestage "
+"väärtused kõigile prediktoritele."
 
 msgid "Enter plausible numeric values for all continuous predictors."
-msgstr ""
+msgstr "Sisestage kõigile pidevatele prediktoritele usutavad arvväärtused."
 
 msgid ""
 "Value '%1$s' is not a valid level for factor '%2$s'. Allowed values: %3$s."
 msgstr ""
+"Väärtus '%1$s' ei ole faktori '%2$s' kehtiv tase. Lubatud väärtused: %3$s."
 
 msgid "Optimization Plot Summary (Manual Predictor Values)"
 msgstr ""
+"Optimeerimisgraafiku kokkuvõte (käsitsi sisestatud prediktorite väärtused)"
 
 msgid "Optimization Plot Summary"
-msgstr ""
+msgstr "Optimeerimisgraafiku kokkuvõte"
 
 msgid ""
 "One or more input parameters for continuous predictors are outside of the "
 "design space. Extrapolation beyond the design space might not be valid."
 msgstr ""
+"Üks või mitu pidevate prediktorite sisendparameetrit on väljaspool "
+"plaaniruumi. Ekstrapoleerimine väljapoole plaaniruumi ei pruugi olla kehtiv."
 
 msgid "Descriptives Plots"
-msgstr ""
+msgstr "Kirjeldavad graafikud"
 
 msgid "The group labels for covariates must be unique."
-msgstr ""
+msgstr "Kovariaatide rühmasildid peavad olema unikaalsed."
 
 msgid "Plotting not possible: fewer than 2 complete observations."
-msgstr ""
+msgstr "Joonistamine pole võimalik: täielikke vaatlusi on vähem kui 2."
 
 msgid "All"
-msgstr ""
+msgstr "Kõik"
 
 msgid "Low"
-msgstr ""
+msgstr "Madal"
 
 msgid "High"
-msgstr ""
+msgstr "Kõrge"
 
 msgid "Medium"
-msgstr ""
+msgstr "Keskmine"
 
 msgid "Med-Low"
-msgstr ""
+msgstr "Keskmisest madalam"
 
 msgid "Med-High"
-msgstr ""
+msgstr "Keskmisest kõrgem"
 
 msgid "Very Low"
-msgstr ""
+msgstr "Väga madal"
 
 msgid "Very High"
-msgstr ""
+msgstr "Väga kõrge"
 
 msgid "G%d"
-msgstr ""
+msgstr "G%d"
 
 msgid "Q%d"
-msgstr ""
+msgstr "Q%d"
 
 msgid "All effects are specified as nuisance"
-msgstr ""
+msgstr "Kõik efektid on määratud segavateks"
 
 msgid "There are nonpositive weights"
-msgstr ""
+msgstr "Leidub mittepositiivseid kaale"
 
 msgid "Posterior Summary"
-msgstr ""
+msgstr "Järeljaotuse kokkuvõte"
 
 msgid "Model Comparison"
-msgstr ""
+msgstr "Mudelite võrdlus"
 
 msgid "Model Comparison - %s"
-msgstr ""
+msgstr "Mudelite võrdlus – %s"
 
 msgid ""
 "The Wilson model prior corresponds to a beta binomial prior with %1$s = 1 "
@@ -1104,6 +1196,11 @@ msgid ""
 "odds scale for each additional \n"
 "covariate added to the model (Consonni et al., 2018; Wilson et al., 2010)."
 msgstr ""
+"Wilsoni mudelite eeljaotus vastab beetabinoomsele eeljaotusele, kus %1$s = 1 "
+"ja %2$s = p * %3$s, ning \n"
+"vastab ligikaudu karistusele log(%3$s + 1) log-šansside skaalal iga "
+"mudelisse lisatud täiendava \n"
+"kovariaadi kohta (Consonni jt, 2018; Wilson jt, 2010)."
 
 msgid ""
 "The Castillo model prior corresponds to a beta binomial prior with %1$s = 1 "
@@ -1111,250 +1208,265 @@ msgid ""
 "for sparse regression when there are more covariates than observations "
 "(Castillo et al., 2015)."
 msgstr ""
+"Castillo mudelite eeljaotus vastab beetabinoomsele eeljaotusele, kus %1$s = "
+"1 ja %2$s = p^u, ning sobib \n"
+"hõreda regressiooni jaoks, kui kovariaate on rohkem kui vaatlusi (Castillo "
+"jt, 2015)."
 
 msgid "B denotes the best model."
-msgstr ""
+msgstr "B tähistab parimat mudelit."
 
 msgid "Models"
-msgstr ""
+msgstr "Mudelid"
 
 msgid "P(M)"
-msgstr ""
+msgstr "P(M)"
 
 msgid "P(M|data)"
-msgstr ""
+msgstr "P(M|andmed)"
 
 msgid "BF<sub>M</sub>"
-msgstr ""
+msgstr "BF<sub>M</sub>"
 
 msgid "All models include %s."
-msgstr ""
+msgstr "Kõik mudelid sisaldavad liiget %s."
 
 msgid ""
 "%sTable displays only a subset of models; to see all models, select \"No\" "
 "under \"Limit No. Models Shown\"."
 msgstr ""
+"%sTabelis on näidatud ainult osa mudelitest; kõigi mudelite nägemiseks "
+"valige valiku \"Piira kuvatavate mudelite arvu\" all \"Ei\"."
 
 msgid "Null model"
-msgstr ""
+msgstr "Nullmudel"
 
 msgid "Null model (incl. %s)"
-msgstr ""
+msgstr "Nullmudel (sh %s)"
 
 msgid "Posterior Summaries of Coefficients"
-msgstr ""
+msgstr "Kordajate järeljaotuste kokkuvõtted"
 
 msgid "BF<sub>inclusion</sub>"
-msgstr ""
+msgstr "BF<sub>inclusion</sub>"
 
 msgid "Log(BF<sub>inclusion</sub>)"
-msgstr ""
+msgstr "Log(BF<sub>inclusion</sub>)"
 
 msgid "%s%% Credible Interval"
-msgstr ""
+msgstr "%s%% usutavusvahemik"
 
 msgid "Coefficient"
-msgstr ""
+msgstr "Kordaja"
 
 msgid "P(incl)"
-msgstr ""
+msgstr "P(incl)"
 
 msgid "P(excl)"
-msgstr ""
+msgstr "P(excl)"
 
 msgid "P(incl|data)"
-msgstr ""
+msgstr "P(incl|andmed)"
 
 msgid "P(excl|data)"
-msgstr ""
+msgstr "P(excl|andmed)"
 
 msgid "<em>Warning.</em>"
-msgstr ""
+msgstr "<em>Hoiatus.</em>"
 
 msgid "Posterior Coefficients with %s%% Credible Interval"
-msgstr ""
+msgstr "Kordajate järeljaotused %s%% usutavusvahemikuga"
 
 msgid "Posterior Log Odds"
-msgstr ""
+msgstr "Logaritmitud järelšansid"
 
 msgid "Cannot display Posterior Log Odds when sampling method is MCMC."
-msgstr ""
+msgstr "Logaritmitud järelšansse ei saa kuvada, kui väljavõtmismeetod on MCMC."
 
 msgid "Residuals vs Fitted"
-msgstr ""
+msgstr "Jäägid vs sobitatud väärtused"
 
 msgid "Model Probabilities"
-msgstr ""
+msgstr "Mudelite tõenäosused"
 
 msgid "Log(P(data|M)) vs. Model Size"
-msgstr ""
+msgstr "Log(P(andmed|M)) vs mudeli suurus"
 
 msgid "Inclusion Probabilities"
-msgstr ""
+msgstr "Kaasamistõenäosused"
 
 msgid "Q-Q Plot"
-msgstr ""
+msgstr "Q-Q graafik"
 
 msgid "Marginal Posterior Distributions"
-msgstr ""
+msgstr "Marginaalsed järeljaotused"
 
 msgid "Parameters estimates and/or credible intervals could not be calculated."
 msgstr ""
+"Parameetrite hinnanguid ja/või usutavusvahemikke ei õnnestunud arvutada."
 
 msgid "Performance Diagnostics"
-msgstr ""
+msgstr "Mudeli kvaliteedi näitajad"
 
 msgid "McFadden R%s"
-msgstr ""
+msgstr "McFaddeni R%s"
 
 msgid "Nagelkerke R%s"
-msgstr ""
+msgstr "Nagelkerke R%s"
 
 msgid "Tjur R%s"
-msgstr ""
+msgstr "Tjuri R%s"
 
 msgid "Cox & Snell R%s"
-msgstr ""
+msgstr "Coxi ja Snelli R%s"
 
 msgid "Standardized%s"
-msgstr ""
+msgstr "Standarditud%s"
 
 msgid "Wald Statistic"
-msgstr ""
+msgstr "Waldi statistik"
 
 msgid "Lower bound"
-msgstr ""
+msgstr "Alumine piir"
 
 msgid "Upper bound"
-msgstr ""
+msgstr "Ülemine piir"
 
 msgid ""
 "Standardized estimates represent estimates where the continuous predictors "
 "are standardized (X-standardization)."
 msgstr ""
+"Standarditud hinnangud on hinnangud, mille puhul pidevad prediktorid on "
+"standarditud (X-standardimine)."
 
 msgid ""
 "Coefficient estimate and robust standard error are based on the median of "
 "the bootstrap distribution."
 msgstr ""
+"Kordaja hinnang ja robustne standardviga põhinevad bootstrap-jaotuse "
+"mediaanil."
 
 msgid "Factor Descriptives"
-msgstr ""
+msgstr "Faktorite kirjeldav statistika"
 
 msgid "Factor"
-msgstr ""
+msgstr "Faktor"
 
 msgid "Confusion matrix"
-msgstr ""
+msgstr "Segadusmaatriks"
 
 msgid "Observed"
-msgstr ""
+msgstr "Vaadeldud"
 
 msgid "%% Correct"
-msgstr ""
+msgstr "%% õigeid"
 
 msgid "Performance metrics"
-msgstr ""
+msgstr "Kvaliteedinäitajad"
 
 msgid "Value"
-msgstr ""
+msgstr "Väärtus"
 
 msgid "Bootstrapping based on %i successful replicates."
-msgstr ""
+msgstr "Bootstrap põhineb %i õnnestunud kordusel."
 
 msgid ""
 "Some confidence intervals could not be computed.\n"
 "Possibly too few bootstrap replicates."
 msgstr ""
+"Mõnda usaldusvahemikku ei saanud arvutada.\n"
+"Võimalik, et bootstrap-kordusi on liiga vähe."
 
 msgid "Diagnostic plots"
-msgstr ""
+msgstr "Diagnostilised graafikud"
 
 msgid "Estimates plots"
-msgstr ""
+msgstr "Hinnangute graafikud"
 
 msgid "Predicted - residuals plot"
-msgstr ""
+msgstr "Prognoositud väärtuste ja jääkide graafik"
 
 msgid "Predictor - residuals plots"
-msgstr ""
+msgstr "Prediktorite ja jääkide graafikud"
 
 msgid "Squared Pearson residuals plot"
-msgstr ""
+msgstr "Pearsoni jääkide ruutude graafik"
 
 msgid "Independent - predicted plots"
-msgstr ""
+msgstr "Sõltumatute tunnuste ja prognoositud väärtuste graafikud"
 
 msgid "Performance plots"
-msgstr ""
+msgstr "Kvaliteedigraafikud"
 
 msgid "ROC plot"
-msgstr ""
+msgstr "ROC-graafik"
 
 msgid "PR plot"
-msgstr ""
+msgstr "PR-graafik"
 
 msgid "Predicted Probability"
-msgstr ""
+msgstr "Prognoositud tõenäosus"
 
 msgid "Squared Pearson Residual"
-msgstr ""
+msgstr "Pearsoni jäägi ruut"
 
 msgid "False positive rate"
-msgstr ""
+msgstr "Valepositiivsete määr"
 
 msgid "True positive rate"
-msgstr ""
+msgstr "Tõeste positiivsete määr"
 
 msgid "Positive predictive value"
-msgstr ""
+msgstr "Positiivne prognoosiväärtus"
 
 msgid "%1$s%% bca%2$s Confidence interval"
-msgstr ""
+msgstr "%1$s%% bca%2$s usaldusvahemik"
 
 msgid "%s%% Confidence interval"
-msgstr ""
+msgstr "%s%% usaldusvahemik"
 
 msgid "%s <br> (odds ratio scale)"
-msgstr ""
+msgstr "%s <br> (šansside suhte skaala)"
 
 msgid "Robust <br> %s"
-msgstr ""
+msgstr "Robustne <br> %s"
 
 msgid "Parameter"
-msgstr ""
+msgstr "Parameeter"
 
 msgid ""
 "Inclusion/exclusion statistics for coefficients within factor(s) %s are the "
 "same as the coefficients are always included or excluded together."
 msgstr ""
+"Faktori(te) %s kordajate kaasamise/väljajätmise statistikud on samad, sest "
+"kordajad kaasatakse või jäetakse välja alati koos."
 
 msgid "DV/Factor Descriptives"
-msgstr ""
+msgstr "Sõltuva tunnuse / faktorite kirjeldav statistika"
 
 msgid "DV/Factor"
-msgstr ""
+msgstr "Sõltuv tunnus / faktor"
 
 msgid "Level"
-msgstr ""
+msgstr "Tase"
 
 msgid "Covariate Descriptives"
-msgstr ""
+msgstr "Kovariaatide kirjeldav statistika"
 
 msgid "Intercept"
-msgstr ""
+msgstr "Vabaliige"
 
 msgid "using the %1$d/%2$d row from a combined fit"
 msgid_plural "using the %1$d/%2$d rows from a combined fit"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "kasutades ühendatud sobituse %1$d/%2$d rida"
+msgstr[1] "kasutades ühendatud sobituse %1$d/%2$d rida"
 
 msgid "The following predictor was considered but not included: %s."
 msgid_plural "The following predictors were considered but not included: %s."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Järgmist prediktorit kaaluti, kuid see jäeti välja: %s."
+msgstr[1] "Järgmisi prediktoreid kaaluti, kuid need jäeti välja: %s."
 
 msgid "Regression Plot"
 msgid_plural "Partial Regression Plot"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Regressioonigraafik"
+msgstr[1] "Osaregressiooni graafik"
