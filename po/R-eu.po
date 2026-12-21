@@ -2,8 +2,9 @@ msgid ""
 msgstr ""
 "Project-Id-Version: jaspRegression 0.95.0\n"
 "POT-Creation-Date: 2026-12-19 02:44\n"
-"PO-Revision-Date: 2025-12-23 10:37+0000\n"
-"Last-Translator: Jose Ramon Rueda <joseramon.rueda@ehu.eus>\n"
+"PO-Revision-Date: 2026-12-22 09:51+0000\n"
+"Last-Translator: Jose Ramon Rueda <joserra@users.noreply.hosted.weblate.org>"
+"\n"
 "Language-Team: Basque <https://hosted.weblate.org/projects/jasp/"
 "jaspregression-r/eu/>\n"
 "Language: eu\n"
@@ -11,7 +12,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.15.1\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 msgid ""
 "For all tests, the alternative hypothesis specifies that the %s is positive."
@@ -116,9 +117,8 @@ msgstr "%s%% KT gorena"
 msgid "Lower %s%% CI"
 msgstr "%s%% KT behekoa"
 
-#, fuzzy
 msgid "Ranks of %s"
-msgstr "%s-ren mailak  ???"
+msgstr "%s-ren mailak"
 
 msgid ""
 "The full model could not be fitted to the data, with the following error "
@@ -198,7 +198,7 @@ msgid "Predicted"
 msgstr "Aurreikusitakoa"
 
 msgid "(Intercept)"
-msgstr "(Ebakidura)  ???"
+msgstr "(Ebakidura) (Intercept)"
 
 msgid "Influential Cases"
 msgstr "Kasu Eragingarriak"
@@ -215,7 +215,6 @@ msgstr "Hondarra"
 msgid "DFBETAS_%1s"
 msgstr "DFBETAS_%1s"
 
-#, fuzzy
 msgid "DFBETAS:Intercept"
 msgstr "DFBETAS:Ebakidura"
 
@@ -262,6 +261,8 @@ msgid ""
 "Brant test failed: An underlying binary model exhibits perfect or near-"
 "perfect prediction."
 msgstr ""
+"Brant probak huts egin du: azpiko eredu bitarrak iragarpen perfektua edo ia "
+"perfektua erakusten du."
 
 msgid "Kendall's Tau"
 msgstr "Kendall-en tau"
@@ -365,9 +366,8 @@ msgstr "Aldagaiak"
 msgid "Shapiro-Wilk Test for Bivariate Normality"
 msgstr "Shapiro-Wilk testa normaltasun bibariablerako"
 
-#, fuzzy
 msgid "Scatter Plots"
-msgstr "Sakabanaketa-grafikoak"
+msgstr "Sakabanatze-Grafikoak"
 
 msgid "Correlation plot"
 msgstr "Korrelazio-grafikoa"
@@ -593,9 +593,8 @@ msgstr "Eredua"
 msgid "Deviance"
 msgstr "Desbideratzea"
 
-#, fuzzy
 msgid "Residual df"
-msgstr "Hondarra"
+msgstr "Hondar ag (askatasun graduak)"
 
 msgid "AIC"
 msgstr "AIC"
@@ -614,9 +613,10 @@ msgstr "Eredu nuluak parametro gogaikarriak????? ditu: %s."
 
 msgid "The F-test uses df and the residual df of %s as its degrees of freedom."
 msgstr ""
+"F-probak %s-ren ag-ak eta hondar-ag-ak erabiltzen ditu askatasun-gradu gisa."
 
 msgid "Model Fit"
-msgstr "Ereduaren doikuntza"
+msgstr "Ereduaren Doikuntza"
 
 msgid "Statistic"
 msgstr "Estatistikoa"
@@ -703,7 +703,7 @@ msgid "Estimated Marginal Means"
 msgstr "Kalkulatutako batez besteko marjinalak"
 
 msgid "SE"
-msgstr "SE"
+msgstr "EE"
 
 msgid "Lower"
 msgstr "Beheko"
@@ -736,19 +736,19 @@ msgid "Ratio"
 msgstr "Ratioa"
 
 msgid "Brant Test for Proportional Odds Assumption"
-msgstr ""
+msgstr "Odds Proportzionalen Hipotesirako Brant-en proba"
 
 msgid "H0: The proportional odds (parallel lines) assumption holds."
-msgstr ""
+msgstr "H0: Odds proportzionalen (lerro paraleloen) hipotesia betetzen da."
 
 msgid "The Brant test requires at least one predictor in the model."
-msgstr ""
+msgstr "Brant probak gutxienez iragarle bat eskatzen du ereduan."
 
 msgid "The Brant test does not support offset terms."
-msgstr ""
+msgstr "Brant probak ez ditu onartzen desplazamendu-terminoak."
 
 msgid "The Brant test does not support weighted models."
-msgstr ""
+msgstr "Brant probak ez ditu eredu haztatuak onartzen."
 
 msgid ""
 "Negative Χ² statistics are computational artifacts. They indicate the "
@@ -756,6 +756,10 @@ msgid ""
 "conditioned, often due to small samples or sparse data. Test results might "
 "be misleading."
 msgstr ""
+"Χ² estatistiko negatiboak konputazio-artefaktuak dira. Kobariantza-matrizea "
+"ez dela positibo erdi-definitua edo gaizki baldintzatuta dagoela adierazten "
+"dute, askotan lagin txikiak edo datu urriak direla eta. Proben emaitzak "
+"engainagarriak izan daitezke."
 
 msgid "ROC curve of %s mostly lying under the diagonal. Switching scores."
 msgstr ""
@@ -881,14 +885,12 @@ msgstr "Estandarizatu gabea"
 msgid "Standardized"
 msgstr "Estandarizatua"
 
-#, fuzzy
 msgid "%.0f%% CI"
 msgstr "%.0f%% KT"
 
 msgid "Collinearity Statistics"
 msgstr "Kolinealtasun Estatistikoak"
 
-#, fuzzy
 msgid ""
 "Standardized coefficients can only be computed for continuous, linear "
 "predictors."
@@ -935,13 +937,11 @@ msgstr "Bootstrap emaitza batzuk ezin izan dira kalkulatu."
 msgid "expecting both arguments to be data.frames"
 msgstr "bi argumentuak data.frames izatea espero da"
 
-#, fuzzy
 msgid "Regression Equations"
-msgstr "Erregresioa"
+msgstr "Erregresio-Ekuazioak"
 
-#, fuzzy
 msgid "Equation"
-msgstr "Ratioa"
+msgstr "Ekuazioa"
 
 msgid "Part And Partial Correlations"
 msgstr "Zati eta Partzial Korrelazioak"
@@ -1001,9 +1001,8 @@ msgstr "Hondarrak vs. Menpekoa"
 msgid "Residuals"
 msgstr "Hondarrak"
 
-#, fuzzy
 msgid "Residuals vs. Covariates"
-msgstr "Hondarrak vs. Kobarianteak  ¿edo koaldagaiak?"
+msgstr "Hondarrak vs. Koaldagaiak"
 
 msgid "Residuals vs. %s"
 msgstr "Hondarrak vs. %s"
@@ -1067,13 +1066,12 @@ msgstr ""
 "                probabilitatea H%2$s-ren aldean 1/(-e <em>p</em> log(<em>p</"
 "em>)) <em>p</em> %3$s .37rako (Sellke, Bayarri, & Berger, 2001)."
 
-#, fuzzy
 msgid ""
 "The intercept model is omitted, as no meaningful information can be shown."
 msgstr ""
-"Ebakidura-eredua ezabatzen da, informazio esanguratsurik ezin baita erakutsi."
+"Ebakidura-eredua ez da erabiltzen, informazio esanguratsurik ezin baita "
+"erakutsi."
 
-#, fuzzy
 msgid ""
 "There is only an intercept model, no meaningful information can be shown."
 msgstr ""
@@ -1087,112 +1085,116 @@ msgid "Marginal effect of %1$s on %2$s"
 msgstr "%1$s-ren eragin marjinala %2$s-ren gainean"
 
 msgid "Response Optimizer"
-msgstr ""
+msgstr "Erantzun-Optimizatzailea"
 
 msgid "Response Optimizer Settings"
-msgstr ""
+msgstr "Erantzun-Optimizatzailearen ezarpenak"
 
 msgid "Response"
-msgstr ""
+msgstr "Erantzuna"
 
 msgid "Goal"
-msgstr ""
+msgstr "Helburua"
 
 msgid "Target"
-msgstr ""
+msgstr "Helburua"
 
 msgid "Weight"
-msgstr ""
+msgstr "Pisua"
 
 msgid "lower and upper bounds and target are"
-msgstr ""
+msgstr "beheko eta goiko mugak eta helburua dira"
 
 msgid "lower and upper bounds are"
-msgstr ""
+msgstr "behe-mugak eta goi-mugak dira"
 
 msgid "target is"
-msgstr ""
+msgstr "helburua da"
 
 msgid "The %s estimated from data."
-msgstr ""
+msgstr "Datuetatik estimatutako %s."
 
 msgid "Response Optimizer Solution"
-msgstr ""
+msgstr "Erantzuna Optimizatzeko Soluzioa"
 
-#, fuzzy
 msgid "Desirability"
-msgstr "Aurreikusitako Probabilitatea"
+msgstr "Desiragarritasuna"
 
 msgid "%s fit"
-msgstr ""
+msgstr "%s egokitze"
 
 msgid "Optimization Plot"
-msgstr ""
+msgstr "Optimizazio-Grafikoa"
 
 msgid ""
 "Enter values for all predictors to create an optimization plot with manual "
 "input parameters."
 msgstr ""
+"Sartu iragarle guztien balioak, eskuz sartutako parametroak dituen "
+"optimizazio-grafiko bat sortzeko."
 
 msgid "Enter plausible numeric values for all continuous predictors."
-msgstr ""
+msgstr "Sartu balio numeriko sinesgarriak iragarle jarraitu guztietarako."
 
 msgid ""
 "Value '%1$s' is not a valid level for factor '%2$s'. Allowed values: %3$s."
 msgstr ""
+"'%1$s' balioa ez da '%2$s' faktorearen maila baliozkoa. Onartutako balioak: "
+"%3$s."
 
 msgid "Optimization Plot Summary (Manual Predictor Values)"
-msgstr ""
+msgstr "Optimizazio-Grafikoaren Laburpena (Iragarle-Valioak Eskuz ezarrita)"
 
 msgid "Optimization Plot Summary"
-msgstr ""
+msgstr "Optimizazio-Grafikoaren Laburpena"
 
 msgid ""
 "One or more input parameters for continuous predictors are outside of the "
 "design space. Extrapolation beyond the design space might not be valid."
 msgstr ""
+"Aldagai iragarle jarraituetarako sarrera-parametro bat edo gehiago diseinu-"
+"eremutik kanpo daude. Diseinu-eremutik haratagoko estrapolazioa baliteke "
+"baliagarria ez izatea."
 
-#, fuzzy
 msgid "Descriptives Plots"
-msgstr "Deskribapenak"
+msgstr "Grafiko Deskriptiboak"
 
 msgid "The group labels for covariates must be unique."
-msgstr ""
+msgstr "Koaldagaien talde-etiketek bakarrak izan behar dute."
 
-#, fuzzy
 msgid "Plotting not possible: fewer than 2 complete observations."
-msgstr "Ezin da grafikoa egin: Behaketa kopurua < 3 da"
+msgstr "Ezin da grafikoa egin: behaketa kopurua < 3 da."
 
 msgid "All"
-msgstr ""
+msgstr "Guztiak"
 
 #, fuzzy
 msgid "Low"
 msgstr "Beheko"
 
 msgid "High"
-msgstr ""
+msgstr "Altua"
 
 msgid "Medium"
-msgstr ""
+msgstr "Ertaina"
 
 msgid "Med-Low"
-msgstr ""
+msgstr "Ertain-Baxua"
 
 msgid "Med-High"
-msgstr ""
+msgstr "Ertain-Altua"
 
 msgid "Very Low"
-msgstr ""
+msgstr "Oso Baxua"
 
 msgid "Very High"
-msgstr ""
+msgstr "Oso Altua"
 
 msgid "G%d"
-msgstr ""
+msgstr "G%d"
 
 msgid "Q%d"
-msgstr ""
+msgstr "Q%d"
 
 #, fuzzy
 msgid "All effects are specified as nuisance"
@@ -1237,7 +1239,7 @@ msgstr ""
 "(Castillo et al., 2015)."
 
 msgid "B denotes the best model."
-msgstr ""
+msgstr "B-k eredu onena adierazten du."
 
 msgid "Models"
 msgstr "Modeloak"
@@ -1479,7 +1481,7 @@ msgid "Covariate Descriptives"
 msgstr "Kobarianteen Deskriptiboak"
 
 msgid "Intercept"
-msgstr "Atzeman"
+msgstr "Ebakidura"
 
 msgid "using the %1$d/%2$d row from a combined fit"
 msgid_plural "using the %1$d/%2$d rows from a combined fit"
@@ -1492,11 +1494,10 @@ msgid_plural "The following predictors were considered but not included: %s."
 msgstr[0] "Hurrengo kobariantea kontuan hartu da baina ez da sartu: %s."
 msgstr[1] "Hurrengo kobarianteak kontuan hartu dira baina ez da sartu: %s."
 
-#, fuzzy
 msgid "Regression Plot"
 msgid_plural "Partial Regression Plot"
-msgstr[0] "Erregresioa"
-msgstr[1] "Erregresioa"
+msgstr[0] "Erregresio Grafikoa"
+msgstr[1] "Erregresio Partzialeko Grafikoa"
 
 #~ msgid "BF<sub>10</sub>"
 #~ msgstr "BF<sub>10</sub>"
