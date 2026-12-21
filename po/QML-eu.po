@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-20 09:10+0000\n"
+"PO-Revision-Date: 2026-12-21 21:56+0000\n"
 "Last-Translator: Jose Ramon Rueda <joserra@users.noreply.hosted.weblate.org>"
 "\n"
 "Language-Team: Basque <https://hosted.weblate.org/projects/jasp/"
@@ -541,10 +541,9 @@ msgctxt "RegressionLinearBayesian|"
 msgid "Median model"
 msgstr "Eredu medianoa"
 
-#, fuzzy
 msgctxt "RegressionLinearBayesian|"
 msgid "Model averaged"
-msgstr "Eredu batez bestekoa-tuta??"
+msgstr "Ereduen bidez batezbestekotua"
 
 msgctxt "RegressionLinearBayesian|"
 msgid "Credible interval"
@@ -1326,10 +1325,9 @@ msgctxt "RegressionLogisticBayesian|"
 msgid "Median model"
 msgstr "Modelo medianoa"
 
-#, fuzzy
 msgctxt "RegressionLogisticBayesian|"
 msgid "Model averaged"
-msgstr "Batez bestekoa-turiko eredua"
+msgstr "Ereduaren batez bestekoa"
 
 msgctxt "RegressionLogisticBayesian|"
 msgid "Credible interval"
@@ -1455,10 +1453,9 @@ msgctxt "RegressionLogisticBayesian|"
 msgid "beta"
 msgstr "beta"
 
-#, fuzzy
 msgctxt "RegressionLogisticBayesian|"
 msgid "s"
-msgstr "s??? k???"
+msgstr "k"
 
 msgctxt "RegressionLogisticBayesian|"
 msgid "Beta-Prime"
