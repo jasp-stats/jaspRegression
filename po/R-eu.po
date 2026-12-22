@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: jaspRegression 0.95.0\n"
 "POT-Creation-Date: 2026-12-19 02:44\n"
-"PO-Revision-Date: 2026-12-22 09:51+0000\n"
+"PO-Revision-Date: 2026-12-23 10:51+0000\n"
 "Last-Translator: Jose Ramon Rueda <joserra@users.noreply.hosted.weblate.org>"
 "\n"
 "Language-Team: Basque <https://hosted.weblate.org/projects/jasp/"
@@ -1168,7 +1168,6 @@ msgstr "Ezin da grafikoa egin: behaketa kopurua < 3 da."
 msgid "All"
 msgstr "Guztiak"
 
-#, fuzzy
 msgid "Low"
 msgstr "Beheko"
 
@@ -1196,14 +1195,12 @@ msgstr "G%d"
 msgid "Q%d"
 msgstr "Q%d"
 
-#, fuzzy
 msgid "All effects are specified as nuisance"
-msgstr "Efektu guztiak eragozpen ???? gisa zehazten dira"
+msgstr "Efektu guztiak efektu perturbador gisa zehazten dira"
 
 msgid "There are nonpositive weights"
 msgstr "Pisu ez-positiboak daude"
 
-#, fuzzy
 msgid "Posterior Summary"
 msgstr "Atzeko Laburpena"
 
@@ -1372,7 +1369,6 @@ msgstr ""
 "Koefizientearen estimazioa eta errore estandar sendoa bootstrap banaketaren "
 "medianan oinarritzen dira."
 
-#, fuzzy
 msgid "Factor Descriptives"
 msgstr "Faktoreen Deskribapenak"
 
@@ -1488,11 +1484,10 @@ msgid_plural "using the %1$d/%2$d rows from a combined fit"
 msgstr[0] "%1$d/%2$d errenkada erabiliz doikuntza konbinatu batetik"
 msgstr[1] "%1$d/%2$d errenkadak erabiliz doikuntza konbinatu batetik"
 
-#, fuzzy
 msgid "The following predictor was considered but not included: %s."
 msgid_plural "The following predictors were considered but not included: %s."
-msgstr[0] "Hurrengo kobariantea kontuan hartu da baina ez da sartu: %s."
-msgstr[1] "Hurrengo kobarianteak kontuan hartu dira baina ez da sartu: %s."
+msgstr[0] "Hurrengo koaldagaia kontuan hartu da baina ez da sartu: %s."
+msgstr[1] "Hurrengo koaldagaiak kontuan hartu dira baina ez da sartu: %s."
 
 msgid "Regression Plot"
 msgid_plural "Partial Regression Plot"
