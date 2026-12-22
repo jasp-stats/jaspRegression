@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-21 21:56+0000\n"
+"PO-Revision-Date: 2026-12-22 22:51+0000\n"
 "Last-Translator: Jose Ramon Rueda <joserra@users.noreply.hosted.weblate.org>"
 "\n"
 "Language-Team: Basque <https://hosted.weblate.org/projects/jasp/"
@@ -331,7 +331,7 @@ msgstr "Kasuak zerrendaka baztertu"
 
 msgctxt "RegressionLinear|"
 msgid "Dependent Variable"
-msgstr "Aldagai mendekoa"
+msgstr "Mendeko Aldagaia"
 
 msgctxt "RegressionLinear|"
 msgid "Method"
@@ -467,7 +467,7 @@ msgstr "Hondarren Grafikoak"
 
 msgctxt "RegressionLinear|"
 msgid "Residuals vs. dependent"
-msgstr "Hondarrak vs. menpekoak"
+msgstr "Hondarrak vs. mendekoak"
 
 msgctxt "RegressionLinear|"
 msgid "Residuals vs. covariates"
@@ -495,7 +495,7 @@ msgstr "Iragarpen-tarteak"
 
 msgctxt "RegressionLinearBayesian|"
 msgid "Dependent Variable"
-msgstr "Menpeko Aldagaia"
+msgstr "Mendeko Aldagaia"
 
 msgctxt "RegressionLinearBayesian|"
 msgid "Covariates"
@@ -759,7 +759,7 @@ msgstr "Tarte sinesgarrirako lagin kopurua"
 
 msgctxt "RegressionLogistic|"
 msgid "Dependent Variable"
-msgstr "Menpeko Aldagaia"
+msgstr "Mendeko Aldagaia"
 
 msgctxt "RegressionLogistic|"
 msgid "Method"
@@ -1035,7 +1035,7 @@ msgstr "Bat ere ez"
 
 msgctxt "GlmInputComponent|"
 msgid "Dependent variable"
-msgstr "Menpeko Aldagaia"
+msgstr "Mendeko Aldagaia"
 
 msgctxt "GlmInputComponent|"
 msgid "Covariates"
@@ -1275,7 +1275,7 @@ msgstr "Erregresio Logistiko Bayesiarra"
 
 msgctxt "RegressionLogisticBayesian|"
 msgid "Dependent Variable"
-msgstr "Menpeko Aldagaia"
+msgstr "Mendeko Aldagaia"
 
 msgctxt "RegressionLogisticBayesian|"
 msgid "Covariates"
@@ -2118,7 +2118,7 @@ msgstr "Suposizioak"
 
 msgctxt "RegressionLinear|"
 msgid "Dependent variable."
-msgstr "Menpeko aldagaia."
+msgstr "Mendeko aldagaia."
 
 msgctxt "RegressionLinear|"
 msgid ""
@@ -2553,7 +2553,7 @@ msgid ""
 "the categorical dependent variable for all levels of the predictor variables "
 "given the reference level of all other factors."
 msgstr ""
-"Grafikoak baldintzatuak dira, aldagai kategoriko menpekoaren probabilitatea "
+"Grafikoak baldintzatuak dira, mendeko aldagai kategorikoaren probabilitatea "
 "erakusten baitute iragarle-aldagaien maila guztietarako, gainerako faktore "
 "guztien erreferentzia-maila emanda."
 
@@ -3464,7 +3464,7 @@ msgstr ""
 
 msgctxt "RegressionLinearBayesian|"
 msgid "Drag the relevant dependent variable(s) to this box."
-msgstr "Arrastatu menpeko aldagai garrantzitsuak kutxa honetara."
+msgstr "Arrastatu mendeko aldagai garrantzitsuak kutxa honetara."
 
 msgctxt "RegressionLinearBayesian|"
 msgid ""
@@ -3607,7 +3607,7 @@ msgid ""
 "are continuous variables that influence the dependent variable but are not "
 "part of the experimental manipulation."
 msgstr ""
-"Kutxa honetan kobariantea den aldagaia hauta daiteke. Kobarianteak menpeko "
+"Kutxa honetan kobariantea den aldagaia hauta daiteke. Kobarianteak mendeko "
 "aldagaian eragina duten aldagai jarraituak dira, baina ez dira manipulazio "
 "esperimentalaren parte."
 
