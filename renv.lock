@@ -4252,7 +4252,7 @@
     },
     "jaspBase": {
       "Package": "jaspBase",
-      "Version": "0.20.9",
+      "Version": "0.20.11",
       "Source": "GitHub",
       "Type": "Package",
       "Title": "JASP Base",
@@ -4280,6 +4280,7 @@
         "R6",
         "Rcpp (>= 0.12.14)",
         "rvg",
+        "splines",
         "svglite",
         "systemfonts",
         "withr"
@@ -4301,8 +4302,8 @@
       "RemoteHost": "api.github.com",
       "RemoteUsername": "jasp-stats",
       "RemoteRepo": "jaspBase",
-      "RemoteRef": "5892ee6c4add9f3094dc8d2f7f4f4f6d21efabd9",
-      "RemoteSha": "5892ee6c4add9f3094dc8d2f7f4f4f6d21efabd9"
+      "RemoteRef": "28478903882c27fe15c8f58f7e53aaa02735518d",
+      "RemoteSha": "28478903882c27fe15c8f58f7e53aaa02735518d"
     },
     "jaspDescriptives": {
       "Package": "jaspDescriptives",
