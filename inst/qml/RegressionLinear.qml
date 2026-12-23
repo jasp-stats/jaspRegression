@@ -56,20 +56,58 @@ Form
 	{
 		title: qsTr("Model"); info: qsTr("Components and model terms.")
 
+		// The terms of the models: every variable as it is or transformed/coded, also with several specifications.
+		Button
+		{
+			text:		termSpecifications.visible ? qsTr("Hide specifications") : qsTr("Specify variables")
+			info:		qsTr("Specify the terms of the models: transform or code each variable, and define a variable several times with different specifications. The terms are then assigned to the models like variables, interactions included.")
+			onClicked:
+			{
+				if (!termSpecifications.active) // models of variables (see below): the intercept becomes a term of each model
+				{
+					const intercept	= interceptTerm.checked ? [[termSpecifications.interceptTerm]] : [],
+						  models	= factors.factorsTerms().map(terms => intercept.concat(terms))
+					termSpecifications.active = true
+					factors.setFactorsTerms(models)
+				}
+				termSpecifications.visible = !termSpecifications.visible
+			}
+		}
+
+		TermsSpecification
+		{
+			id:							termSpecifications
+			name:						"termSpecifications"
+			variables:					["covariates", "factors"]
+			continuousSpecifications:	["default", "offset", "rank", "normalScores"]	// "default": those JASP offers to every analysis
+			categoricalSpecifications:	["default", "indicator"]
+			constantSpecifications:		["offsetConstant"]
+		}
+
 		FactorsForm
 		{
 			id:					factors
 			name:				"modelTerms"
 			info: qsTr("Model terms: The independent variables in the model. By default, all the main effects of the specified independent variables are included in the model. To include interactions, click multiple variables by holding the ctrl/command button while clicking, and drag those into the Model Terms box.")
-			nested:				nested.checked
+			nested:				nested.checked && !termSpecifications.active	// specified models are independent
 			allowInteraction:	true
-			initNumberFactors:	2
+			initNumberFactors:	1		// pilot: one model to start with (more with +)
 			baseName:			"model"
 			baseTitle:			"Model"
-			availableVariablesList.source: ['covariates', 'factors']
+			availableVariablesList.source: termSpecifications.termsSource
 			startIndex:			0
 			availableVariablesListName: "availableTerms"
 			allowedColumns:		[]
+			initialTerms:		termSpecifications.initialTerms
+			termsWithoutInteraction:		termSpecifications.termsWithoutInteraction
+			assignAvailableVariablesToList:	termSpecifications.addingTerm ? -1 : 0 // a new variable goes into the first model, another term of a variable does not
+
+			// Options of before the term specification, or that do not know it (R syntax), have models of variables, and an intercept
+			// for all of them: they keep these until the user specifies the terms.
+			onInitializedChanged:
+				if (initializedWithValue && termSpecifications.active && !termSpecifications.initializedWithValue
+					&& !factorsTerms().some(terms => terms.some(term => term[0] === termSpecifications.interceptTerm)))
+					termSpecifications.active = false
 		}
 
 		CheckBox
@@ -81,9 +119,10 @@ Form
 			visible: 	false
 		}
 
-		CheckBox { name: "interceptTerm"; label: qsTr("Include intercept"); info: qsTr("Include the intercept in the regression model.") ; checked: true }
+		// shown without the term specification only: with it, each model has its own intercept and powers
+		CheckBox { id: interceptTerm; name: "interceptTerm"; visible: !termSpecifications.active; label: qsTr("Include intercept"); info: qsTr("Include the intercept in the regression model.") ; checked: true }
 
-		CheckBox { name: "quadraticTerms"; label: qsTr("Include quadratic terms"); info: qsTr("Include quadratic terms for the covariates in each model.") }
+		CheckBox { name: "quadraticTerms"; visible: !termSpecifications.active; label: qsTr("Include quadratic terms"); info: qsTr("Include quadratic terms for the covariates in each model.") }
 
 	}
 
