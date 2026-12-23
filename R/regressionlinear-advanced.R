@@ -15,11 +15,11 @@
 # along with this program.  If not, see <http://www.gnu.org/licenses/>.
 #
 
-# Term specification of the Model section (FactorsForm `advancedAvailable`): terms are defined once, a variable
+# Term specification of the Model section (TermsSpecification `termSpecifications`): terms are defined once, a variable
 # with a transformation or coding (also several times: x and log(x)), and every model has its own intercept and
-# terms made of them, interactions included. jaspBase::prepareModelTerms() reads it; the models are then
-# independent, so nested-model tests are reported only where the models are nested. Only the Enter method is
-# supported.
+# terms made of them, interactions included. jaspBase::specifiedModelTerms() gives the models their definitions and
+# jaspBase::prepareModelTerms() reads them; the models are then independent, so nested-model tests are reported only
+# where the models are nested. Only the Enter method is supported.
 #
 # Offsets have their coefficient fixed at 1. An offset of a variable is a formula term (`offset(x)`); a constant offset
 # cannot be one, so it is lm()'s `offset` argument and the fit keeps it as attr(fit, "constantOffset"): predict() on new
@@ -162,7 +162,12 @@
 
 # Standardized coefficient of design column `column`: the column's own spread (transformed, coded or a product).
 .linregGetStandardizedCoefficientAdvanced <- function(fit, column, unstandCoeff) {
-  return(unstandCoeff * stats::sd(fit[["x"]][, column]) / stats::sd(stats::model.response(stats::model.frame(fit))))
+
+  # with WLS weights, the weighted spread, as in .linregGetStandardizedCoefficient()
+  weights <- stats::weights(fit)
+  sdFun   <- if (is.null(weights)) stats::sd else function(x) sqrt(sum(weights * (x - stats::weighted.mean(x, weights))^2) / sum(weights))
+
+  return(unstandCoeff * sdFun(fit[["x"]][, column]) / sdFun(stats::model.response(stats::model.frame(fit))))
 }
 
 .linregAddAdvancedChangeFootnotes <- function(summaryTable, model) {

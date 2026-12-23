@@ -17,6 +17,9 @@
 
 RegressionLinearInternal <- function(jaspResults, dataset = NULL, options) {
 
+  # the models have the terms of the term specification by their label: give them their definitions
+  options[["modelTerms"]] <- jaspBase::specifiedModelTerms(options[["modelTerms"]], options, "termSpecifications")
+
   if (.linregIsAdvanced(options)) {
     # every model has its own intercept; the global option now only drives the displays that assume one for all models
     options[["interceptTerm"]]  <- all(vapply(options[["modelTerms"]], function(model) !isFALSE(model[["intercept"]]), logical(1L)))
@@ -229,7 +232,8 @@ RegressionLinearInternal <- function(jaspResults, dataset = NULL, options) {
 .linregGetModelContainer <- function(jaspResults, position) {
   if (is.null(jaspResults[["modelContainer"]])) {
     modelContainer <- createJaspContainer()
-    modelContainer$dependOn(c("dependent", "method", "covariates", "factors", "weights", "modelTerms", "steppingMethodCriteriaType",
+    modelContainer$dependOn(c("dependent", "method", "covariates", "factors", "weights", "modelTerms",
+                              "termSpecifications", "termSpecificationsActive", "steppingMethodCriteriaType",
                               "steppingMethodCriteriaPEntry", "steppingMethodCriteriaPRemoval", "steppingMethodCriteriaFEntry", "steppingMethodCriteriaFRemoval",
                               "interceptTerm", "quadraticTerms", "naAction"))
     modelContainer$position <- position
