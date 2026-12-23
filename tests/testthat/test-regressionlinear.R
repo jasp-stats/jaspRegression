@@ -758,6 +758,45 @@ test_that("VIF is correct when the model contains factors", {
   snapshotTableNode <- results[["results"]][["modelContainer"]][["collection"]][["modelContainer_collinearityTable"]]
   table <- snapshotTableNode[["data"]]
   jaspTools::expect_snapshot_table(snapshotTableNode, "vif-is-correct-when-the-model-contains-factors-collinearity")
+
+  # Verify 1-df covariates report exact VIF = 1 / (1 - R^2) rather than sqrt(VIF),
+  # and multi-df terms report GVIF matching car::vif()[, 1L], RegressionLinear.md, RegressionLogistic, and GLM.
+  fit <- lm(contNormal ~ contcor1 + contcor2 + contGamma + contBinom + facFive + contBinom:facFive + contcor1:facFive, data = testData)
+  expectedVif <- car::vif(fit)[, 1L]
+  coeffRows <- results[["results"]][["modelContainer"]][["collection"]][["modelContainer_coeffTable"]][["data"]]
+  vifs <- setNames(vapply(coeffRows, function(r) if (is.null(r[["VIF"]])) NA_real_ else r[["VIF"]], numeric(1)),
+                   vapply(coeffRows, `[[`, character(1), "name"))
+  tols <- setNames(vapply(coeffRows, function(r) if (is.null(r[["tolerance"]])) NA_real_ else r[["tolerance"]], numeric(1)),
+                   vapply(coeffRows, `[[`, character(1), "name"))
+  expect_equal(vifs[["contcor2"]], 1 / (1 - summary(lm(contcor2 ~ contcor1 + contGamma + contBinom + facFive + contBinom:facFive + contcor1:facFive, data = testData))$r.squared), tolerance = 1e-10)
+  expect_equal(vifs[["contGamma"]], 1 / (1 - summary(lm(contGamma ~ contcor1 + contcor2 + contBinom + facFive + contBinom:facFive + contcor1:facFive, data = testData))$r.squared), tolerance = 1e-10)
+  expect_equal(unname(vifs[c("contcor1", "contcor2", "contGamma", "contBinom (1)", "facFive (2)")]),
+               unname(expectedVif[c("contcor1", "contcor2", "contGamma", "contBinom", "facFive")]),
+               tolerance = 1e-10)
+  expect_equal(unname(tols[c("contcor1", "contcor2", "contGamma", "contBinom (1)", "facFive (2)")]),
+               unname(1 / expectedVif[c("contcor1", "contcor2", "contGamma", "contBinom", "facFive")]),
+               tolerance = 1e-10)
+})
+
+test_that("Durbin-Watson exact p-value converges for N in [60, 99] near DW = 2", {
+  set.seed(1)
+  x <- rnorm(60)
+  y <- 1 + 0.5 * x + rnorm(60)
+  df <- data.frame(x = x, y = y)
+  expectedP <- lmtest::dwtest(lm(y ~ x, data = df), alternative = "two.sided", iterations = 500)$p.value
+
+  options <- initOptsLinReg()
+  options$dependent <- "y"
+  options$covariates <- "x"
+  options$modelTerms <- list(
+    list(components = NULL, name = "model0", title = "Model 0"),
+    list(components = "x", name = "model1", title = "Model 1")
+  )
+  options$residualDurbinWatson <- TRUE
+
+  results <- jaspTools::runAnalysis("RegressionLinear", df, options)
+  summaryRows <- results[["results"]][["modelContainer"]][["collection"]][["modelContainer_summaryTable"]][["data"]]
+  expect_equal(summaryRows[[2]][["DW_p"]], expectedP, tolerance = 1e-4)
 })
 
 test_that("Standardized coefficients use the WLS weights", {

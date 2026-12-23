@@ -171,3 +171,43 @@ test_that("Bootstrapping results match", {
   jaspTools::expect_snapshot_table(snapshotTableNode, "bootstrapping")
 })
 
+test_that("Bootstrapped correlation CIs respect one-sided alternatives", {
+  baseOpts <- jaspTools::analysisOptions("Correlation")
+  baseOpts$pearson <- baseOpts$spearman <- baseOpts$kendallsTauB <- TRUE
+  baseOpts$ci <- TRUE
+  baseOpts$ciBootstrap <- TRUE
+  baseOpts$ciBootstrapSamples <- 100
+  baseOpts$pairwiseDisplay <- TRUE
+  baseOpts$variables <- c("contNormal", "contcor1")
+
+  withr::local_options(jaspLegacyRngKind = FALSE)
+
+  # A 90% one-sided CI bound equals the corresponding 80% two-sided CI bound under identical bootstrap draws.
+  optsTwo <- baseOpts
+  optsTwo$alternative <- "twoSided"
+  optsTwo$ciLevel <- 0.8
+  set.seed(1)
+  resTwo <- jaspTools::runAnalysis("Correlation", "debug.csv", optsTwo)[["results"]][["mainTable"]][["data"]][[1]]
+
+  optsGreater <- baseOpts
+  optsGreater$alternative <- "greater"
+  optsGreater$ciLevel <- 0.9
+  set.seed(1)
+  resGreater <- jaspTools::runAnalysis("Correlation", "debug.csv", optsGreater)[["results"]][["mainTable"]][["data"]][[1]]
+
+  optsLess <- baseOpts
+  optsLess$alternative <- "less"
+  optsLess$ciLevel <- 0.9
+  set.seed(1)
+  resLess <- jaspTools::runAnalysis("Correlation", "debug.csv", optsLess)[["results"]][["mainTable"]][["data"]][[1]]
+
+  for (prefix in c("pearson", "spearman", "kendall")) {
+    loKey <- paste0(prefix, "_lower.ci")
+    hiKey <- paste0(prefix, "_upper.ci")
+    expect_equal(resGreater[[loKey]], resTwo[[loKey]], tolerance = 1e-12)
+    expect_equal(resGreater[[hiKey]], 1)
+    expect_equal(resLess[[loKey]], -1)
+    expect_equal(resLess[[hiKey]], resTwo[[hiKey]], tolerance = 1e-12)
+  }
+})
+
