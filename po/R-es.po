@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: JASP 0.9.2\n"
 "POT-Creation-Date: 2026-12-19 02:44\n"
-"PO-Revision-Date: 2026-12-23 10:51+0000\n"
+"PO-Revision-Date: 2026-12-25 17:51+0000\n"
 "Last-Translator: Jose Ramon Rueda <joserra@users.noreply.hosted.weblate.org>"
 "\n"
 "Language-Team: Spanish <https://hosted.weblate.org/projects/jasp/"
@@ -218,7 +218,7 @@ msgid "Predicted Value"
 msgstr "Valor Predicho"
 
 msgid "Residual"
-msgstr "Error"
+msgstr "Residual"
 
 msgid "DFBETAS_%1s"
 msgstr "DFBETAS_%1s"
@@ -1298,13 +1298,13 @@ msgid "Log(BF<sub>inclusion</sub>)"
 msgstr "Log(FB<sub>inclusión</sub>)"
 
 msgid "%s%% Credible Interval"
-msgstr "Intervalo con el %s%% de Credibilidad"
+msgstr "Intervalo creíble del %s%%"
 
 msgid "Coefficient"
 msgstr "Coeficiente"
 
 msgid "P(incl)"
-msgstr "P(incl)"
+msgstr "P(incluida)"
 
 msgid "P(excl)"
 msgstr "P(excl)"
