@@ -1,7 +1,8 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2025-12-23 10:38+0000\n"
-"Last-Translator: Jose Ramon Rueda <joseramon.rueda@ehu.eus>\n"
+"PO-Revision-Date: 2026-12-22 22:51+0000\n"
+"Last-Translator: Jose Ramon Rueda <joserra@users.noreply.hosted.weblate.org>"
+"\n"
 "Language-Team: Basque <https://hosted.weblate.org/projects/jasp/"
 "jaspregression-qml/eu/>\n"
 "Language: eu\n"
@@ -9,7 +10,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.15.1\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 "X-Qt-Contexts: true\n"
 
 msgctxt "Description|"
@@ -30,7 +31,7 @@ msgstr "Erregresio Lineala"
 
 msgctxt "Description|"
 msgid "Logistic Regression"
-msgstr "Erregresio lineala"
+msgstr "Erregresio Logistikoa"
 
 msgctxt "Description|"
 msgid "Bayesian"
@@ -330,7 +331,7 @@ msgstr "Kasuak zerrendaka baztertu"
 
 msgctxt "RegressionLinear|"
 msgid "Dependent Variable"
-msgstr "Aldagai mendekoa"
+msgstr "Mendeko Aldagaia"
 
 msgctxt "RegressionLinear|"
 msgid "Method"
@@ -466,7 +467,7 @@ msgstr "Hondarren Grafikoak"
 
 msgctxt "RegressionLinear|"
 msgid "Residuals vs. dependent"
-msgstr "Hondarrak vs. menpekoak"
+msgstr "Hondarrak vs. mendekoak"
 
 msgctxt "RegressionLinear|"
 msgid "Residuals vs. covariates"
@@ -494,7 +495,7 @@ msgstr "Iragarpen-tarteak"
 
 msgctxt "RegressionLinearBayesian|"
 msgid "Dependent Variable"
-msgstr "Menpeko Aldagaia"
+msgstr "Mendeko Aldagaia"
 
 msgctxt "RegressionLinearBayesian|"
 msgid "Covariates"
@@ -540,10 +541,9 @@ msgctxt "RegressionLinearBayesian|"
 msgid "Median model"
 msgstr "Eredu medianoa"
 
-#, fuzzy
 msgctxt "RegressionLinearBayesian|"
 msgid "Model averaged"
-msgstr "Eredu batez bestekoa-tuta??"
+msgstr "Ereduen bidez batezbestekotua"
 
 msgctxt "RegressionLinearBayesian|"
 msgid "Credible interval"
@@ -759,7 +759,7 @@ msgstr "Tarte sinesgarrirako lagin kopurua"
 
 msgctxt "RegressionLogistic|"
 msgid "Dependent Variable"
-msgstr "Menpeko Aldagaia"
+msgstr "Mendeko Aldagaia"
 
 msgctxt "RegressionLogistic|"
 msgid "Method"
@@ -1035,7 +1035,7 @@ msgstr "Bat ere ez"
 
 msgctxt "GlmInputComponent|"
 msgid "Dependent variable"
-msgstr "Menpeko Aldagaia"
+msgstr "Mendeko Aldagaia"
 
 msgctxt "GlmInputComponent|"
 msgid "Covariates"
@@ -1275,7 +1275,7 @@ msgstr "Erregresio Logistiko Bayesiarra"
 
 msgctxt "RegressionLogisticBayesian|"
 msgid "Dependent Variable"
-msgstr "Menpeko Aldagaia"
+msgstr "Mendeko Aldagaia"
 
 msgctxt "RegressionLogisticBayesian|"
 msgid "Covariates"
@@ -1325,10 +1325,9 @@ msgctxt "RegressionLogisticBayesian|"
 msgid "Median model"
 msgstr "Modelo medianoa"
 
-#, fuzzy
 msgctxt "RegressionLogisticBayesian|"
 msgid "Model averaged"
-msgstr "Batez bestekoa-turiko eredua"
+msgstr "Ereduaren batez bestekoa"
 
 msgctxt "RegressionLogisticBayesian|"
 msgid "Credible interval"
@@ -1454,10 +1453,9 @@ msgctxt "RegressionLogisticBayesian|"
 msgid "beta"
 msgstr "beta"
 
-#, fuzzy
 msgctxt "RegressionLogisticBayesian|"
 msgid "s"
-msgstr "s??? k???"
+msgstr "k"
 
 msgctxt "RegressionLogisticBayesian|"
 msgid "Beta-Prime"
@@ -2120,7 +2118,7 @@ msgstr "Suposizioak"
 
 msgctxt "RegressionLinear|"
 msgid "Dependent variable."
-msgstr "Menpeko aldagaia."
+msgstr "Mendeko aldagaia."
 
 msgctxt "RegressionLinear|"
 msgid ""
@@ -2555,7 +2553,7 @@ msgid ""
 "the categorical dependent variable for all levels of the predictor variables "
 "given the reference level of all other factors."
 msgstr ""
-"Grafikoak baldintzatuak dira, aldagai kategoriko menpekoaren probabilitatea "
+"Grafikoak baldintzatuak dira, mendeko aldagai kategorikoaren probabilitatea "
 "erakusten baitute iragarle-aldagaien maila guztietarako, gainerako faktore "
 "guztien erreferentzia-maila emanda."
 
@@ -3466,7 +3464,7 @@ msgstr ""
 
 msgctxt "RegressionLinearBayesian|"
 msgid "Drag the relevant dependent variable(s) to this box."
-msgstr "Arrastatu menpeko aldagai garrantzitsuak kutxa honetara."
+msgstr "Arrastatu mendeko aldagai garrantzitsuak kutxa honetara."
 
 msgctxt "RegressionLinearBayesian|"
 msgid ""
@@ -3609,7 +3607,7 @@ msgid ""
 "are continuous variables that influence the dependent variable but are not "
 "part of the experimental manipulation."
 msgstr ""
-"Kutxa honetan kobariantea den aldagaia hauta daiteke. Kobarianteak menpeko "
+"Kutxa honetan kobariantea den aldagaia hauta daiteke. Kobarianteak mendeko "
 "aldagaian eragina duten aldagai jarraituak dira, baina ez dira manipulazio "
 "esperimentalaren parte."
 
