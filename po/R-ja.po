@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: jaspRegression 0.0.0\n"
 "POT-Creation-Date: 2026-12-19 02:44\n"
-"PO-Revision-Date: 2026-11-16 06:38+0000\n"
+"PO-Revision-Date: 2026-12-27 19:19+0000\n"
 "Last-Translator: Koji Kosugi <kosugitti@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Japanese <https://hosted.weblate.org/projects/jasp/"
 "jaspregression-r/ja/>\n"
@@ -11,7 +11,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 2026.12.dev0\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 msgid ""
 "For all tests, the alternative hypothesis specifies that the %s is positive."
@@ -261,6 +261,8 @@ msgid ""
 "Brant test failed: An underlying binary model exhibits perfect or near-"
 "perfect prediction."
 msgstr ""
+"ブラント検定に失敗しました: 基礎となる二値モデルのいずれかで、完全またはほぼ"
+"完全な予測が起きています。"
 
 msgid "Kendall's Tau"
 msgstr "ケンドールのタウ"
@@ -711,20 +713,19 @@ msgid "Ratio"
 msgstr "比"
 
 msgid "Brant Test for Proportional Odds Assumption"
-msgstr ""
+msgstr "比例オッズの仮定のブラント検定"
 
 msgid "H0: The proportional odds (parallel lines) assumption holds."
-msgstr ""
+msgstr "H0: 比例オッズ (平行線) の仮定が成り立つ。"
 
-#, fuzzy
 msgid "The Brant test requires at least one predictor in the model."
-msgstr "モデルに共変量を組み込むことができませんでした"
+msgstr "ブラント検定には、モデルに少なくとも1つの予測変数が必要です。"
 
 msgid "The Brant test does not support offset terms."
-msgstr ""
+msgstr "ブラント検定はオフセット項に対応していません。"
 
 msgid "The Brant test does not support weighted models."
-msgstr ""
+msgstr "ブラント検定は重み付きモデルに対応していません。"
 
 msgid ""
 "Negative Χ² statistics are computational artifacts. They indicate the "
@@ -732,6 +733,9 @@ msgid ""
 "conditioned, often due to small samples or sparse data. Test results might "
 "be misleading."
 msgstr ""
+"負の Χ² 統計量は計算上の産物です。推定された共分散行列が半正定値でないか悪条"
+"件であることを示しており、多くは標本が小さいかデータがまばらなことが原因です"
+"。検定の結果は誤解を招くおそれがあります。"
 
 msgid "ROC curve of %s mostly lying under the diagonal. Switching scores."
 msgstr "%s のROC曲線がほぼ対角線の下にあります。スコアを反転します。"
@@ -1112,42 +1116,40 @@ msgid "Descriptives Plots"
 msgstr "記述統計プロット"
 
 msgid "The group labels for covariates must be unique."
-msgstr ""
+msgstr "共変量の群のラベルは互いに異なっている必要があります。"
 
-#, fuzzy
 msgid "Plotting not possible: fewer than 2 complete observations."
-msgstr "プロットできません：観測数が3未満です"
+msgstr "プロットできません: 欠測のない観測が2つ未満です。"
 
 msgid "All"
-msgstr ""
+msgstr "すべて"
 
-#, fuzzy
 msgid "Low"
-msgstr "下限"
+msgstr "低い"
 
 msgid "High"
-msgstr ""
+msgstr "高い"
 
 msgid "Medium"
-msgstr ""
+msgstr "中程度"
 
 msgid "Med-Low"
-msgstr ""
+msgstr "やや低い"
 
 msgid "Med-High"
-msgstr ""
+msgstr "やや高い"
 
 msgid "Very Low"
-msgstr ""
+msgstr "非常に低い"
 
 msgid "Very High"
-msgstr ""
+msgstr "非常に高い"
 
 msgid "G%d"
-msgstr ""
+msgstr "G%d"
 
 msgid "Q%d"
-msgstr ""
+msgstr "Q%d"
 
 msgid "All effects are specified as nuisance"
 msgstr "すべての効果は妨害要因として指定されています"
