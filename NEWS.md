@@ -21,12 +21,14 @@
 * Bayesian Linear and Logistic Regression: the g-prior now defaults to g = n (the unit-information prior) instead of g = 3, with a choice between g = n and a supplied value. In Bayesian Linear Regression, the g-prior, hyper-g, hyper-g-Laplace, and hyper-g-n priors now each have their own parameter instead of one shared alpha restricted to (2, 4).
 
 ## Added
+* Linear Regression: term specification of the models ("Specify variables" in the Model section): transform or code each variable (logarithms, powers, polynomials, splines, bins, centering, codings, ...), define a variable several times, offsets, and an intercept per model (Enter method).
 * Added a "Descriptives Plots" section to Linear Regression for visualizing predictor–outcome relationships. Continuous predictors on the horizontal axis are shown as scatter plots with regression lines; categorical (or binned continuous) predictors are shown as group-means line plots, with optional "Separate Lines"/"Separate Plots" stratification, configurable scale-predictor grouping (SD or percentile), and confidence intervals.
 * Linear Regression descriptives plots: the labels of the groups that covariates are split into can now be edited ("Group labels"), and the data points in the scatter plot can be hidden ("Show data points", on by default).
 * Logistic Regression and Generalized Linear Model (except Firth logistic regression): the Model Summary table now reports the degrees of freedom of the model comparison (the change in model fit, `df`) next to the (Δ)Χ², analogous to df1 in Linear Regression. The existing column is relabelled "Residual df".
 * Generalized Linear Model: added the Brant test for the proportional odds (parallel lines) assumption in ordinal logistic regression, with an omnibus test and a test per predictor. The test is not available for models with weights or an offset.
 
 ## Fixed
+* Linear Regression: the coefficient covariance matrix lost its first predictor when the intercept was not included.
 * Corrected the Logistic Regression assumptions in the help and info text (frequentist and Bayesian). Removed assumptions that do not apply to logistic regression (normality of residuals, homoscedasticity, a linear dependent-variable/predictor relationship) and now state the actual assumptions: binary outcome, independent observations, linearity of the logit in the continuous predictors, and no multicollinearity.
 * Logistic Regression: with a factor entered before a covariate, the standardized coefficients (also the bootstrapped ones) were shown in the rows of other predictors. Each is now shown in the row of its own predictor ([Issue #4751](https://github.com/jasp-stats/jasp-issues/issues/4751)).
 * Fixed residual export for weighted Bayesian linear regressions using the median-probability model and custom null-model terms.
