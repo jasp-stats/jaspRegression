@@ -360,3 +360,31 @@ test_that("The conditional estimates plot names the dependent variable after log
   testPlot <- results[["state"]][["figures"]][[plotName]][["obj"]]
   expect_identical(deparse1(ggplot2::get_labs(testPlot)[["y"]]), deparse1(expression("P(" * "facGender" ~ "=" ~ "m" * ")")))
 })
+
+test_that("Robust Wald statistic uses robust standard errors", {
+  # Multi-parameter model
+  options <- initClassicalRegressionOptions("RegressionLogistic")
+  options$dependent <- "delivered"
+  options$factors <- "treat"
+  options$covariates <- "quantity"
+  options$modelTerms <- list(
+    list(components = NULL, name = "model0", title = "Model 0"),
+    list(components = list("treat", "quantity"), name = "model1", title = "Model 1")
+  )
+  options$residualCasewiseDiagnostic <- FALSE
+  options$robustSe <- TRUE
+
+  results <- jaspTools::runAnalysis("RegressionLogistic", dataset = santas_log, options)
+  rows <- results[["results"]][["estimatesTable"]][["data"]]
+  expect_length(rows, 4L)
+  for (row in rows) {
+    expect_equal(row[["waldsta"]], row[["zval"]]^2, tolerance = 1e-10)
+    expect_equal(pchisq(row[["waldsta"]], df = row[["walddf"]], lower.tail = FALSE), row[["pval"]], tolerance = 1e-10)
+  }
+
+  # Verify the robust Wald statistic actually differs from the non-robust Wald statistic
+  fit <- glm(delivered ~ treat + quantity, data = santas_log, family = binomial())
+  nonRobustW <- vapply(1:3, function(i) mdscore::wald.test(fit, term = i)$W, numeric(1))
+  robustW <- vapply(rows[2:4], `[[`, numeric(1), "waldsta")
+  expect_false(isTRUE(all.equal(robustW, nonRobustW)))
+})

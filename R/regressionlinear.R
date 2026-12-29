@@ -1213,7 +1213,7 @@ RegressionLinearInternal <- function(jaspResults, dataset = NULL, options) {
     if (weights == "") # if regression is not weighted, calculate p-value with lmtest (car method is unstable)
       # TODO: this can fail when there are many interactions between factors. Do we want to show a footnote about that?
       durbinWatson[["p"]] <- tryCatch(
-        lmtest::dwtest(fit, alternative = c("two.sided"))$p.value,
+        lmtest::dwtest(fit, alternative = c("two.sided"), iterations = 100)$p.value,
         error = function(e) NaN
       )
   }
@@ -1474,7 +1474,7 @@ RegressionLinearInternal <- function(jaspResults, dataset = NULL, options) {
   }
 
   VIF <- if (is.matrix(result)) {
-    result[, 3L]
+    result[, 1L]
   } else {
     result
   }

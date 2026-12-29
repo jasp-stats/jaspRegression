@@ -457,8 +457,10 @@ RegressionLogisticInternal <- function(jaspResults, dataset = NULL, options, ...
         s[2] <- unname(.glmRobustSE(mObj)) # new se
         s[3] <- s[1]/s[2] # new z
         s[4] <- 2*pnorm(-abs(s[3])) # new p
+        waldtest <- s[3]^2
+      } else {
+        waldtest <- .waldTest(mObj, term = 1)
       }
-      waldtest <- .waldTest(mObj, term = 1)
 
       jaspResults[["estimatesTable"]]$addRows(list(
         model   = gettextf("M%s", intToUtf8(0x2080 + midx - 1, multiple = FALSE)),
@@ -484,7 +486,7 @@ RegressionLogisticInternal <- function(jaspResults, dataset = NULL, options, ...
       }
       for (i in seq_along(rn)) {
 
-        waldtest <- .waldTest(mObj, term = i)
+        waldtest <- if (options$robustSe) s[i,3]^2 else .waldTest(mObj, term = i)
         jaspResults[["estimatesTable"]]$addRows(list(
           model   = gettextf("M%s", intToUtf8(0x2080 + midx - 1, multiple = FALSE)),
           param   = .formatTerm(rn[i], mObj),

@@ -1037,6 +1037,19 @@ for sparse regression when there are more covariates than observations (Castillo
     return()
   }
 
+  # Work around BAS 2.1.0 returning all-zero postprobs when method = "BAS" and
+  # force.heredity = TRUE shrinks the model space (e.g., multi-level factors or
+  # interactions with n.models = NULL). Without this, force.heredity.bas() turns
+  # 0/0 into NaN and overwrites the valid probne0 values.
+  if (sum(basGlmObject[["postprobs"]], na.rm = TRUE) <= 0 || any(!is.finite(basGlmObject[["postprobs"]]))) {
+    logPost <- basGlmObject[["logmarg"]] + log(basGlmObject[["priorprobs"]])
+    if (any(is.finite(logPost))) {
+      post <- exp(logPost - max(logPost))
+      basGlmObject[["postprobs"]] <- post / sum(post)
+      basGlmObject[["postprobs.RN"]] <- basGlmObject[["postprobs"]]
+    }
+  }
+
   if (basGlmObject$n.models > 1 && nPreds > 1) # can crash without this check
     basGlmObject <- BAS::force.heredity.bas(basGlmObject)
 
@@ -1216,7 +1229,7 @@ for sparse regression when there are more covariates than observations (Castillo
     nullFormula <- formulas[["nullFormula"]]
 
     nvar <- bayesianLogisticRegModel$n.vars - 1
-    bestmodel <- (0:nvar)[bayesianLogisticRegModel$probne0 > 0.5]
+    bestmodel <- which(bayesianLogisticRegModel$probne0 > 0.5) - 1L
     models <- rep(0, nvar + 1)
     models[bestmodel + 1] <- 1
     bayesianLogisticRegModel <- BAS::bas.glm(formula = modelFormula,
