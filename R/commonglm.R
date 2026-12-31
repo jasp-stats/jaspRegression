@@ -335,6 +335,42 @@
   }
 }
 
+# Translate whole labels while retaining residual type identifiers for computation.
+.glmResidualLabel <- function(residType, label, predictor = NULL) {
+  return(switch(label,
+    qq = switch(residType,
+      "deviance" = gettext("Q-Q plot: Standardized deviance residuals"),
+      "Pearson" = gettext("Q-Q plot: Standardized Pearson residuals"),
+      "quantile" = gettext("Q-Q plot: Standardized quantile residuals")
+    ),
+    fitted = switch(residType,
+      "deviance" = gettext("Standardized deviance residuals vs. fitted values"),
+      "Pearson" = gettext("Standardized Pearson residuals vs. fitted values"),
+      "quantile" = gettext("Standardized quantile residuals vs. fitted values")
+    ),
+    axis = switch(residType,
+      "deviance" = gettext("Standardized deviance residual"),
+      "Pearson" = gettext("Standardized Pearson residual"),
+      "quantile" = gettext("Standardized quantile residual")
+    ),
+    predictorContainer = switch(residType,
+      "deviance" = gettext("Deviance Residuals vs. Predictor Plots"),
+      "Pearson" = gettext("Pearson Residuals vs. Predictor Plots"),
+      "quantile" = gettext("Quantile Residuals vs. Predictor Plots")
+    ),
+    predictor = switch(residType,
+      "deviance" = gettextf("Standardized deviance residuals vs. %1$s", predictor),
+      "Pearson" = gettextf("Standardized Pearson residuals vs. %1$s", predictor),
+      "quantile" = gettextf("Standardized quantile residuals vs. %1$s", predictor)
+    ),
+    outlier = switch(residType,
+      "quantile" = gettext("Table: Top n outliers based on quantile residuals"),
+      "standardized deviance" = gettext("Table: Top n outliers based on standardized deviance residuals"),
+      "studentized deviance" = gettext("Table: Top n outliers based on studentized deviance residuals")
+    )
+  ))
+}
+
 # Plots: Residuals Q-Q
 .glmPlotResQQ <- function(jaspResults, dataset, options, ready, position) {
 
@@ -357,7 +393,7 @@
       if (options[[plotNames[[i]]]]) {
         .glmCreatePlotPlaceholder(glmPlotResQQContainer,
                                   index = plotNames[[i]],
-                                  title = gettextf("Q-Q plot: Standardized %1s residuals", residNames[[i]]))
+                                  title = .glmResidualLabel(residNames[[i]], "qq"))
 
         .glmInsertPlot(glmPlotResQQContainer[[plotNames[[i]]]],
                        .glmFillPlotResQQ,
@@ -794,24 +830,24 @@
 
   tableOptionToColName <- function(x) {
     switch(x,
-           "dfbetas"  = "DFBETAS",
-           "dffits"   = "DFFITS",
-           "covarianceRatio" = "Covariance Ratio",
-           "cooksDistance"   = "Cook's Distance",
-           "leverage" = "Leverage",
-           "mahalanobis" = "Mahalanobis")
+           "dfbetas"  = gettext("DFBETAS"),
+           "dffits"   = gettext("DFFITS"),
+           "covarianceRatio" = gettext("Covariance Ratio"),
+           "cooksDistance"   = gettext("Cook's Distance"),
+           "leverage" = gettext("Leverage"),
+           "mahalanobis" = gettext("Mahalanobis"))
   }
 
   if (is.null(model)) {
     for (option in tableOptionsClicked) {
       colTitle    <- tableOptionToColName(option)
-      influenceTable$addColumnInfo(name = option, title = gettext(colTitle), type = "number")
+      influenceTable$addColumnInfo(name = option, title = colTitle, type = "number")
     }
   } else {
 
 
     depType <- if (is.numeric(dataset[[options[["dependent"]]]]))  "number" else "string"
-    influenceTable$addColumnInfo(name = "caseN", title = "Case Number", type = "integer")
+    influenceTable$addColumnInfo(name = "caseN", title = gettext("Case Number"), type = "integer")
     influenceTable$addColumnInfo(name = "stdResidual", title = gettext("Std. Residual"),   type = "number", format = "dp:3")
     influenceTable$addColumnInfo(name = "dependent",   title = options$dependent,          type = depType)
     influenceTable$addColumnInfo(name = "predicted",   title = gettext("Predicted Value"), type = "number")
@@ -834,7 +870,7 @@
       } else {
         colNameList <- c(colNameList, option)
         colTitle    <- tableOptionToColName(option)
-        influenceTable$addColumnInfo(name = option, title = gettext(colTitle), type = "number")
+        influenceTable$addColumnInfo(name = option, title = colTitle, type = "number")
       }
     }
 

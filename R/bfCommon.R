@@ -102,11 +102,10 @@ hypMinSided <- c("less", "minSided",
   # message <- NULL
 
   if (analysis=="correlation") {
-    effectSize <- "correlation"
     if (alternative=="greater") {
-      message <- gettextf("For all tests, the alternative hypothesis specifies that the %s is positive.", effectSize)
+      message <- gettext("For all tests, the alternative hypothesis specifies that the correlation is positive.")
     } else if (alternative=="less") {
-      message <- gettextf("For all tests, the alternative hypothesis specifies that the %s is negative.", effectSize)
+      message <- gettext("For all tests, the alternative hypothesis specifies that the correlation is negative.")
     }
   }
 

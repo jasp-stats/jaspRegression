@@ -27,6 +27,7 @@
 * Generalized Linear Model: added the Brant test for the proportional odds (parallel lines) assumption in ordinal logistic regression, with an omnibus test and a test per predictor. The test is not available for models with weights or an offset.
 
 ## Fixed
+* Translate complete correlation footnotes and GLM residual labels, expose influence-diagnostic captions to extraction, and preserve predictor names and numerical labels.
 - Localize regression plot and optimization presentation labels.
 - Preserve formatted correlation interval bounds with string placeholders.
 

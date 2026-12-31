@@ -1303,7 +1303,7 @@ RegressionLogisticInternal <- function(jaspResults, dataset = NULL, options, ...
                                       y = gettext("Positive predictive value")))
 
   if(isTRUE(addCutoffLabels)) p <- p +
-    ggrepel::geom_text_repel(mapping = ggplot2::aes(label = gettext(as.character(z))),
+    ggrepel::geom_text_repel(mapping = ggplot2::aes(label = as.character(z)),
                              nudge_y = 0.02,
                              point.padding = 0.5,
                              size = 6)
