@@ -401,7 +401,7 @@ GeneralizedLinearModelInternal <- function(jaspResults, dataset = NULL, options,
   estimatesTable$addColumnInfo(name = "param",    title = "", type = "string")
   estimatesTable$addColumnInfo(name = "est",      title = gettext("Estimate"), type = "number")
   estimatesTable$addColumnInfo(name = "se",       title = gettext("Standard Error"), type = "number")
-  estimatesTable$addColumnInfo(name = "testStat", title = gettext(testStat), type = "number")
+  estimatesTable$addColumnInfo(name = "testStat", title = testStat, type = "number")
   estimatesTable$addColumnInfo(name = "pval",     title = gettext("p"), type = "pvalue")
 
   if (options[["coefficientCi"]]) {
@@ -535,7 +535,7 @@ GeneralizedLinearModelInternal <- function(jaspResults, dataset = NULL, options,
       if (options[[plotNames[[i]]]]) {
         .glmCreatePlotPlaceholder(glmPlotResVsFittedContainer,
                                   index = plotNames[[i]],
-                                  title = gettextf("Standardized %1s residuals vs. fitted values", residNames[[i]]))
+                                  title = .glmResidualLabel(residNames[[i]], "fitted"))
 
         .glmInsertPlot(glmPlotResVsFittedContainer[[plotNames[[i]]]],
                        .glmFillPlotResVsFitted,
@@ -572,7 +572,7 @@ GeneralizedLinearModelInternal <- function(jaspResults, dataset = NULL, options,
                                                x = fittedY)) +
     jaspGraphs::geom_point() + #this is prettier: size = 4, shape = 1
     ggplot2::xlab(xlabText) +
-    ggplot2::ylab(gettextf("Standardized %1s residual", residType)) +
+    ggplot2::ylab(.glmResidualLabel(residType, "axis")) +
     ggplot2::geom_smooth(formula = y ~ x, se = FALSE,
                          size = 0.6,
                          method = "loess",
@@ -602,7 +602,7 @@ GeneralizedLinearModelInternal <- function(jaspResults, dataset = NULL, options,
 
   predictors <- c(options[["covariates"]], options[["factors"]])
 
-  glmPlotResVsPredictorContainer <- createJaspContainer(gettextf("%1s Residuals vs. Predictor Plots", .capitalize(residType)))
+  glmPlotResVsPredictorContainer <- createJaspContainer(.glmResidualLabel(residType, "predictorContainer"))
   glmPlotResVsPredictorContainer$dependOn(optionsFromObject = jaspResults[["modelSummary"]],
                                           options           = c(plotType, "seed", "setSeed"))
   glmPlotResVsPredictorContainer$position <- position
@@ -614,7 +614,7 @@ GeneralizedLinearModelInternal <- function(jaspResults, dataset = NULL, options,
     for (predictor in predictors) {
       .glmCreatePlotPlaceholder(glmPlotResVsPredictorContainer,
                                 index = predictor,
-                                title = gettextf("Standardized %1$s residuals vs. %2$s", residType, predictor))
+                                title = .glmResidualLabel(residType, "predictor", predictor))
 
       .glmInsertPlot(glmPlotResVsPredictorContainer[[predictor]],
                      .glmFillPlotResVsPredictor,
@@ -650,8 +650,8 @@ GeneralizedLinearModelInternal <- function(jaspResults, dataset = NULL, options,
                                data = d) +
       ggplot2::geom_boxplot() +
       jaspGraphs::geom_point() +
-      ggplot2::xlab(gettext(predictor)) +
-      ggplot2::ylab(gettextf("Standardized %1s residual", residType)) +
+      ggplot2::xlab(predictor) +
+      ggplot2::ylab(.glmResidualLabel(residType, "axis")) +
       ggplot2::scale_y_continuous(breaks = yBreaks, limits = yLimits) +
       jaspGraphs::geom_rangeframe() +
       jaspGraphs::themeJaspRaw()
@@ -665,8 +665,8 @@ GeneralizedLinearModelInternal <- function(jaspResults, dataset = NULL, options,
                            size = 0.6,
                            method = "loess",
                            method.args = list(degree = 1, family = "symmetric")) +
-      ggplot2::xlab(gettext(predictor)) +
-      ggplot2::ylab(gettextf("Standardized %1s residual", residType)) +
+      ggplot2::xlab(predictor) +
+      ggplot2::ylab(.glmResidualLabel(residType, "axis")) +
       ggplot2::scale_x_continuous(breaks = xBreaks, limits = xLimits) +
       ggplot2::scale_y_continuous(breaks = yBreaks, limits = yLimits) +
       jaspGraphs::geom_rangeframe() +
@@ -734,7 +734,7 @@ GeneralizedLinearModelInternal <- function(jaspResults, dataset = NULL, options,
                                data = d) +
       ggplot2::geom_boxplot() +
       jaspGraphs::geom_point() +
-      ggplot2::xlab(gettext(predictor)) +
+      ggplot2::xlab(predictor) +
       ggplot2::ylab(gettextf("Partial residual for %1s", predictor)) +
       ggplot2::scale_y_continuous(breaks = yBreaks, limits = yLimits) +
       jaspGraphs::geom_rangeframe() +
@@ -749,7 +749,7 @@ GeneralizedLinearModelInternal <- function(jaspResults, dataset = NULL, options,
                            size = 0.6,
                            method = "loess",
                            method.args = list(degree = 1, family = "symmetric")) +
-      ggplot2::xlab(gettext(predictor)) +
+      ggplot2::xlab(predictor) +
       ggplot2::ylab(gettextf("Partial residual for %1s", predictor)) +
       ggplot2::scale_x_continuous(breaks = xBreaks, limits = xLimits) +
       ggplot2::scale_y_continuous(breaks = yBreaks, limits = yLimits) +
@@ -846,7 +846,7 @@ GeneralizedLinearModelInternal <- function(jaspResults, dataset = NULL, options,
     jaspResults[["diagnosticsContainer"]][["outlierTables"]]     <- glmOutlierTablesContainer
   }
 
-  outlierTable <- createJaspTable(gettextf("Table: Top n outliers based on %1s residuals", residType))
+  outlierTable <- createJaspTable(.glmResidualLabel(residType, "outlier"))
   outlierTable$dependOn(optionsFromObject   = jaspResults[["modelSummary"]],
                         options             = c(optionName, optionTopN, "seed", "setSeed"))
   outlierTable$showSpecifiedColumnsOnly <- TRUE
