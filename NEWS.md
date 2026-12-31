@@ -27,6 +27,9 @@
 * Generalized Linear Model: added the Brant test for the proportional odds (parallel lines) assumption in ordinal logistic regression, with an omnibus test and a test per predictor. The test is not available for models with weights or an offset.
 
 ## Fixed
+- Localize regression plot and optimization presentation labels.
+- Preserve formatted correlation interval bounds with string placeholders.
+
 * Corrected the Logistic Regression assumptions in the help and info text (frequentist and Bayesian). Removed assumptions that do not apply to logistic regression (normality of residuals, homoscedasticity, a linear dependent-variable/predictor relationship) and now state the actual assumptions: binary outcome, independent observations, linearity of the logit in the continuous predictors, and no multicollinearity.
 * Logistic Regression: with a factor entered before a covariate, the standardized coefficients (also the bootstrapped ones) were shown in the rows of other predictors. Each is now shown in the row of its own predictor ([Issue #4751](https://github.com/jasp-stats/jasp-issues/issues/4751)).
 * Fixed residual export for weighted Bayesian linear regressions using the median-probability model and custom null-model terms.

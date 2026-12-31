@@ -1556,7 +1556,7 @@ CorrelationInternal <- function(jaspResults, dataset, options){
         CIhigh <- formatC(round(ctest$conf.int[2],3), format = "f", digits = 3)
 
         if(length(p)>0){
-            p <- p + ggplot2::geom_text(data = data.frame(x = 1, y = 1.2), mapping = ggplot2::aes(x = x, y = y, label = gettextf("%1$d%% CI: [%2$d, %3$d]", 100 * confidenceInterval, CIlow, CIhigh)), size = 5)
+            p <- p + ggplot2::geom_text(data = data.frame(x = 1, y = 1.2), mapping = ggplot2::aes(x = x, y = y, label = gettextf("%1$s%% CI: [%2$s, %3$s]", 100 * confidenceInterval, CIlow, CIhigh)), size = 5)
         }
 
     }

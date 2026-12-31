@@ -2627,7 +2627,10 @@ RegressionLinearInternal <- function(jaspResults, dataset = NULL, options) {
   tb1$position <- 1
   roContainer[["settingsTable"]] <- tb1
 
-  goalDisplay <- paste0(toupper(substr(goal, 1, 1)), substr(goal, 2, nchar(goal)))
+  goalDisplay <- switch(goal,
+                        "maximize" = gettext("Maximize"),
+                        "minimize" = gettext("Minimize"),
+                        "target" = gettext("Target"))
   displayLb <- if (goal == "minimize") NA else lb
   displayUb <- if (goal == "maximize") NA else ub
 

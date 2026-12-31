@@ -428,12 +428,12 @@
 
 .constInfoTransName <- function(family) {
   switch(family,
-         "bernoulli" = expression(sin^-1 * sqrt("Fitted values")),
-         "binomial" = expression(sin^-1 * sqrt("Fitted values")),
-         "poisson" = expression(sqrt("Fitted values")),
-         "Gamma" = expression(log("Fitted values")),
-         "inverse.gaussian" = expression(1/sqrt("Fitted Values")),
-         "gaussian" = "Fitted values")
+         "bernoulli" = bquote(sin^-1 * sqrt(.(gettext("Fitted values")))),
+         "binomial" = bquote(sin^-1 * sqrt(.(gettext("Fitted values")))),
+         "poisson" = bquote(sqrt(.(gettext("Fitted values")))),
+         "Gamma" = bquote(log(.(gettext("Fitted values")))),
+         "inverse.gaussian" = bquote(1/sqrt(.(gettext("Fitted values")))),
+         "gaussian" = gettext("Fitted values"))
 }
 
 .capitalize <- function(x) {
