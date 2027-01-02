@@ -2,9 +2,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: JASP 0.9.2\n"
 "POT-Creation-Date: 2026-12-19 02:44\n"
-"PO-Revision-Date: 2026-12-25 17:51+0000\n"
-"Last-Translator: Jose Ramon Rueda <joserra@users.noreply.hosted.weblate.org>"
-"\n"
+"PO-Revision-Date: 2026-12-28 18:43+0000\n"
+"Last-Translator: ecadrian <ecadrian@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Spanish <https://hosted.weblate.org/projects/jasp/"
 "jaspregression-r/es/>\n"
 "Language: es\n"
@@ -212,7 +211,7 @@ msgid "Influential Cases"
 msgstr "Casos influyentes"
 
 msgid "Std. Residual"
-msgstr "Error Típico"
+msgstr "Error típico"
 
 msgid "Predicted Value"
 msgstr "Valor Predicho"
@@ -377,7 +376,7 @@ msgid "Shapiro-Wilk Test for Bivariate Normality"
 msgstr "Contraste de Shapiro-Wilk para la Normalidad Bivariante"
 
 msgid "Scatter Plots"
-msgstr "Gráficos de dispersión"
+msgstr "Gráficos de Dispersión"
 
 msgid "Correlation plot"
 msgstr "Gráfico de correlación"
@@ -595,7 +594,7 @@ msgstr ""
 "factor con al menos 2 niveles."
 
 msgid "Model Summary"
-msgstr "Resumen del Modelo"
+msgstr "Resumen del modelo"
 
 msgid "Model Summary - %s"
 msgstr "Resumen del Modelo - %s"
@@ -639,10 +638,10 @@ msgid "Coefficients"
 msgstr "Coeficientes"
 
 msgid "Estimate"
-msgstr "Estimar"
+msgstr "Estimación"
 
 msgid "Standard Error"
-msgstr "Error Típico"
+msgstr "Error típico"
 
 msgid "Lower Bound"
 msgstr "Límite inferior"
@@ -723,7 +722,7 @@ msgid "Lower"
 msgstr "Inferior"
 
 msgid "%s%% CI"
-msgstr "IC del %s%%"
+msgstr "IC do %s%%"
 
 msgid "Upper"
 msgstr "Superior"
@@ -745,7 +744,7 @@ msgid "Contrasts"
 msgstr "Contrastes"
 
 msgid "Odds Ratio"
-msgstr "Razón de Probabilidades"
+msgstr "Razón de Odds"
 
 msgid "Ratio"
 msgstr "Proporción"
@@ -757,13 +756,13 @@ msgid "H0: The proportional odds (parallel lines) assumption holds."
 msgstr "H0: Se cumple el supuesto de odds proporcionales (líneas paralelas)."
 
 msgid "The Brant test requires at least one predictor in the model."
-msgstr "La prueba de Brant requiere al menos un predictor en el modelo."
+msgstr "El contraste de Brant requiere al menos un predictor en el modelo."
 
 msgid "The Brant test does not support offset terms."
-msgstr "La prueba de Brant no admite términos de desplazamiento."
+msgstr "El contraste de Brant no admite términos de desplazamiento."
 
 msgid "The Brant test does not support weighted models."
-msgstr "La prueba de Brant no admite modelos ponderados."
+msgstr "El contraste de Brant no admite modelos ponderados."
 
 msgid ""
 "Negative Χ² statistics are computational artifacts. They indicate the "
@@ -1017,7 +1016,7 @@ msgid "Residuals vs. Dependent"
 msgstr "Errores vs. Dependiente"
 
 msgid "Residuals"
-msgstr "Residuos"
+msgstr "Errores"
 
 msgid "Residuals vs. Covariates"
 msgstr "Errores vs. Covariables"
@@ -1030,7 +1029,7 @@ msgstr ""
 "No se pueden representar los errores frente a una interacción con un factor."
 
 msgid "Residuals vs. Predicted"
-msgstr "Residuos frente a valores predichos"
+msgstr "Errores vs. Predichos"
 
 msgid "Predicted Values"
 msgstr "Valores Predichos"
@@ -1042,7 +1041,7 @@ msgid "Standardized %s"
 msgstr "%s tipificado"
 
 msgid "Q-Q Plot Standardized Residuals"
-msgstr "Gráfico Q-Q de Residuos Estandarizados"
+msgstr "Gráfico Q-Q de errores tipificados"
 
 msgid "Partial plots are not supported for models containing interaction terms"
 msgstr ""
