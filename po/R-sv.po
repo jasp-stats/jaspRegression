@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: jaspRegression 0.96.5\n"
 "POT-Creation-Date: 2026-12-19 02:44\n"
-"PO-Revision-Date: 2027-01-02 11:20+0000\n"
+"PO-Revision-Date: 2027-01-02 11:28+0000\n"
 "Last-Translator: Daniel Nylander "
 "<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/jasp/"
@@ -1259,25 +1259,25 @@ msgid "Posterior Summaries of Coefficients"
 msgstr "Posteriorsammanfattningar av koefficienter"
 
 msgid "BF<sub>inclusion</sub>"
-msgstr "BF<sub>inkludering</sub>"
+msgstr "Posteriorodds<sub>inklusion</sub>"
 
 msgid "Log(BF<sub>inclusion</sub>)"
 msgstr "Log(BF<sub>inklusion</sub>)"
 
 msgid "%s%% Credible Interval"
-msgstr "%s %% trovärdighetsintervall"
+msgstr "%s %% kredibilitetsintervall"
 
 msgid "Coefficient"
 msgstr "Koefficient"
 
 msgid "P(incl)"
-msgstr "P(inkl)"
+msgstr "P(inklusion)"
 
 msgid "P(excl)"
 msgstr "P(exkl)"
 
 msgid "P(incl|data)"
-msgstr "P(inkl|data)"
+msgstr "P(inklusion|data)"
 
 msgid "P(excl|data)"
 msgstr "P(exkl|data)"
