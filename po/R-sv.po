@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: jaspRegression 0.96.5\n"
 "POT-Creation-Date: 2026-12-19 02:44\n"
-"PO-Revision-Date: 2027-01-02 09:10+0000\n"
+"PO-Revision-Date: 2027-01-02 09:15+0000\n"
 "Last-Translator: Daniel Nylander "
 "<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/jasp/"
@@ -32,7 +32,7 @@ msgid "Bayes Factor Robustness Check"
 msgstr ""
 
 msgid "Sequential Analysis"
-msgstr ""
+msgstr "Sekventiell analys"
 
 msgid "Bayesian Pearson Correlations"
 msgstr "Bayesianska Pearson-korrelationer"
@@ -59,10 +59,10 @@ msgid "Correlation Table"
 msgstr "Korrelationstabell"
 
 msgid "Pearson's r"
-msgstr ""
+msgstr "Pearsons r"
 
 msgid "Spearman's rho"
-msgstr ""
+msgstr "Spearmans rho"
 
 msgid "Kendall's tau B"
 msgstr "Kendalls tau B"
@@ -77,7 +77,7 @@ msgid "Kendall"
 msgstr "Kendall"
 
 msgid "Density"
-msgstr ""
+msgstr "Täthet"
 
 msgid "Plotting not possible: Number of observations is < 3"
 msgstr "Diagram kan inte ritas: Antalet observationer är < 3"
@@ -86,10 +86,10 @@ msgid "Plotting not possible: Infinite value(s)"
 msgstr "Diagram kan inte ritas: Oändliga värden"
 
 msgid "rho"
-msgstr ""
+msgstr "rho"
 
 msgid "tau"
-msgstr ""
+msgstr "tau"
 
 msgid "rho[s]"
 msgstr "rho[s]"
@@ -110,10 +110,10 @@ msgid "n"
 msgstr ""
 
 msgid "Upper %s%% CI"
-msgstr ""
+msgstr "%s %% intervall, övre gräns"
 
 msgid "Lower %s%% CI"
-msgstr ""
+msgstr "%s %% intervall, nedre gräns"
 
 msgid "Ranks of %s"
 msgstr "Rangtal för %s"
@@ -140,7 +140,7 @@ msgid "Plotting is not possible: %s"
 msgstr "Diagram kan inte ritas: %s"
 
 msgid "Q-Q Plots"
-msgstr ""
+msgstr "Q–Q-diagram"
 
 msgid "Q-Q plot: Standardized %1s residuals"
 msgstr "Q–Q-diagram: Standardiserade residualer (%1s)"
@@ -155,40 +155,40 @@ msgid "Results are averaged over the levels of: %s."
 msgstr ""
 
 msgid "P-values are not adjusted."
-msgstr ""
+msgstr "p-värdena är inte justerade."
 
 msgid "Holm"
-msgstr ""
+msgstr "Holm"
 
 msgid "Homel"
-msgstr ""
+msgstr "Hommel"
 
 msgid "Hochberg"
-msgstr ""
+msgstr "Hochberg"
 
 msgid "Multivariate-t"
-msgstr ""
+msgstr "Multivariat t"
 
 msgid "Tukey"
-msgstr ""
+msgstr "Tukey"
 
 msgid "Benjamini-Hochberg"
-msgstr ""
+msgstr "Benjamini–Hochberg"
 
 msgid "Benjamini-Yekutieli"
-msgstr ""
+msgstr "Benjamini–Yekutieli"
 
 msgid "Scheffé"
-msgstr ""
+msgstr "Scheffé"
 
 msgid "Sidak"
-msgstr ""
+msgstr "Šidák"
 
 msgid "Dunnett"
-msgstr ""
+msgstr "Dunnett"
 
 msgid "Bonferroni"
-msgstr ""
+msgstr "Bonferroni"
 
 msgid "P-values are adjusted using %s adjustment."
 msgstr ""
@@ -197,13 +197,13 @@ msgid "Predicted"
 msgstr ""
 
 msgid "(Intercept)"
-msgstr ""
+msgstr "(Intercept)"
 
 msgid "Influential Cases"
 msgstr "Inflytelserika observationer"
 
 msgid "Std. Residual"
-msgstr ""
+msgstr "Standardiserad residual"
 
 msgid "Predicted Value"
 msgstr "Predicerat värde"
@@ -225,7 +225,7 @@ msgstr ""
 "Mahalanobis avstånd kan inte beräknas för en modell med enbart intercept."
 
 msgid "No influential cases found."
-msgstr ""
+msgstr "Inga inflytelserika observationer hittades."
 
 msgid ""
 "Potentially influential case, according to the selected influence measure."
@@ -240,7 +240,7 @@ msgstr ""
 "extremvärden. Prova ett annat mått."
 
 msgid "VS-MPR%s"
-msgstr ""
+msgstr "VS-MPR%s"
 
 msgid ""
 "Vovk-Sellke Maximum <em>p</em>-Ratio: Based on the <em>p</em>-value,\n"
@@ -307,10 +307,10 @@ msgid "p"
 msgstr "p"
 
 msgid "VS-MPR"
-msgstr ""
+msgstr "VS-MPR"
 
 msgid "Effect size (Fisher's z)"
-msgstr ""
+msgstr "Effektstorlek (Fishers z)"
 
 msgid "SE Effect size"
 msgstr "SE för effektstorlek"
@@ -319,7 +319,7 @@ msgid "Covariance"
 msgstr ""
 
 msgid "r"
-msgstr ""
+msgstr "r"
 
 msgid "tau B"
 msgstr "tau B"
@@ -337,7 +337,7 @@ msgid "Number of observations is < %s."
 msgstr "Antalet observationer är < %s."
 
 msgid "Bootstrapping"
-msgstr ""
+msgstr "Bootstrap"
 
 msgid ""
 "Partial correlation cannot be computed: covariance matrix is computationally "
@@ -353,7 +353,7 @@ msgid "Shapiro-Wilk Test for Multivariate Normality"
 msgstr "Shapiro–Wilks test för multivariat normalfördelning"
 
 msgid "Shapiro-Wilk"
-msgstr ""
+msgstr "Shapiro–Wilk"
 
 msgid "Variables"
 msgstr ""
@@ -362,10 +362,10 @@ msgid "Shapiro-Wilk Test for Bivariate Normality"
 msgstr "Shapiro–Wilks test för bivariat normalfördelning"
 
 msgid "Scatter Plots"
-msgstr ""
+msgstr "Spridningsdiagram"
 
 msgid "Correlation plot"
-msgstr ""
+msgstr "Korrelationsdiagram"
 
 msgid "Correlation undefined: %s"
 msgstr "Korrelationen är odefinierad: %s"
@@ -403,7 +403,7 @@ msgid "%s heatmap"
 msgstr "Värmekarta (%s)"
 
 msgid "Heatmaps"
-msgstr ""
+msgstr "Värmekartor"
 
 msgid "%1$d%% CI: [%2$d, %3$d]"
 msgstr "%1$d %% KI: [%2$d, %3$d]"
@@ -469,7 +469,7 @@ msgid "Linearity Test"
 msgstr "Linjäritetstest"
 
 msgid "Pair"
-msgstr ""
+msgstr "Par"
 
 msgid ""
 "For each pair A - B, tests if A is better predicted as a linear function of "
@@ -581,7 +581,7 @@ msgid "Model"
 msgstr ""
 
 msgid "Deviance"
-msgstr ""
+msgstr "Devians"
 
 msgid "Residual df"
 msgstr ""
@@ -605,7 +605,7 @@ msgid "The F-test uses df and the residual df of %s as its degrees of freedom."
 msgstr "F-testet använder fg och residual-fg för %s som frihetsgrader."
 
 msgid "Model Fit"
-msgstr ""
+msgstr "Modellanpassning"
 
 msgid "Statistic"
 msgstr "Teststatistika"
@@ -620,10 +620,10 @@ msgid "Standard Error"
 msgstr "Standardfel"
 
 msgid "Lower Bound"
-msgstr ""
+msgstr "Nedre gräns"
 
 msgid "Upper Bound"
-msgstr ""
+msgstr "Övre gräns"
 
 msgid "%1$s level '%2$s' coded as class 1."
 msgstr "Nivån ”%2$s” för %1$s är kodad som klass 1."
@@ -683,10 +683,10 @@ msgid "Tolerance"
 msgstr ""
 
 msgid "VIF"
-msgstr ""
+msgstr "VIF"
 
 msgid "Estimated Marginal Means and Contrast Analysis"
-msgstr ""
+msgstr "Skattade marginalmedelvärden och kontrastanalys"
 
 msgid "Estimated Marginal Means"
 msgstr ""
@@ -719,7 +719,7 @@ msgid "Contrasts"
 msgstr ""
 
 msgid "Odds Ratio"
-msgstr ""
+msgstr "Oddskvot"
 
 msgid "Ratio"
 msgstr ""
@@ -764,7 +764,7 @@ msgid "Predictions under BMA"
 msgstr "Prediktioner med BMA"
 
 msgid "Cumulative Probability"
-msgstr ""
+msgstr "Kumulativ sannolikhet"
 
 msgid "Model Search Order"
 msgstr "Modellsökningens ordning"
@@ -825,7 +825,7 @@ msgid "Adjusted R%s"
 msgstr "Justerat R%s"
 
 msgid "RMSE"
-msgstr ""
+msgstr "RMSE"
 
 msgid "R%s Change"
 msgstr "Förändring i R%s"
@@ -843,7 +843,7 @@ msgid "Autocorrelation"
 msgstr ""
 
 msgid "Durbin-Watson"
-msgstr ""
+msgstr "Durbin–Watson"
 
 msgid "p-value for Durbin-Watson test is unavailable for weighted regression."
 msgstr ""
@@ -853,10 +853,10 @@ msgid "No covariate could be entered in the model"
 msgstr "Ingen kovariat kunde inkluderas i modellen"
 
 msgid "ANOVA"
-msgstr ""
+msgstr "ANOVA"
 
 msgid "Sum of Squares"
-msgstr ""
+msgstr "Kvadratsumma"
 
 msgid "Mean Square"
 msgstr ""
@@ -916,7 +916,7 @@ msgid ""
 msgstr "Koefficientskattningen baseras på bootstrapfördelningens median."
 
 msgid "Bias corrected accelerated."
-msgstr ""
+msgstr "Korrigerat för systematiskt fel och accelererat (BCa)."
 
 msgid "Some bootstrap results could not be computed."
 msgstr "Vissa bootstrapresultat kunde inte beräknas."
@@ -928,7 +928,7 @@ msgid "Regression Equations"
 msgstr "Regressionsekvationer"
 
 msgid "Equation"
-msgstr ""
+msgstr "Ekvation"
 
 msgid "Part And Partial Correlations"
 msgstr "Semipartiella och partiella korrelationer"
@@ -949,7 +949,7 @@ msgid "Dimension"
 msgstr ""
 
 msgid "Eigenvalue"
-msgstr ""
+msgstr "Egenvärde"
 
 msgid "Condition Index"
 msgstr "Konditionsindex"
@@ -980,7 +980,7 @@ msgid "SD"
 msgstr "Standardavvikelse"
 
 msgid "N"
-msgstr ""
+msgstr "N"
 
 msgid "Residuals vs. Dependent"
 msgstr "Residualer mot beroende variabel"
@@ -1035,7 +1035,7 @@ msgid "Std. Predicted Value"
 msgstr "Standardiserat predicerat värde"
 
 msgid "Standardized Residuals"
-msgstr ""
+msgstr "Standardiserade residualer"
 
 msgid "%1$s includes %2$s"
 msgstr "%1$s innehåller %2$s"
@@ -1107,7 +1107,7 @@ msgid "%s fit"
 msgstr ""
 
 msgid "Optimization Plot"
-msgstr ""
+msgstr "Optimeringsdiagram"
 
 msgid ""
 "Enter values for all predictors to create an optimization plot with manual "
@@ -1126,10 +1126,10 @@ msgstr ""
 "%3$s."
 
 msgid "Optimization Plot Summary (Manual Predictor Values)"
-msgstr ""
+msgstr "Sammanfattning av optimeringsdiagram (manuella prediktorvärden)"
 
 msgid "Optimization Plot Summary"
-msgstr ""
+msgstr "Sammanfattning av optimeringsdiagram"
 
 msgid ""
 "One or more input parameters for continuous predictors are outside of the "
@@ -1139,7 +1139,7 @@ msgstr ""
 "försöksområdet. Extrapolering utanför försöksområdet kan vara ogiltig."
 
 msgid "Descriptives Plots"
-msgstr ""
+msgstr "Diagram för beskrivande statistik"
 
 msgid "The group labels for covariates must be unique."
 msgstr "Gruppetiketterna för kovariater måste vara unika."
@@ -1187,7 +1187,7 @@ msgid "Posterior Summary"
 msgstr "Posteriorsammanfattning"
 
 msgid "Model Comparison"
-msgstr ""
+msgstr "Modelljämförelse"
 
 msgid "Model Comparison - %s"
 msgstr "Modelljämförelse – %s"
@@ -1221,19 +1221,19 @@ msgid "B denotes the best model."
 msgstr "B betecknar den bästa modellen."
 
 msgid "Models"
-msgstr ""
+msgstr "Modeller"
 
 msgid "P(M)"
-msgstr ""
+msgstr "P(M)"
 
 msgid "P(M|data)"
-msgstr ""
+msgstr "P(M|data)"
 
 msgid "BF<sub>M</sub>"
-msgstr ""
+msgstr "BF<sub>M</sub>"
 
 msgid "All models include %s."
-msgstr ""
+msgstr "Alla modeller innehåller %s."
 
 msgid ""
 "%sTable displays only a subset of models; to see all models, select \"No\" "
@@ -1243,10 +1243,10 @@ msgstr ""
 "antalet visade modeller” för att visa alla modeller."
 
 msgid "Null model"
-msgstr ""
+msgstr "Nollmodell"
 
 msgid "Null model (incl. %s)"
-msgstr ""
+msgstr "Nollmodell (inkl. %s)"
 
 msgid "Posterior Summaries of Coefficients"
 msgstr "Posteriorsammanfattningar av koefficienter"
@@ -1261,7 +1261,7 @@ msgid "%s%% Credible Interval"
 msgstr "%s %% trovärdighetsintervall"
 
 msgid "Coefficient"
-msgstr ""
+msgstr "Koefficient"
 
 msgid "P(incl)"
 msgstr "P(inkl)"
@@ -1292,7 +1292,7 @@ msgid "Residuals vs Fitted"
 msgstr "Residualer mot anpassade värden"
 
 msgid "Model Probabilities"
-msgstr ""
+msgstr "Modellsannolikheter"
 
 msgid "Log(P(data|M)) vs. Model Size"
 msgstr "Log(P(data|M)) mot modellstorlek"
@@ -1367,7 +1367,7 @@ msgid "%% Correct"
 msgstr "%% korrekta"
 
 msgid "Performance metrics"
-msgstr ""
+msgstr "Prestandamått"
 
 msgid "Value"
 msgstr ""
@@ -1393,7 +1393,7 @@ msgid "Predictor - residuals plots"
 msgstr "Diagram över prediktorer mot residualer"
 
 msgid "Squared Pearson residuals plot"
-msgstr ""
+msgstr "Diagram över kvadrerade Pearson-residualer"
 
 msgid "Independent - predicted plots"
 msgstr "Diagram över oberoende variabler mot predicerade värden"
@@ -1402,10 +1402,10 @@ msgid "Performance plots"
 msgstr "Prestandadiagram"
 
 msgid "ROC plot"
-msgstr ""
+msgstr "ROC-diagram"
 
 msgid "PR plot"
-msgstr ""
+msgstr "PR-diagram"
 
 msgid "Predicted Probability"
 msgstr "Predicerad sannolikhet"
@@ -1414,13 +1414,13 @@ msgid "Squared Pearson Residual"
 msgstr ""
 
 msgid "False positive rate"
-msgstr ""
+msgstr "Falskpositiv andel"
 
 msgid "True positive rate"
 msgstr ""
 
 msgid "Positive predictive value"
-msgstr ""
+msgstr "Positivt prediktivt värde"
 
 msgid "%1$s%% bca%2$s Confidence interval"
 msgstr "%1$s %% BCa%2$s-konfidensintervall"
