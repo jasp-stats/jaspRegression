@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: jaspRegression 0.96.5\n"
 "POT-Creation-Date: 2026-12-19 02:44\n"
-"PO-Revision-Date: 2027-01-02 11:28+0000\n"
+"PO-Revision-Date: 2027-01-02 11:37+0000\n"
 "Last-Translator: Daniel Nylander "
 "<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/jasp/"
@@ -194,7 +194,7 @@ msgid "P-values are adjusted using %s adjustment."
 msgstr "P-värdena har justerats med %s."
 
 msgid "Predicted"
-msgstr "Predicerade"
+msgstr "Predicerat"
 
 msgid "(Intercept)"
 msgstr "(Intercept)"
@@ -452,7 +452,7 @@ msgid "Prior"
 msgstr "Prior"
 
 msgid "Posterior"
-msgstr "Posteriorfördelning"
+msgstr "Posterior"
 
 msgid "%s%% CI:"
 msgstr "%s%% KI:"
@@ -624,7 +624,7 @@ msgid "Estimate"
 msgstr "Skattning"
 
 msgid "Standard Error"
-msgstr "Standardfel"
+msgstr "Medelfel"
 
 msgid "Lower Bound"
 msgstr "Nedre gräns"
@@ -705,7 +705,7 @@ msgid "Lower"
 msgstr "Nedre"
 
 msgid "%s%% CI"
-msgstr "%s %% KI"
+msgstr "%s %% intervall"
 
 msgid "Upper"
 msgstr "Övre"
@@ -1368,7 +1368,7 @@ msgid "Confusion matrix"
 msgstr "Förväxlingsmatris"
 
 msgid "Observed"
-msgstr "Observerade"
+msgstr "Observerat"
 
 msgid "%% Correct"
 msgstr "%% korrekta"
