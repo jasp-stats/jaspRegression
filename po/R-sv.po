@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: jaspRegression 0.96.5\n"
 "POT-Creation-Date: 2026-12-19 02:44\n"
-"PO-Revision-Date: 2027-01-02 09:15+0000\n"
+"PO-Revision-Date: 2027-01-02 09:20+0000\n"
 "Last-Translator: Daniel Nylander "
 "<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/jasp/"
@@ -316,7 +316,7 @@ msgid "SE Effect size"
 msgstr "SE för effektstorlek"
 
 msgid "Covariance"
-msgstr ""
+msgstr "Kovarians"
 
 msgid "r"
 msgstr "r"
@@ -689,7 +689,7 @@ msgid "Estimated Marginal Means and Contrast Analysis"
 msgstr "Skattade marginalmedelvärden och kontrastanalys"
 
 msgid "Estimated Marginal Means"
-msgstr ""
+msgstr "Skattade marginalmedelvärden"
 
 msgid "SE"
 msgstr ""
@@ -707,7 +707,7 @@ msgid "t"
 msgstr "t"
 
 msgid "z"
-msgstr ""
+msgstr "z"
 
 msgid "Results are on the response scale."
 msgstr ""
@@ -716,7 +716,7 @@ msgid "Results are not on the response scale and might be misleading."
 msgstr ""
 
 msgid "Contrasts"
-msgstr ""
+msgstr "Kontraster"
 
 msgid "Odds Ratio"
 msgstr "Oddskvot"
@@ -1026,7 +1026,7 @@ msgid "Residuals %s"
 msgstr "Residualer %s"
 
 msgid "Descriptives"
-msgstr ""
+msgstr "Beskrivande statistik"
 
 msgid "M%s"
 msgstr "M%s"
@@ -1335,7 +1335,7 @@ msgid "Lower bound"
 msgstr ""
 
 msgid "Upper bound"
-msgstr ""
+msgstr "Övre gräns"
 
 msgid ""
 "Standardized estimates represent estimates where the continuous predictors "
@@ -1435,7 +1435,7 @@ msgid "Robust <br> %s"
 msgstr "Robust <br> %s"
 
 msgid "Parameter"
-msgstr ""
+msgstr "Parameter"
 
 msgid ""
 "Inclusion/exclusion statistics for coefficients within factor(s) %s are the "
